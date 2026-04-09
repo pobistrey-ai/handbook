@@ -1,0 +1,572 @@
+.card__demo {
+  &--white {
+    background-color: white;
+    > ul {
+      padding-left: var(--spacing-sm);
+    }
+  }
+  &--code-block {
+    padding: 1.25rem;
+    overflow-x: auto;
+    margin: 0;
+
+    pre {
+      margin: 0;
+      white-space: pre;
+      overflow-x: auto;
+    }
+  }
+  &-item {
+    &--color {
+      @include flex-element(300px, 100px);
+      background-color: white;
+      display: block;
+      border: none;
+      > div {
+        width: 100%;
+        height: 100%;
+        border-radius: var(--border-radius-small);
+        border: 2px solid;
+        color: red;
+        > p {
+          text-decoration: underline;
+        }
+        > span {
+          text-decoration: line-through;
+        }
+        &:hover {
+          color: green;
+        }
+      }
+    }
+
+    &--background-color {
+      @include flex-element(300px, 100px);
+      padding: var(--spacing-sm);
+      > div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: var(--border);
+        width: 100%;
+        height: 100%;
+        border-radius: var(--border-radius-small);
+      }
+    }
+    &--Canvas,
+    &--LinkText,
+    &--ButtonFace,
+    &--Field,
+    &--Highlight,
+    &--AccentColor,
+    &--GrayText,
+    &--rgba,
+    &--rgbr,
+    &--rgbg,
+    &--rgbb,
+    &--rgbra,
+    &--rgbga,
+    &--rgbba,
+    &--hexr,
+    &--hexrshort,
+    &--hexg,
+    &--hexgshort,
+    &--hexb,
+    &--hexbshort,
+    &--hexrcc,
+    &--hexrg80,
+    &--hexb4d,
+    &--namered,
+    &--nameinherit,
+    &--tomato,
+    &--rebeccapurple,
+    &--gold,
+    &--oklch-yellow,
+    &--oklch-green,
+    &--oklch-blue,
+    &--oklch-red,
+    &--oklch-red-opacity {
+      @include flex-element(100px, 100px);
+      text-align: center;
+    }
+    //  RGB
+    &--rgbr {
+      background-color: rgb(255, 0, 0);
+    }
+    &--rgbg {
+      background-color: rgb(0, 255, 0);
+    }
+    &--rgbb {
+      background-color: rgb(0, 0, 255);
+    }
+
+    &--rgbra {
+      background-color: rgb(255 0 0 / 0.2);
+    }
+    &--rgbga {
+      background-color: rgb(0 255 0 / 0.4);
+    }
+    &--rgbba {
+      background-color: rgb(0 0 255 / 0.7);
+    }
+
+    // NAMED COLORS
+    &--namered {
+      background-color: red;
+    }
+    &--nameinherit {
+      background-color: inherit;
+    }
+    &--tomato {
+      background-color: tomato;
+    }
+    &--rebeccapurple {
+      background-color: rebeccapurple;
+    }
+    &--gold {
+      background-color: gold;
+    }
+    // HEX
+    &--hexr {
+      background-color: #ff0000;
+    }
+    &--hexrshort {
+      background-color: #f00;
+    }
+    &--hexg {
+      background-color: #00ff00;
+    }
+    &--hexgshort {
+      background-color: #0f0;
+    }
+    &--hexb {
+      background-color: #0000ff;
+    }
+    &--hexbshort {
+      background-color: #00f;
+    }
+    &--hexrcc {
+      background-color: #ff000099;
+    }
+    &--hexrg80 {
+      background-color: #00ff0080;
+    }
+    &--hexb4d {
+      background-color: #0000ff4d;
+    }
+    &--oklch-yellow {
+      background-color: oklch(70% 0.18 90);
+    }
+    &--oklch-green {
+      background-color: oklch(70% 0.18 160);
+    }
+    &--oklch-blue {
+      background-color: oklch(70% 0.18 260);
+    }
+    &--oklch-red {
+      background-color: oklch(70% 0.18 30);
+    }
+    &--oklch-red-opacity {
+      background-color: oklch(70% 0.18 30 / 60%);
+    }
+    // ФОН
+    &--background-pingvin,
+    &--background-size-px,
+    &--background-size-percent,
+    &--background-size-auto,
+    &--background-size-original,
+    &--background-size-cover,
+    &--background-size-contain,
+    &--background-position-side,
+    &--background-position-percent,
+    &--background-position-topbottom,
+    &--background-position-2d,
+    &--background-repeat-xy,
+    &--background-repeat-x,
+    &--background-repeat-y,
+    &--background-repeat-space,
+    &--background-repeat-round,
+    &--background-norepeat,
+    &--background-repeat {
+      @include flex-element(18rem, 10rem);
+      background-image: url("#{$image-bg}pingvin.webp");
+      background-size: 30% 30%;
+    }
+    &--background-pingvin {
+      color: var(--color-white);
+      text-align: center;
+    }
+
+    &--background-norepeat {
+      background-repeat: no-repeat;
+    }
+    &--background-repeat {
+      color: var(--color-white);
+    }
+    &--background-repeat-x {
+      background-repeat: repeat-x;
+    }
+    &--background-repeat-y {
+      background-repeat: repeat-y;
+      color: var(--color-white);
+    }
+    &--background-repeat-space {
+      background-repeat: space;
+      color: var(--color-white);
+    }
+    &--background-repeat-round {
+      background-repeat: round;
+      color: var(--color-white);
+    }
+    &--background-repeat-xy {
+      background-repeat: repeat no-repeat;
+    }
+
+    // background-position
+    &--background-position-side {
+      background-position: center;
+      background-repeat: no-repeat;
+      align-items: end;
+    }
+    &--background-position-percent {
+      background-position: 20px 50px;
+      background-repeat: no-repeat;
+      align-items: end;
+    }
+    &--background-position-topbottom {
+      background-position: right 20px bottom 10px;
+      background-repeat: no-repeat;
+    }
+    &--background-position-2d {
+      background-position: left 20px top;
+      background-repeat: no-repeat;
+    }
+
+    // background-size
+    &--background-size-px {
+      background-size: 4rem, 6rem;
+      background-repeat: no-repeat;
+    }
+    &--background-size-percent {
+      background-repeat: no-repeat;
+      background-size: 55%, 40%;
+      color: var(--color-white);
+      align-items: end;
+    }
+    &--background-size-original {
+      background-repeat: no-repeat;
+      background-size: auto;
+    }
+    &--background-size-auto {
+      background-repeat: no-repeat;
+      background-size: 50% auto;
+      color: var(--color-white);
+      align-items: end;
+      text-align: center;
+    }
+    &--background-size-cover {
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: var(--color-white);
+      text-align: center;
+    }
+    &--background-size-contain {
+      background-repeat: no-repeat;
+      background-size: contain;
+      color: var(--color-white);
+      text-align: center;
+    }
+
+    // background-attachment
+    &--background-attachment-scroll,
+    &--background-attachment-local,
+    &--background-attachment-fixed {
+      @include flex-element(100%, 20rem);
+      background-image: url("#{$image-bg}pingvin.webp");
+      background-size: cover;
+    }
+
+    &--background-attachment-scroll {
+      background-attachment: scroll;
+      overflow-y: scroll;
+    }
+
+    &--background-attachment-fixed {
+      background-attachment: fixed;
+    }
+    &--background-attachment-local {
+      background-attachment: local;
+      overflow-y: scroll;
+    }
+
+    // background-clip
+
+    &--background-clip-border,
+    &--background-clip-padding,
+    &--background-clip-content,
+    &--background-clip-text {
+      @include flex-element(100%, auto);
+      border: 14px dashed var(--color-white);
+      background-image: url("#{$image-bg}pingvin.webp");
+    }
+    &--background-clip-border {
+      background-clip: border-box;
+    }
+    &--background-clip-padding {
+      background-clip: padding-box;
+    }
+    &--background-clip-content {
+      background-clip: content-box;
+      padding: 20px;
+    }
+    &--background-clip-text {
+      background-clip: text;
+      color: transparent;
+      font-weight: 900;
+      font-size: 2rem;
+    }
+
+    // background-origin
+    &--background-origin-content,
+    &--background-origin-border,
+    &--background-origin-padding {
+      @include flex-element(100%, 100%);
+      border: 14px dashed var(--color-white);
+      background-image: linear-gradient(rgb(192, 124, 206), rgb(121, 121, 201), rgb(146, 212, 146));
+    }
+
+    &--background-origin-padding {
+      background-origin: padding-box;
+      padding: 50px;
+      background-color: red;
+    }
+    &--background-origin-border {
+      background-origin: border-box;
+      padding: 50px;
+      background-color: red;
+    }
+    &--background-origin-content {
+      background-origin: content-box;
+      padding: 50px;
+      background-color: red;
+    }
+
+    // short
+    &--background-shortcut {
+      @include flex-element(100%, 100%);
+      background: url("#{$image-bg}pingvin.webp") center / 30rem repeat fixed;
+    }
+
+    // BLENDMODE
+    &--blendmode-normal {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: normal;
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+    &--blendmode-multiply {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: multiply;
+      background-color: rgba(0, 0, 0, 0.5);
+    }
+    &--blendmode-screen {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: screen;
+      background-color: rgba(255, 255, 200, 0.4);
+    }
+    &--blendmode-overlay {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: overlay;
+      background-color: rgba(255, 150, 50, 0.4);
+    }
+    &--blendmode-darken {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: darken;
+      background-color: rgba(50, 50, 100, 0.6);
+    }
+
+    &--blendmode-lighten {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: lighten;
+      background-color: rgba(200, 200, 255, 0.5);
+    }
+    &--blendmode-color-dodge {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: color-dodge;
+      color: var(--color-text-dark);
+      background-color: rgba(255, 255, 220, 0.3);
+    }
+    &--blendmode-color-burn {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: color-burn;
+      background-color: rgba(30, 20, 10, 0.5);
+    }
+    &--blendmode-hard-light {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: hard-light;
+      background-color: rgba(200, 100, 200, 0.4);
+    }
+    &--blendmode-soft-light {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: soft-light;
+      background-color: rgba(150, 150, 150, 0.5);
+    }
+
+    &--blendmode-difference {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: difference;
+      background-color: rgba(255, 100, 100, 0.5);
+    }
+    &--blendmode-exclusion {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: exclusion;
+      background-color: rgba(100, 255, 100, 0.5);
+    }
+    &--blendmode-hue {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: hue;
+      background-color: rgba(255, 100, 200, 0.5);
+    }
+    &--blendmode-saturation {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: saturation;
+      background-color: rgba(255, 200, 50, 0.5);
+    }
+    &--blendmode-color {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: color;
+      background-color: rgba(112, 66, 20, 0.5);
+    }
+    &--blendmode-luminosity {
+      @include blend-base(14rem, 10rem);
+      background-blend-mode: luminosity;
+      background-color: rgba(100, 100, 100, 0.6);
+    }
+    // VISUAL EFFECTS
+
+    // transparent
+    &--opacity-0,
+    &--opacity-100,
+    &--opacity-50,
+    &--transparent,
+    &--transparent1,
+    &--transparent2,
+    &--transparent3 {
+      width: 200px;
+      height: 100px;
+    }
+    &--transparent {
+      background-color: transparent;
+    }
+    &--transparent1 {
+      background-color: rgba(100, 100, 100, 0.3);
+    }
+    &--transparent2 {
+      background-color: rgba(100, 100, 100, 0.6);
+    }
+    &--transparent3 {
+      background-color: rgba(100, 100, 100, 0.9);
+    }
+    // opacity
+    &--opacity-100 {
+      opacity: 1;
+    }
+    &--opacity-50 {
+      opacity: 0.5;
+      width: 200px;
+      height: 100px;
+      > div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: var(--border);
+        border-radius: var(--border-radius-small);
+        height: 80%;
+        width: 90%;
+      }
+    }
+    &--opacity-0 {
+      width: 200px;
+      height: 100px;
+      outline: 1px dashed var(--color-black);
+      background-color: transparent;
+      border: none;
+    }
+  }
+  &--checkerboard {
+    justify-content: space-between;
+    background-color: #eee;
+    background-image:
+      linear-gradient(45deg, #ccc 25%, transparent 25%), linear-gradient(-45deg, #ccc 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #ccc 75%), linear-gradient(-45deg, transparent 75%, #ccc 75%);
+    background-size: 20px 20px;
+  }
+}
+
+// HSL
+.card__demo--hsl-interactive {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f0f0f0; // Фон подложки
+  border-radius: var(--border-radius-small);
+
+  .hsl-box {
+    width: 100%;
+    height: 150px;
+    border-radius: var(--border-radius-small);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: white;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+
+    // Переменные по умолчанию
+    --h: 200;
+    --s: 100%;
+    --l: 50%;
+
+    background-color: hsl(var(--h), var(--s), var(--l));
+    transition: background-color 0.1s ease;
+  }
+
+  .hsl-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    .hsl-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      gap: 10px;
+
+      input[type="range"] {
+        flex-grow: 1;
+        cursor: pointer;
+        accent-color: #333; // Цвет ползунка
+      }
+
+      .val-display {
+        font-family: monospace;
+        font-weight: bold;
+        min-width: 3ch;
+        text-align: right;
+      }
+    }
+  }
+
+  .hsl-code-output {
+    font-family: monospace;
+    background: #222;
+    color: #0f0;
+    padding: 0.5rem;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 0.85rem;
+    direction: ltr; // Чтобы код не зеркаллился
+  }
+}

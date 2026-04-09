@@ -1,0 +1,52 @@
+// ЧЕРНАЯ КНОПКА
+.button-checker {
+  min-width: 13rem;
+  padding: 0.5rem 2rem;
+  color: var(--color-white);
+  border-radius: var(--border-radius);
+  position: relative;
+  border: var(--border);
+  background: linear-gradient(110deg, var(--btn-base) 45%, var(--btn-shine) 50%, var(--btn-base) 55%);
+  background-size: 400% 100%;
+  animation: shine-animation 5s linear infinite;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+// .button-checker:hover {
+//   box-shadow: 0 1rem 0.5rem -0.5rem rgba(0 0 0 / 0.5);
+// }
+.button-checker:active {
+  transform: translateY(0) scale(0.98);
+}
+
+@keyframes shine-animation {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+.checker {
+  margin-top: 0.5rem;
+}
+
+// КНОПКИ НАВИГАЦИИ
+.site-header__trigger {
+  color: black;
+  background-color: var(--color-nav);
+  border: none;
+  padding: 5px;
+  border-radius: var(--border-radius-small);
+}
+
+// КНОПКА ПЕРЕКЛЮЧЕНИЯ ТЕМЫ
+.theme-btn {
+  background-color: transparent;
+  border-color: transparent;
+  color: var(--color-text-dark);
+}
+
+// КНОПКИ БЫСТРОЙ НАВИГАЦИИ

@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <title>grid</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="/" class="header__logo">HTML/CSS/JS Handbook</a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ОСНОВЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="selectors.html"> Селекторы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Каскад и специфичность</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Единицы измерения</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Переменные</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">МАКЕТ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="display.html#topic-box-sizing"> Блочная модель</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="display.html"> Display и Поток</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="flexbox.html"> Flexbox</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="grid.html"> Grid</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="position.html"> Позиционирование</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="float.html">Float и обтекание</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="colors.html"> Цвета и фон</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Шрифт и текст</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="bordershadow.html"> Границы и тени</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="images.html"> Изображения и медиа</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="transfrom.html"> Трансформация</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="dropcap.html">Буквица</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Кнопки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Формы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Карточки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Таблицы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Списки</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">СЕРВИС</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Адаптивность</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Медиа-запросы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Сброс стилей</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Доступность</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">Java script</button>
+            <ul class="nav__dropdown">
+              <span class="content-section__nav-label">Старт:</span>
+
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Где писать JS</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Консоль и логирование</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Переменные</a></li>
+              <span class="content-section__nav-label">DOM:</span>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Поиск элементов</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">События</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Классы</a></li>
+
+              <!-- 
+<div class="content-section__nav-group">
+  <span class="content-section__nav-label">Практика:</span>
+  <a class="content-section__link" href="#js-task-theme">Задача: Тема</a>
+  <a class="content-section__link" href="#js-task-spoiler">Задача: Спойлер</a>
+</div> -->
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme-btn" id="theme-btn">🌓 Тема</button>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <h3 class="sidebar__title">ASIDE</h3>
+        <p class="sidebar__content">Lorem ipsum dolor sit.</p>
+      </aside>
+
+      <main class="main" id="main-content">
+        <!--SECTION: GRID -->
+        <section class="content-section">
+          <h2 class="content-section__title">Grid</h2>
+          <nav class="content-section__nav">
+            <p class="content-section__text">display:grid. Делает элемент grid контейнером.</p>
+            <div class="content-section__nav-group">
+              Свойства контейнера:
+              <a class="content-section__link" href="#display-grid">display-grid</a>
+
+              <a class="content-section__link" href="#grid-template-columns">grid-template-columns</a>
+              <a class="content-section__link" href="#grid-template-rows">grid-template-rows</a>
+              <a class="content-section__link" href="#gap">gap</a>
+              <a class="content-section__link" href="#row-gap">row-gap</a>
+              <a class="content-section__link" href="#column-gap">column-gap</a>
+              <a class="content-section__link" href="#justify-items">justify-items</a>
+              <a class="content-section__link" href="#align-items">align-items</a>
+              <a class="content-section__link" href="#place-items">place-items</a>
+              <a class="content-section__link" href="#justify-content">justify-content</a>
+              <a class="content-section__link" href="#align-content">align-content</a>
+              <a class="content-section__link" href="#place-content">place-content</a>
+            </div>
+            <div class="content-section__nav-group">
+              Свойства элементов:
+              <a class="content-section__link" href="#grid-column">grid-column</a>
+              <a class="content-section__link" href="#grid-row">grid-row</a>
+              <a class="content-section__link" href="#grid-area">grid-area</a>
+              <a class="content-section__link" href="#justify-self">justify-self</a>
+              <a class="content-section__link" href="#align-self">align-self</a>
+              <a class="content-section__link" href="#place-self">place-self</a>
+            </div>
+            <div class="content-section__nav-group">
+              Единицы измерения:
+              <a class="content-section__link" href="#fr">fr</a>
+              <a class="content-section__link" href="#px">px</a>
+              <a class="content-section__link" href="#percent">percent</a>
+              <a class="content-section__link" href="#min-content">min-content</a>
+              <a class="content-section__link" href="#max-content">max-content</a>
+              <a class="content-section__link" href="#auto">auto</a>
+            </div>
+            <div class="content-section__nav-group">
+              Функции:
+              <a class="content-section__link" href="#repeat">repeat()</a>
+              <a class="content-section__link" href="#minmax">minmax()</a>
+              <a class="content-section__link" href="#fit-content">fit-content()</a>
+            </div>
+          </nav>
+        </section>
+
+        <section class="content-section">
+          <!--GRID- КОНТЕЙНЕР  -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title">Свойства контейнера</h3>
+            </summary>
+
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="display-grid">display:grid, display:inline-grid</h3>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card card--with-caption">
+                  <div class="card__demo card__demo--grid">
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                  </div>
+                  <div class="caption">display:grid. grid-template-columns: repeat(3, 1fr)</div>
+                </article>
+                <article class="card card--with-caption">
+                  <div class="card__demo card__demo--inline-grid">
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                  </div>
+                  <div class="caption">display:inine-grid. grid-template-columns: repeat(3, 1fr)</div>
+                </article>
+              </div>
+            </details>
+            <!-- GRID-TEMPLATE-COLUMNS -->
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="grid-template-columns">grid-template-columns</h3>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card card--with-caption">
+                  <div class="card__demo card__demo--gtc">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">grid-template-columns: repeat(4, 1fr)</div>
+                </article>
+                <article class="card card--with-caption">
+                  <div class="card__demo card__demo--gtc-px">
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                  </div>
+                  <div class="caption">grid-template-columns: 30px 30px 30px (элементы шире колонок!)</div>
+                </article>
+                <article class="card card--with-caption">
+                  <div class="card__demo card__demo--gtc-frpx">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">grid-template-columns: 1fr 300px 2fr или 1fr 300px 2fr = (контейнер - 300px) ÷ 3</div>
+                </article>
+                <article class="card card--with-caption">
+                  <div class="card__demo card__demo--gtc-frpercent">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">grid-template-columns: 2fr 20% 3fr</div>
+                </article>
+                <article class="card card--with-caption">
+                  <div class="card__demo card__demo--gtc-minmax">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">
+                    grid-template-columns: minmax( 10%, 200px) 1fr 50px. Минимум не может быть больше максимума. При изменениях регулирует размеры
+                    <strong>первой</strong> колонки.
+                  </div>
+                </article>
+                <article class="card card--with-caption">
+                  <div class="card__demo card__demo--gtc-auto">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">
+                    grid-template-columns: 30%; grid-auto-columns: 7rem 50px 10px; grid-auto-flow: column; Из-за ограничений размеров родителя кол-во
+                    видимых колонок ограничено. Grid работает правильно ✅ Колонки создаются ⚠️ Но макет их обрезает (это не баг!)
+                  </div>
+                </article>
+              </div>
+            </details>
+            <!-- GRID-TEMPLATE-ROWS  -->
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="grid-template-rows">grid-template-rows</h3>
+                <p class="spoiler__text">
+                  Задаёт высоту рядов в Grid-контейнере. Работает точно так же, как grid-template-columns, но для вертикали.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--gtr">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">grid-template-rows: 30px 40px 50px 2fr 1fr</div>
+                </article>
+                <article class="card">
+                  <div class="card__demo card__demo--gtr-auto">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">grid-template-rows: 50px 80px; grid-auto-rows: 30px;</div>
+                </article>
+              </div>
+            </details>
+            <!-- GAP  -->
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="gap">gap</h3>
+                <p class="spoiler__text">Задаёт отступы между ячейками Grid-контейнера (не между элементами и краем!).</p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--gap">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">gap: 1rem</div>
+                  <div class="card__demo card__demo--gap-row">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">row-gap: 1rem</div>
+                  <div class="card__demo card__demo--gap-column">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">column-gap: 1rem;</div>
+                </article>
+              </div>
+            </details>
+            <!-- GRID JUSTIFY ITEMS -->
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="justify-items">justify-items</h3>
+                <p class="spoiler__text">Выравнивает содержимое внутри ячеек по горизонтальной оси.</p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--grid-justify-stretch">
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                  </div>
+                  <div class="caption">justify-items: stretch (по-умолчанию)</div>
+                </article>
+                <div class="justify-wrapper">
+                  <article class="card">
+                    <div class="card__demo card__demo--grid-justify-start">
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                    </div>
+                    <div class="caption">justify-items: start;</div>
+                  </article>
+                  <article class="card">
+                    <div class="card__demo card__demo--grid-justify-center">
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                    </div>
+                    <div class="caption">justify-items: center;</div>
+                  </article>
+                  <article class="card">
+                    <div class="card__demo card__demo--grid-justify-end">
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                    </div>
+                    <div class="caption">justify-items: end;</div>
+                  </article>
+                </div>
+              </div>
+            </details>
+            <!-- GRID ALIGN ITEMS  -->
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="align-items">align-items</h3>
+                <p class="spoiler__text">Выравнивает содержимое внутри ячеек по вертикальной оси (сверху вниз).</p>
+              </summary>
+              <div class="spoiler__content">
+                <div class="align-items-wrapper">
+                  <article class="card">
+                    <div class="card__demo card__demo--grid-align-start">
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                    </div>
+                    <div class="caption">align-items: start</div>
+                    <div class="card__demo card__demo--grid-align-center">
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                    </div>
+                    <div class="caption">align-items: center</div>
+                    <div class="card__demo card__demo--grid-align-end">
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                      <div class="card__demo-item">grid-элемент</div>
+                    </div>
+                    <div class="caption">align-items: end</div>
+                    <div class="card__demo card__demo--grid-align-stretch">
+                      <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                      <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                      <div class="card__demo-item card__demo-item--grid-element">grid-элемент</div>
+                    </div>
+                    <div class="caption">align-items: stretch</div>
+                  </article>
+                </div>
+              </div>
+            </details>
+            <!-- GRID PLACE ITEMS  -->
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="place-items">place-items</h3>
+                <p class="spoiler__text">Шорткат свойств align-items и justify-items</p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card card--place-items">
+                  <!-- Демо-контейнер -->
+                  <div class="card__demo card__demo--place-items">
+                    <div class="card__demo-item">1</div>
+                    <div class="card__demo-item">2</div>
+                    <div class="card__demo-item">3</div>
+                    <div class="card__demo-item">4</div>
+                  </div>
+                  <!-- Кнопка-переключатель -->
+                  <div class="checker">
+                    <button type="button" class="button button-checker" id="place-toggle-grid">place-items</button>
+                  </div>
+                </article>
+              </div>
+            </details>
+            <!--GRID JUSTIFY-CONTENT  -->
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="justify-content">justify-content</h3>
+                <p class="spoiler__text">Выравнивает всю сетку в контейнере по горизонтали.</p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="justify-content-wrapper">
+                    <div class="card__demo">
+                      <div class="card__demo-item">1</div>
+                      <div class="card__demo-item">2</div>
+                      <div class="card__demo-item">3</div>
+                    </div>
+                    <div class="card__demo">
+                      <div class="card__demo-item">1</div>
+                      <div class="card__demo-item">2</div>
+                      <div class="card__demo-item">3</div>
+                    </div>
+                    <div class="card__demo">
+                      <div class="card__demo-item">1</div>
+                      <div class="card__demo-item">2</div>
+                      <div class="card__demo-item">3</div>
+                    </div>
+                    <div class="card__demo">
+                      <div class="card__demo-item">1</div>
+                      <div class="card__demo-item">2</div>
+                      <div class="card__demo-item">3</div>
+                    </div>
+                    <div class="card__demo">
+                      <div class="card__demo-item">1</div>
+                      <div class="card__demo-item">2</div>
+                      <div class="card__demo-item">3</div>
+                    </div>
+                    <div class="card__demo">
+                      <div class="card__demo-item">1</div>
+                      <div class="card__demo-item">2</div>
+                      <div class="card__demo-item">3</div>
+                    </div>
+                    <div class="card__demo">
+                      <div class="card__demo-item">1</div>
+                      <div class="card__demo-item">2</div>
+                      <div class="card__demo-item">3</div>
+                    </div>
+                    <div class="card__demo">
+                      <div class="card__demo-item">1</div>
+                      <div class="card__demo-item">2</div>
+                      <div class="card__demo-item">3</div>
+                    </div>
+                    <div class="card__demo">
+                      <div class="card__demo-item">1</div>
+                      <div class="card__demo-item">2</div>
+                      <div class="card__demo-item">3</div>
+                    </div>
+                  </div>
+                  <div class="checker">
+                    <button type="button" class="button button-checker" id="place-toggle-grid-jc">place-items</button>
+                  </div>
+                </article>
+              </div>
+            </details>
+            <!-- GRID ALIGN CONTENT  -->
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="align-content">align-content</h3>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--grid-align-content">
+                    <div class="card__demo-item">grid-элемент</div>
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="place-content">place-content</h3>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--grid">
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                  </div>
+                </article>
+              </div>
+            </details>
+          </details>
+          <!-- ЭЛЕМЕНТЫ -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title">Свойства элементов</h3>
+            </summary>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="grid-column">grid-column</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="grid-row">grid-row</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="grid-area">grid-area</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="justify-self">justify-self</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="align-self">align-self</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="place-self">place-self</h3>
+              </summary>
+            </details>
+          </details>
+          <!-- ЕДИНИЦЫ ИЗМЕРЕНИЯ -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title">Единицы измерения</h3>
+            </summary>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="fr">fr</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="px">px</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="percent">percent</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="min-content">min-content</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="max-content">max-content</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="auto">auto</h3>
+              </summary>
+            </details>
+          </details>
+          <!-- ФУНКЦИИ -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title">Функции</h3>
+            </summary>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="repeat">repeat()</h3>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--grid">
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                  </div>
+                  <div class="card__demo card__demo--inline-grid">
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                    <div class="card__demo-item">grid-элемент</div>
+                  </div>
+                </article>
+              </div>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="minmax">minmax()</h3>
+              </summary>
+            </details>
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title" id="fit-content">fit-content()</h3>
+              </summary>
+            </details>
+          </details>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <a href="/" class="footer__logo">HTML/CSS/JS Handbook</a>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="cssanatomy.html">cssanatomy</a></li>
+          <li class="nav__item"><a class="nav__link" href="colors.html">colors</a></li>
+          <li class="nav__item"><a class="nav__link" href="display.html">display</a></li>
+          <li class="nav__item"><a class="nav__link" href="fonts.html">fonts</a></li>
+          <li class="nav__item"><a class="nav__link" href="form.html">form</a></li>
+          <li class="nav__item"><a class="nav__link" href="list.html">list</a></li>
+          <li class="nav__item"><a class="nav__link" href="table.html">table</a></li>
+          <li class="nav__item"><a class="nav__link" href="inheritance.html">inheritance</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__info">
+        <address class="address">
+          <a class="address__link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+        </address>
+        <a class="footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram-канал</a>
+      </div>
+    </footer>
+    <script src="./script/place-items.js"></script>
+  </body>
+</html>

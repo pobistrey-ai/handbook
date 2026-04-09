@@ -1,0 +1,66 @@
+.card {
+  &__boxmodel-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr auto;
+    justify-items: center;
+  }
+}
+.boxmodel {
+  &__item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    outline: 1px dashed var(--color-black);
+
+    &--margin-cb {
+      @include pos-element($cb-margin, $cb-margin, rgb(187, 101, 101));
+    }
+    &--border-cb {
+      @include pos-element($cb-border, $cb-border, rgb(208, 255, 0));
+    }
+    &--padding-cb {
+      @include pos-element($cb-padding, $cb-padding, rgb(105, 118, 190));
+    }
+    &--content-cb {
+      @include pos-element($cb-content, $cb-content, rgb(213, 119, 231));
+    }
+
+    &--margin-bb {
+      @include pos-element($bb-margin, $bb-margin, rgb(187, 101, 101));
+    }
+    &--border-bb {
+      @include pos-element($bb-border, $bb-border, rgb(208, 255, 0));
+    }
+    &--padding-bb {
+      @include pos-element($bb-padding, $bb-padding, rgb(105, 118, 190));
+    }
+    &--content-bb {
+      @include pos-element($bb-content, $bb-content, rgb(213, 119, 231));
+    }
+
+    // Стили для подписей
+    &--margin-cb,
+    &--border-cb,
+    &--padding-cb,
+    &--margin-bb,
+    &--border-bb,
+    &--padding-bb {
+      &::before {
+        content: attr(data-label);
+        position: absolute;
+        top: -0.2em;
+        font-size: 0.75em;
+        font-weight: 600;
+        text-transform: uppercase;
+        color: var(--color-black);
+        white-space: nowrap;
+        z-index: 10;
+      }
+    }
+  }
+  &--topic-bb {
+    margin: auto 0;
+  }
+}

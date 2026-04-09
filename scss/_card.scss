@@ -1,0 +1,25 @@
+.card {
+  // display: grid;
+  &__demo {
+    contain: layout style paint;
+    padding: var(--spacing-xs);
+    margin-inline: var(--spacing-xs);
+    display: inline-flex;
+    flex-wrap: wrap;
+    background-color: var(--color-bg-block);
+    border: var(--border);
+    border-radius: var(--border-radius-small);
+    gap: var(--spacing-gap);
+    position: relative;
+    max-width: 100%; /* ← Не вылезать за родителя */
+    &-item {
+      @include flex-element(100px, 30px);
+      overflow: hidden;
+    }
+  }
+  &__caption {
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: var(--color-bg-secondary);
+    font-size: var(--font-size-base);
+  }
+}

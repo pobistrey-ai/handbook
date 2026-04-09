@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <title>title</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="/" class="site-header__logo">HTML/CSS/JS Handbook</a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ОСНОВЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="selectors.html"> Селекторы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Каскад и специфичность</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Единицы измерения</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Переменные</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">МАКЕТ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="display.html#topic-box-sizing"> Блочная модель</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="display.html"> Display и Поток</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="flexbox.html"> Flexbox</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="grid.html"> Grid</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="position.html"> Позиционирование</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="float.html">Float и обтекание</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="colors.html"> Цвета и фон</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Шрифт и текст</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="bordershadow.html"> Границы и тени</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="images.html"> Изображения и медиа</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="transfrom.html"> Трансформация</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="dropcap.html">Буквица</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Кнопки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Формы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Карточки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Таблицы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Списки</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">СЕРВИС</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="adaptability.html">Адаптивность</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Медиа-запросы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Сброс стилей</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Доступность</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">Java script</button>
+            <ul class="nav__dropdown">
+              <span class="content-section__nav-label">Старт:</span>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Где писать JS</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Консоль и логирование</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Переменные</a></li>
+              <span class="content-section__nav-label">DOM:</span>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Поиск элементов</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">События</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Классы</a></li>
+
+              <!-- 
+<div class="content-section__nav-group">
+  <span class="content-section__nav-label">Практика:</span>
+  <a class="content-section__link" href="#js-task-theme">Задача: Тема</a>
+  <a class="content-section__link" href="#js-task-spoiler">Задача: Спойлер</a>
+</div> -->
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme-btn" id="theme-btn">🌓 Тема</button>
+    </header>
+
+    <aside class="site-aside">
+      <h3 class="site-aside__title">ASIDE</h3>
+      <p class="site-aside__content">Lorem ipsum dolor sit.</p>
+    </aside>
+
+    <main class="site-main" id="main-content">
+      <!-- СЕКЦИЯ-БЫСТРАЯ НАВИГАЦИЯ  -->
+      <section class="content-section">
+        <h2 class="content-section__title">Заголовок 2</h2>
+        <nav class="content-section__nav">
+          <p class="content-section__text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, cupiditate!</p>
+          <div class="content-section__nav-group">
+            Свойства 1:
+            <a class="content-section__link" href="#">Lorem.</a>
+            <a class="content-section__link" href="#">Lorem.</a>
+          </div>
+          <div class="content-section__nav-group">
+            Свойства 2:
+            <a class="content-section__link" href="#">Lorem.</a>
+            <a class="content-section__link" href="#">Lorem.</a>
+          </div>
+        </nav>
+      </section>
+
+      <!-- СЕКЦИЯ-КОНТЕНТ -->
+      <section class="content-section">
+        <details class="spoiler">
+          <summary class="spoiler__summary">
+            <h2 class="content-section__title">Заголовок 2</h2>
+          </summary>
+          <details class="spoiler spoiler--inner" id="#">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title">Заголовок 3</h3>
+              <p class="spoiler__text"></p>
+            </summary>
+            <div class="spoiler__content">
+              <article class="card">
+                <div class="card__demo">
+                  <div class="card__demo-item">content</div>
+                </div>
+                <div class="caption">caption</div>
+              </article>
+            </div>
+          </details>
+        </details>
+      </section>
+    </main>
+
+    <!-- ФУТЕР  -->
+    <footer class="site-footer">
+      <a href="/" class="footer__logo">HTML/CSS/JS Handbook</a>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="cssanatomy.html">cssanatomy</a></li>
+          <li class="nav__item"><a class="nav__link" href="colors.html">colors</a></li>
+          <li class="nav__item"><a class="nav__link" href="display.html">display</a></li>
+          <li class="nav__item"><a class="nav__link" href="fonts.html">fonts</a></li>
+          <li class="nav__item"><a class="nav__link" href="form.html">form</a></li>
+          <li class="nav__item"><a class="nav__link" href="list.html">list</a></li>
+          <li class="nav__item"><a class="nav__link" href="table.html">table</a></li>
+          <li class="nav__item"><a class="nav__link" href="inheritance.html">inheritance</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__info">
+        <address class="address">
+          <a class="address__link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+        </address>
+        <a class="footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram-канал</a>
+      </div>
+    </footer>
+    <script src="./script/theme.js"></script>
+  </body>
+</html>

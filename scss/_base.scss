@@ -1,0 +1,24 @@
+/* === СБРОС И БАЗА === */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-y: auto;
+  scroll-padding-top: 100px;
+  overflow-x: hidden; /* Защита от горизонтального скролла */
+}
+
+/* Убираем маркеры у списков (по умолчанию) */
+ul,
+ol {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}

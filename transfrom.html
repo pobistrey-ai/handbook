@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <title>transform</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="/" class="header__logo">HTML/CSS/JS Handbook</a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ОСНОВЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="selectors.html"> Селекторы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Каскад и специфичность</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Единицы измерения</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Переменные</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">МАКЕТ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item">
+                <a class="nav__link" href="display.html#topic-box-sizing"> Блочная модель</a>
+              </li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="display.html"> Display и Поток</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="flexbox.html"> Flexbox</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="grid.html"> Grid</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="position.html"> Позиционирование</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="float.html">Float и обтекание</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="colors.html"> Цвета и фон</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Шрифт и текст</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="bordershadow.html"> Границы и тени</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="transfrom.html"> Трансформация</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="dropcap.html">Буквица</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Кнопки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Формы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Карточки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Таблицы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Списки</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">СЕРВИС</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Медиа-запросы </a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Сброс стилей</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Доступность</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme-btn" id="theme-btn">🌓 Тема</button>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <h2 class="sidebar__title">ASIDE</h2>
+        <p class="sidebar__content">Lorem ipsum dolor sit.</p>
+      </aside>
+
+      <main class="main" id="main-content">
+        <!-- СЕКЦИЯ-БЫСТРАЯ НАВИГАЦИЯ  -->
+        <section class="content-section">
+          <h2 class="content-section__title">Заголовок 2</h2>
+          <nav class="content-section__nav">
+            <div class="content-section__nav-group">
+              <h2 class="content-section__title">Трансформации и анимации</h2>
+              <p class="content-section__text">
+                Свойства для изменения положения, размера, формы элементов и создания анимаций.
+              </p>
+
+              <!-- 2D TRANSFORM -->
+              <h2 class="content-section__subtitle">2D трансформации</h2>
+              <a class="content-section__link" href="#transform">transform (шортханд)</a>
+              <a class="content-section__link" href="#translate">translate()</a>
+              <a class="content-section__link" href="#scale">scale()</a>
+              <a class="content-section__link" href="#rotate">rotate()</a>
+              <a class="content-section__link" href="#skew">skew()</a>
+              <a class="content-section__link" href="#matrix">matrix()</a>
+              <a class="content-section__link" href="#transform-origin">transform-origin</a>
+
+              <!-- 3D TRANSFORM -->
+              <h2 class="content-section__subtitle">3D трансформации</h2>
+              <a class="content-section__link" href="#translate3d">translate3d()</a>
+              <a class="content-section__link" href="#scale3d">scale3d()</a>
+              <a class="content-section__link" href="#rotate3d">rotate3d()</a>
+              <a class="content-section__link" href="#rotateX">rotateX()</a>
+              <a class="content-section__link" href="#rotateY">rotateY()</a>
+              <a class="content-section__link" href="#rotateZ">rotateZ()</a>
+              <a class="content-section__link" href="#perspective">perspective</a>
+              <a class="content-section__link" href="#perspective-origin">perspective-origin</a>
+              <a class="content-section__link" href="#transform-style">transform-style</a>
+              <a class="content-section__link" href="#backface-visibility">backface-visibility</a>
+
+              <!-- TRANSITION -->
+              <h2 class="content-section__subtitle">Transition</h2>
+              <a class="content-section__link" href="#transition-property">property</a>
+              <a class="content-section__link" href="#transition-duration">duration</a>
+              <a class="content-section__link" href="#transition-timing-function">timing-function</a>
+              <a class="content-section__link" href="#transition-delay">delay</a>
+              <a class="content-section__link" href="#transition-shorthand">шортханд</a>
+              <a class="content-section__link" href="#cubic-bezier">cubic-bezier()</a>
+              <a class="content-section__link" href="#steps">steps()</a>
+
+              <!-- ANIMATION -->
+              <h2 class="content-section__subtitle">Animation</h2>
+              <a class="content-section__link" href="#keyframes">@keyframes</a>
+              <a class="content-section__link" href="#animation-name">name</a>
+              <a class="content-section__link" href="#animation-duration">duration</a>
+              <a class="content-section__link" href="#animation-timing-function">timing-function</a>
+              <a class="content-section__link" href="#animation-delay">delay</a>
+              <a class="content-section__link" href="#animation-iteration-count">iteration-count</a>
+              <a class="content-section__link" href="#animation-direction">direction</a>
+              <a class="content-section__link" href="#animation-fill-mode">fill-mode</a>
+              <a class="content-section__link" href="#animation-play-state">play-state</a>
+              <a class="content-section__link" href="#animation-shorthand">шортханд</a>
+
+              <!-- SCROLL-DRIVEN -->
+              <h2 class="content-section__subtitle">Scroll-driven анимации</h2>
+              <a class="content-section__link" href="#scroll-timeline">scroll-timeline</a>
+              <a class="content-section__link" href="#view-timeline">view-timeline</a>
+              <a class="content-section__link" href="#animation-timeline">animation-timeline</a>
+              <a class="content-section__link" href="#animation-range">animation-range</a>
+
+              <!-- ПРОИЗВОДИТЕЛЬНОСТЬ -->
+              <h2 class="content-section__subtitle">Производительность</h2>
+              <a class="content-section__link" href="#will-change">will-change</a>
+              <a class="content-section__link" href="#contain">contain</a>
+              <a class="content-section__link" href="#content-visibility">content-visibility</a>
+              <a class="content-section__link" href="#pointer-events">pointer-events</a>
+
+              <!-- ФИЛЬТРЫ -->
+              <h2 class="content-section__subtitle">Фильтры</h2>
+              <a class="content-section__link" href="#filter">filter (шортханд)</a>
+              <a class="content-section__link" href="#filter-blur">blur()</a>
+              <a class="content-section__link" href="#filter-brightness">brightness()</a>
+              <a class="content-section__link" href="#filter-contrast">contrast()</a>
+              <a class="content-section__link" href="#filter-grayscale">grayscale()</a>
+              <a class="content-section__link" href="#filter-hue-rotate">hue-rotate()</a>
+              <a class="content-section__link" href="#filter-invert">invert()</a>
+              <a class="content-section__link" href="#filter-saturate">saturate()</a>
+              <a class="content-section__link" href="#filter-sepia">sepia()</a>
+              <a class="content-section__link" href="#filter-drop-shadow">drop-shadow()</a>
+              <a class="content-section__link" href="#backdrop-filter">backdrop-filter</a>
+            </div>
+          </nav>
+        </section>
+
+        <!-- СЕКЦИЯ-КОНТЕНТ -->
+        <!-- VISUAL  -->
+        <section class="content-section">
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h2 class="content-section__title">Визуальные эффекты</h2>
+            </summary>
+
+            <!-- Opacity -->
+            <details class="spoiler spoiler--inner" id="opacity">
+              <summary class="spoiler__summary">
+                <h2 class="spoiler__title">opacity</h2>
+                <p class="spoiler__text">
+                  регулирует непрозрачность <strong>всего элемента</strong> и <strong>всех</strong> дочерних. Синтаксис:
+                  opacity: 0. Допустимые значения 0 - 1, где 0 полностью прозрачный. opacity меньше 1 создаёт новый
+                  контекст наложения. Это может сломать z-index.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--checkerboard">
+                    <div class="card__demo-item card__demo-item--opacity-100">opacity: 1;</div>
+                    <div class="card__demo-item card__demo-item--opacity-50">
+                      <div>opacity: 0.5;</div>
+                    </div>
+                    <div class="card__demo-item card__demo-item--opacity-0">opacity: 0;</div>
+                  </div>
+                  <div class="caption">caption</div>
+                </article>
+              </div>
+            </details>
+
+            <!-- Transparent       -->
+            <details class="spoiler spoiler--inner" id="transparency">
+              <summary class="spoiler__summary">
+                <h2 class="spoiler__title">transparent</h2>
+                <p class="spoiler__text">
+                  transparent — это ключевое слово CSS, оно делает прозрачным только конкретное свойство, к которому
+                  применено. Это не цвет, а специальное значение, означающее «полную прозрачность любого цвета».
+                  transparent можно применять во многих свойствах, где ожидается цвет. Синтаксис: background:
+                  transparent. В "чистом" виде Использовать для полной прозрачности. Для анимации (когда нужно плавно
+                  менять прозрачность) — rgba().
+                  <strong>Важно:</strong> делает прозрачным только свойство (фон, цвет, граница), НЕ элемент!
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--checkerboard">
+                    <div class="card__demo-item card__demo-item--transparent">background-color: transparent</div>
+                    <div class="card__demo-item card__demo-item--transparent1">rgba(100, 100, 100, 0.3)</div>
+                    <div class="card__demo-item card__demo-item--transparent2">rgba(100, 100, 100, 0.6)</div>
+                    <div class="card__demo-item card__demo-item--transparent3">rgba(100, 100, 100, 0.9)</div>
+                  </div>
+                  <div class="caption">background-color: transparent; (Полностью прозрачный фон)</div>
+                </article>
+              </div>
+            </details>
+
+            <!-- visibility  -->
+            <details class="spoiler spoiler--inner" id="visibility">
+              <summary class="spoiler__summary">
+                <h2 class="spoiler__title">visibility</h2>
+                <p class="spoiler__text">Управляет видимостью элемента в документе, не удаляя его из потока.</p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo">
+                    <div class="card__demo-item">content</div>
+                  </div>
+                  <div class="caption">caption</div>
+                </article>
+              </div>
+            </details>
+          </details>
+        </section>
+      </main>
+    </div>
+
+    <!-- ФУТЕР  -->
+    <footer class="footer">
+      <a href="/" class="footer__logo">HTML/CSS/JS Handbook</a>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="cssanatomy.html">cssanatomy</a></li>
+          <li class="nav__item"><a class="nav__link" href="colors.html">colors</a></li>
+          <li class="nav__item"><a class="nav__link" href="display.html">display</a></li>
+          <li class="nav__item"><a class="nav__link" href="fonts.html">fonts</a></li>
+          <li class="nav__item"><a class="nav__link" href="form.html">form</a></li>
+          <li class="nav__item"><a class="nav__link" href="list.html">list</a></li>
+          <li class="nav__item"><a class="nav__link" href="table.html">table</a></li>
+          <li class="nav__item"><a class="nav__link" href="inheritance.html">inheritance</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__info">
+        <address class="address">
+          <a class="address__link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+        </address>
+        <a class="footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram-канал</a>
+      </div>
+    </footer>
+    <script src="./script/theme.js"></script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+.site-header {
+  width: 100%;
+  grid-area: header;
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  background-color: var(--color-nav);
+}
+.site-header,
+.nav__trigger:hover {
+  box-shadow: var(--shadow-nav);
+}
+
+// MODAL WINDOW MENU
+.site-menu-modal {
+  display: none;
+
+  &__content {
+  }
+  &__header {
+    padding-inline: var(--spacing-md);
+  }
+  &__title {
+  }
+  &__nav {
+  }
+  &__spoiler {
+  }
+  // CROSS
+  &__close {
+  }
+  // BUTTON
+  &-btn {
+  }
+  // DROP-DOWN MENU (ul)
+  &__dropdown {
+  }
+  // DROP-DOWN MENU ITEM (li)
+  &__dropdown-item {
+  }
+  &__link {
+  }
+}

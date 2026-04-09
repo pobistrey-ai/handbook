@@ -1,0 +1,116 @@
+.card__demo {
+  &--shadow {
+    padding-block: 2rem;
+    gap: 2rem;
+    background-color: var(--color-card-bg);
+  }
+  &-item-box {
+    @include flex-element(100px, 100px);
+
+    // SHADOW
+    &--shadow-glow {
+      box-shadow: 0 0 20px black;
+    }
+    &--shadow-hovering {
+      box-shadow: 0 8px 10px rgba(0, 0, 0, 0.8);
+    }
+    &--shadow-retro {
+      box-shadow: 8px 8px 0px #000;
+    }
+    &--shadow-inset {
+      box-shadow: 0 0 15px 10px rgba(0, 0, 0, 0.5) inset;
+    }
+    &--shadow-mutli {
+      box-shadow:
+        0 0 5px red,
+        0 0 10px blue,
+        0 0 20px black;
+    }
+    &--shadow-circle {
+      border-radius: 50%;
+      box-shadow: 8px 15px 5px black;
+    }
+  }
+  &-item {
+    // WIDTH
+    &--width-thin {
+      border-width: thin;
+    }
+    &--width-medium {
+      border-width: medium;
+    }
+    &--width-thick {
+      border-width: thick;
+    }
+    &--width-size {
+      border-width: 10px;
+    }
+    // STYLE
+    &--style-solid,
+    &--style-dashed,
+    &--style-dotted,
+    &--style-double,
+    &--style-hidden {
+      border-width: 6px;
+    }
+    &--style-solid {
+      border-style: solid;
+    }
+    &--style-dashed {
+      border-style: dashed;
+    }
+    &--style-dotted {
+      border-style: dotted;
+    }
+    &--style-double {
+      border-style: double;
+    }
+    &--style-hidden {
+      border-style: hidden;
+    }
+    &--style-ridge {
+      border-style: ridge;
+      border-width: 6px;
+    }
+    &--style-inset {
+      border-style: inset;
+      border-width: 6px;
+    }
+    &--style-outset {
+      border-style: outset;
+      border-width: 6px;
+    }
+    &--border-color {
+      border-width: 6px;
+      border-color: rgb(11, 68, 124);
+    }
+    &--color-currentcolor {
+      border-width: 6px;
+      color: white;
+      border-color: currentColor;
+    }
+    &--shortcut {
+      border: 4px dotted blue;
+    }
+    &--individual-top {
+      border-top: 4px dashed blueviolet;
+    }
+    &--individual-bottom {
+      border-bottom: 4px solid greenyellow;
+    }
+    &--individual-border-bottom-color {
+      border-bottom-color: red;
+      border-width: 4px;
+    }
+    // RADIUS
+    &--border-radius10 {
+      border-radius: 10px;
+    }
+    &--border-radius50 {
+      border-radius: 50%;
+    }
+    &--border-radius1234 {
+      border-radius: 10px 20px 30px 40px;
+    }
+  }
+}

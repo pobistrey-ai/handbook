@@ -1,0 +1,155 @@
+.card__demo {
+  &-item {
+    &--grid-element {
+      @include element-reset;
+    }
+
+    &--size {
+      @include flex-element(30px, 30px);
+    }
+    &--modifiable-stretch {
+      height: auto;
+      min-width: 0;
+      min-height: 0;
+    }
+    &--modifiable {
+      height: auto;
+      min-width: 0;
+      min-height: 0;
+    }
+    &--modifiable-01 {
+      width: 100px;
+      height: 30px;
+    }
+    &--modifiable-03 {
+      width: 100px;
+      height: 50px;
+    }
+    &--modifiable-02 {
+      width: 100px;
+      height: 70px;
+    }
+    &--modifiable-text-02 {
+      width: 100px;
+      height: 50px;
+    }
+    &--modifiable-text-03 {
+      width: 100px;
+      height: 70px;
+    }
+    &--modifiable-text-01 {
+      width: 100px;
+      height: 90px;
+    }
+  }
+
+  &--wrap {
+    flex-wrap: wrap;
+  }
+  &--wrap-reverse {
+    flex-wrap: wrap-reverse;
+  }
+  &--wrap-reverse-row {
+    flex-wrap: wrap-reverse;
+    flex-direction: row-reverse;
+  }
+
+  &--flex-justify-start,
+  &--flex-justify-end,
+  &--flex-justify-center,
+  &--flex-between,
+  &--flex-around,
+  &--flex-evenly {
+    flex: 1;
+  }
+
+  &--flex-justify-start {
+    justify-content: start;
+  }
+
+  &--flex-justify-end {
+    justify-content: end;
+  }
+
+  &--flex-justify-center {
+    justify-content: center;
+  }
+
+  &--flex-between {
+    justify-content: space-between;
+    padding-inline: 0;
+  }
+
+  &--flex-around {
+    justify-content: space-around;
+    padding-inline: 0;
+  }
+
+  &--flex-evenly {
+    justify-content: space-evenly;
+    padding-inline: 0;
+  }
+
+  &--flex-stretch,
+  &--flex-align-start,
+  &--flex-align-end,
+  &--flex-align-center,
+  &--flex-align-baseline {
+    max-width: 40%;
+    height: 130px;
+    // justify-content: space-between;
+  }
+
+  &--flex-align-start {
+    align-items: start;
+  }
+
+  &--flex-align-end {
+    align-items: end;
+  }
+
+  &--flex-align-center {
+    align-items: center;
+  }
+
+  &--flex-align-baseline {
+    align-items: baseline;
+  }
+
+  &--content-start,
+  &--content-center,
+  &--content-end,
+  &--content-between,
+  &--content-around,
+  &--content-evenly,
+  &--content-stretch {
+    max-width: 40%;
+    flex-wrap: wrap;
+    height: 130px;
+  }
+  &--content-start {
+    align-content: start;
+  }
+
+  &--content-center {
+    align-content: center;
+  }
+
+  &--content-end {
+    align-content: end;
+  }
+
+  &--content-between {
+    align-content: space-between;
+  }
+
+  &--content-around {
+    align-content: space-around;
+    padding-block: 0;
+  }
+
+  &--content-evenly {
+    align-content: space-evenly;
+    padding-block: 0;
+  }
+}

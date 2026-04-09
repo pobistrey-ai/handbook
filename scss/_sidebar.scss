@@ -1,0 +1,8 @@
+.site-aside {
+  grid-area: sidebar;
+  border: var(--border);
+  border-radius: var(--border-radius);
+  position: sticky;
+  max-height: 80vh;
+  top: 60px;
+}

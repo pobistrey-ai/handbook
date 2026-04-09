@@ -1,0 +1,27 @@
+@import "variables";
+@import "mixins";
+@import "normalize";
+@import "fonts";
+@import "base";
+@import "layout";
+@import "utils";
+@import "header";
+@import "footer";
+@import "main";
+@import "sidebar";
+@import "card";
+@import "nav";
+@import "spoiler";
+@import "button";
+@import "media-query";
+
+// СТРАНИЦЫ
+@import "./pages/display-page";
+@import "./pages/position-page";
+@import "./pages/boxmodel";
+@import "./pages/grid";
+@import "./pages/bordershadow";
+@import "./pages/colors";
+@import "./pages/display";
+@import "./pages/flexbox";
+@import "./pages/adaptability";

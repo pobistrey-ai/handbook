@@ -1,0 +1,40 @@
+.spoiler {
+  border-radius: var(--border-radius);
+  margin-bottom: var(--spacing-xs);
+  padding-block: var(--spacing-xs);
+  padding-inline: var(--spacing-xs);
+  background-color: var(--color-card-bg);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  &__content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+  &--nested {
+    background-color: var(--color-spoiler);
+  }
+  &--nested:hover {
+    background-color: var(--color-card-hover);
+    box-shadow: var(--spoiler-hover-shadow);
+  }
+  &__subtitle {
+    text-decoration: underline;
+  }
+  &__summary {
+    cursor: pointer;
+    list-style: none;
+    &::-webkit-details-marker {
+      display: none; /* Убирает стандартный треугольник (Chrome/Safari) */
+    }
+  }
+
+  // &[open] &__content {
+  //   grid-template-rows: 1fr;
+  // }
+}

@@ -1,0 +1,83 @@
+/* === ГЛОБАЛЬНАЯ ЗАЩИТА КОНТЕНТА === */
+
+/* Медиа */
+img,
+video,
+iframe,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Код */
+pre,
+code {
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+/* Таблицы */
+table {
+  max-width: 100%;
+  border-collapse: collapse;
+}
+.table-wrapper {
+  overflow-x: auto;
+  display: block;
+}
+
+/* Текст */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+/* Контейнеры */
+.main,
+.layout,
+.content-section {
+  min-width: 0;
+}
+
+/* Заголовок пункта (можно сделать жирным, с отступом) */
+.spoiler-list__item-title {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--color-primary);
+}
+
+/* Вложенный список */
+.spoiler-list__sublist {
+  margin: 0 0 12px 20px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Элементы вложенного списка */
+.spoiler-list__sublist-item {
+  margin: 6px 0;
+  font-weight: normal;
+  line-height: 1.4;
+  list-style: disc;
+}
+
+/* <code> внутри */
+.spoiler-list__sublist-item code {
+  background: #f0f0f0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "Courier New", monospace;
+  font-size: 0.9em;
+}
+// * {
+//   outline: 1px solid red;
+// }

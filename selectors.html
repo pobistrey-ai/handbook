@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <title>Selectors</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
+  </head>
+  <body>
+    <!-- <a href="#main-content" class="skip-link">Перейти к содержанию</a> -->
+    <header class="header">
+      <a href="/" class="header__logo">HTML/CSS/JS Handbook</a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ОСНОВЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="selectors.html"> Селекторы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Каскад и специфичность</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="blockmodel.html"> Блочная модель</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Единицы измерения</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Переменные</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">МАКЕТ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="display.html"> Display и Поток</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Flexbox</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="grid.html"> Grid</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="position.html"> Позиционирование</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Слои (Z-index)</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="colors.html"> Цвета и фон</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Шрифт и текст</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Границы и тени</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Трансформация</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Кнопки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Формы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Карточки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Таблицы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Списки</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">СЕРВИС</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Медиа-запросы </a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Сброс стилей</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Доступность</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme" id="theme-btn">🌓 Тема</button>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <h3 class="sidebar__title">ASIDE</h3>
+        <p class="sidebar__content">Lorem ipsum dolor sit.</p>
+      </aside>
+
+      <main class="main" id="main-content">
+        <section class="content-section">
+          <h2 class="content-section__title">Селекторы</h2>
+          <nav class="content-section__nav">
+            <p class="content-section__text">Свойства, селекторы, значения</p>
+            <p class="content-section__text">
+              <a class="content-section__link" href="#base-selector">Основные селекторы</a> •
+              <a class="content-section__link" href="#additional">Дополнительные</a> •
+              <a class="content-section__link" href="#group">Группирование</a> •
+              <a class="content-section__link" href="#Combinators">Комбинаторы</a>
+            </p>
+          </nav>
+        </section>
+
+        <section class="section">
+          <details class="spoiler spoiler--inner">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="width-height">Основные селекторы</h3>
+            </summary>
+            <div class="spoiler__content">
+              <article class="card">
+                <ol class="list">
+                  <li class="list__item">селектор {свойство: значение;} (Общее)</li>
+                  <li class="list__item">tag {свойство: значение;} (Обращение по тегу)</li>
+                  <li class="list__item">.class {свойство: значение;} (Обращение по классу)</li>
+                  <li class="list__item">#id {свойство: значение;} (Уникальный идентефикатор)</li>
+                </ol>
+              </article>
+            </div>
+          </details>
+          <details class="spoiler spoiler--inner">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="width-height">Дополнительные</h3>
+            </summary>
+            <div class="spoiler__content">
+              <article class="card">
+                <ol class="list">
+                  <li class="list__item">* {свойство: значение;} (Универсальный. Выбирает ВСЕ элементы страницы)</li>
+                  <li class="list__item">
+                    [type="text"] {свойство: значение;} (Выбирает элементы с конкретным атрибутом.)
+                  </li>
+                  <li class="list__item">
+                    a:hover {свойство: значение;} (Псевдокласс:выбирает элемент в особом состоянии )
+                  </li>
+                  <li class="list__item">
+                    p::before {свойство: значение;} (Псевдоэлемент:создает виртуальный элемент внутри (для иконок или
+                    украшений))
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </details>
+
+          <details class="spoiler spoiler--inner">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="group">Группировка</h3>
+            </summary>
+            <div class="spoiler__content">
+              <article class="card">
+                <ol class="list">
+                  <li class="list__item">
+                    h1, h2, h3 {свойство: значение;} (Применяет одно правило сразу к нескольким разным селекторам)
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </details>
+
+          <details class="spoiler spoiler--inner">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="width-height">Комбинаторы</h3>
+            </summary>
+            <div class="spoiler__content">
+              <article class="card">
+                <ol class="list">
+                  <li class="list__item">
+                    div p {свойство: значение;} (Потомок через пробел): все &lt;p&gt; внутри&lt;div&gt; (Выбирает ВСЕХ
+                    потомков)
+                  </li>
+                  <li class="list__item">
+                    div > p {свойство: значение;} (Дети через (>): только &lt;p&gt;, которые лежат в &lt;div&gt;
+                    напрямую.(Выбирает только детей))
+                  </li>
+                  <li class="list__item">
+                    h1 + p {свойство: значение;} ((+) параграф, который стоит сразу после заголовка)
+                  </li>
+                  <li class="list__item">h1 ~ p {свойство: значение;} (Все параграфы после заголовка)</li>
+                </ol>
+              </article>
+            </div>
+          </details>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <a href="/" class="footer__logo">HTML/CSS/JS Handbook</a>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="cssanatomy.html">cssanatomy</a></li>
+          <li class="nav__item"><a class="nav__link" href="colors.html">colors</a></li>
+          <li class="nav__item"><a class="nav__link" href="display.html">display</a></li>
+          <li class="nav__item"><a class="nav__link" href="fonts.html">fonts</a></li>
+          <li class="nav__item"><a class="nav__link" href="form.html">form</a></li>
+          <li class="nav__item"><a class="nav__link" href="list.html">list</a></li>
+          <li class="nav__item"><a class="nav__link" href="table.html">table</a></li>
+          <li class="nav__item"><a class="nav__link" href="inheritance.html">inheritance</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__info">
+        <address class="address">
+          <a class="address__link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+        </address>
+        <a class="footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram-канал</a>
+      </div>
+    </footer>
+    <script src="./script/theme.js"></script>
+  </body>
+</html>

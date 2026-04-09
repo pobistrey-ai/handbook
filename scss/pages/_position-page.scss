@@ -1,0 +1,179 @@
+.pos-demo {
+  @include pos-element(80%, 6rem, var(--color-white));
+  &__item {
+    &--static {
+      @include pos-element(100%, 2rem, gray);
+      border: none;
+      outline: 1px solid;
+    }
+    &--absolute {
+      @include pos-element(80%, 2rem, gray);
+      outline: 1px solid;
+      border: none;
+    }
+    &--absolute:nth-last-of-type(2) {
+      position: absolute;
+      top: 3.5rem;
+      left: 4rem;
+    }
+    &--relative {
+      @include pos-element(80%, 2rem, gray);
+      border: 1px solid var(--color-black);
+    }
+    &--relative:nth-last-of-type(2) {
+      position: relative;
+      top: 3.5rem;
+      left: 4rem;
+    }
+    &--fixed {
+      @include pos-element(80%, 2rem, rgb(201, 201, 201));
+      border: none;
+      outline: 1px solid;
+    }
+    &--fixed:nth-last-of-type(15) {
+      position: sticky;
+      top: 0;
+      left: 10px;
+      background-color: brown;
+    }
+    &--spacer {
+      background-color: white;
+      outline: none;
+    }
+
+    &--sticky {
+      @include pos-element(80%, 2rem, rgb(201, 201, 201));
+      border: none;
+      outline: 1px solid;
+    }
+    &--sticky:nth-last-of-type(10) {
+      position: sticky;
+      top: 0;
+      background-color: brown;
+      outline: 1px solid;
+    }
+    &--Offset {
+      @include pos-element(80px, 80px, white);
+      border: 1px dashed var(--color-black);
+    }
+
+    &--top {
+      position: relative;
+      background-color: var(--color-square);
+      top: 2rem;
+      right: 2rem;
+      border: none;
+      border: 1px solid var(--color-black);
+    }
+    &--right {
+      position: relative;
+      background-color: var(--color-square);
+      right: 2rem;
+      bottom: 2rem;
+      border: none;
+      border: 1px solid var(--color-black);
+    }
+    &--bottom {
+      position: relative;
+      background-color: var(--color-square);
+      bottom: 2rem;
+      left: 2rem;
+      border: none;
+      border: 1px solid var(--color-black);
+    }
+    &--left {
+      position: relative;
+      background-color: var(--color-square);
+      left: 2rem;
+      top: 2rem;
+      border: none;
+      border: 1px solid var(--color-black);
+    }
+    &--inset {
+      position: relative;
+      background-color: var(--color-square);
+      inset: 1rem 1rem 2rem 3rem;
+      border: none;
+      border: 1px solid var(--color-black);
+    }
+    &--Stacking-z0,
+    &--Stacking-z1,
+    &--Stacking-z2,
+    &--Stacking-z3,
+    &--Stacking-z4 {
+      @include pos-element(80px, 80px, white);
+      border: none;
+      position: absolute;
+      outline: 1px solid black;
+    }
+    &--Stacking-z0 {
+      background-color: rgb(255, 0, 0);
+      opacity: 0.7;
+      z-index: -1;
+    }
+    &--Stacking-z1 {
+      background-color: aqua;
+      z-index: 4;
+      top: 80px;
+      left: 80px;
+    }
+    &--Stacking-z2 {
+      background-color: blueviolet;
+      opacity: 0.7;
+      z-index: 3;
+      top: 60px;
+      left: 60px;
+    }
+    &--Stacking-z3 {
+      background-color: chartreuse;
+      opacity: 0.7;
+      z-index: 2;
+      top: 40px;
+      left: 40px;
+    }
+    &--Stacking-z4 {
+      background-color: chocolate;
+      z-index: 1;
+      top: 20px;
+      left: 20px;
+    }
+  }
+  &--absolute {
+    position: relative;
+    @include pos-element(80%, 10rem, white);
+    border: 1px dashed var(--color-black);
+  }
+  &--relative {
+    position: relative;
+    @include pos-element(80%, 10rem, white);
+    border: 1px dashed var(--color-black);
+  }
+  &--fixed {
+    @include pos-element(80%, 10rem, white);
+    border: 1px dashed var(--color-black);
+
+    overflow: auto;
+  }
+  &--sticky {
+    @include pos-element(80%, 10rem, white);
+    border: 1px dashed var(--color-black);
+    overflow: auto;
+  }
+  &--Offset {
+    @include pos-element(90%, 12rem, white);
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    border: 1px dashed var(--color-black);
+  }
+  &--Stacking {
+    @include pos-element(40%, 12rem, white);
+    position: relative;
+    opacity: 0.8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}

@@ -1,0 +1,20 @@
+.card__demo {
+  &--fluid-layout {
+    @include pos-element(100%, 10rem, var(--color-white));
+  }
+
+  &-item {
+    &--fluid-layout {
+      @include flex-element(50%, auto);
+      display: flex;
+      flex-direction: column;
+      overflow: auto;
+      resize: horizontal;
+      max-width: 100%;
+    }
+    &--subitem {
+      @include flex-element(50%, auto);
+      min-width: 150px;
+    }
+  }
+}

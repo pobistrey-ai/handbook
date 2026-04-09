@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>position</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="/" class="header__logo">HTML/CSS/JS Handbook</a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ОСНОВЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="selectors.html"> Селекторы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Каскад и специфичность</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="blockmodel.html"> Блочная модель</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Единицы измерения</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Переменные</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">МАКЕТ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="display.html"> Display и Поток</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="flexbox.html"> Flexbox</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="grid.html"> Grid</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="position.html"> Позиционирование</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Слои (Z-index)</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="colors.html"> Цвета и фон</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Шрифт и текст</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Границы и тени</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Трансформация</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Кнопки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Формы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Карточки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Таблицы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Списки</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">СЕРВИС</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Медиа-запросы </a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Сброс стилей</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Доступность</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme" id="theme-btn">🌓 Тема</button>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <h3 class="sidebar__title">Навигация ASIDE</h3>
+        <p class="sidebar__text">Здесь будет полезная информация ASIDE</p>
+      </aside>
+
+      <main class="main" id="main-content">
+        <section class="content-section">
+          <h2 class="content-section__title">Position</h2>
+          <nav class="content-section__nav">
+            <ol class="info-card__list">
+              position — это управление расположением элементов на веб-странице, которое позволяет:
+              <li class="info-card__item">
+                Перемещать элементы относительно их обычного места, относительно родителя или относительно окна браузера
+              </li>
+              <li class="info-card__item">Накладывать элементы друг на друга (изменять порядок слоев)</li>
+              <li class="info-card__item">
+                Фиксировать элементы на экране, чтобы они оставались видимыми при прокрутке
+              </li>
+              <li class="info-card__item">
+                Создавать сложные макеты с перекрытием и точным привязыванием к координатам
+              </li>
+            </ol>
+            <p class="content-section__text">
+              <strong>Суть позиционирования:</strong> Каждый элемент на странице изначально находится в обычном потоке
+              (normal flow) — то есть располагается естественным образом: блочные идут сверху вниз, строчные — слева
+              направо. Позиционирование позволяет <em>вырвать элемент из этого потока или сдвинуть его</em> относительно
+              обычного положения, задавая конкретные координаты..
+            </p>
+            <p class="content-section__text"><strong>Что можно делать с позиционированием:</strong></p>
+            <ol class="info-card__list">
+              <li class="info-card__item">Сдвигать элемент влево/вправо/вверх/вниз</li>
+              <li class="info-card__item">
+                Прикреплять элемент к определенной точке (например, к правому нижнему углу)
+              </li>
+              <li class="info-card__item">
+                Делать элемент "липким" (sticky), который сначала ведет себя обычно, а потом прилипает
+              </li>
+              <li class="info-card__item">Накладывать один элемент поверх другого</li>
+              <li class="info-card__item">Фиксировать элемент на экране (меню, которое всегда видно)</li>
+            </ol>
+
+            <p class="content-section__text">
+              Основные свойства: <a class="content-section__link" href="#position-static">position-static</a>
+              <a class="content-section__link" href="#position-absolute">position-absolute </a>
+              <a class="content-section__link" href="#position-relative">position-relative</a>
+              <a class="content-section__link" href="#position-fixed">position-fixed</a>
+              <a class="content-section__link" href="#position-sticky"> position-sticky</a>
+            </p>
+            <p class="content-section__text">
+              Координаты смещения:
+              <a class="content-section__link" href="#top"
+                >top, right, bottom, left, inset, inset-block, inset-inline</a
+              >
+            </p>
+
+            <p class="content-section__text">
+              Слои наложения: <a class="content-section__link" href="#z-index">z-index</a>
+            </p>
+          </nav>
+        </section>
+        <section class="content-section">
+          <!-- position-static  -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="position-static">position-static (По-умолчанию)</h3>
+              <p class="spoiler__text">
+                static — (по умолчанию) элемент в обычном потоке. top/left/right/bottom не работают. Занимает всю
+                ширину, как блочный.
+              </p>
+            </summary>
+            <div class="spoiler__content">
+              <article class="info-card">
+                <ol class="info-card__list">
+                  <li class="info-card__item">
+                    <div class="pos-demo pos-demo--static">
+                      <div class="pos-demo__item pos-demo__item--static">position: static;</div>
+                    </div>
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </details>
+          <!-- position-absolute -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="position-absolute">position-absolute</h3>
+              <p class="spoiler__text">
+                absolute — элемент вырван из потока. Позиционируется относительно ближайшего relative (или body, если
+                такого нет).Ширина по содержимому. Для absolute: Ищет ближайшего родителя с position: relative (или
+                absolute/fixed). Если не находит — позиционируется относительно body.
+              </p>
+            </summary>
+            <div class="spoiler__content">
+              <article class="info-card">
+                <ol class="info-card__list">
+                  <li class="info-card__item">
+                    <div class="pos-demo pos-demo--absolute">
+                      <div class="pos-demo__item pos-demo__item--absolute">position: relative;</div>
+                      <div class="pos-demo__item pos-demo__item--absolute">position: absolute;</div>
+                      <div class="pos-demo__item pos-demo__item--absolute">position: relative;</div>
+                    </div>
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </details>
+          <!-- position-relative -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="position-relative">position-relative</h3>
+              <p class="spoiler__text">
+                relative (относительное Позиционирование) — элемент в потоке, но может сдвигаться координатами.
+                Становится родителем для absolute.Занимает всю ширину, как блочный. Позиционируется относительно своего
+                исходного места в потоке.
+              </p>
+            </summary>
+            <div class="spoiler__content">
+              <article class="info-card">
+                <ol class="info-card__list">
+                  <li class="info-card__item">
+                    <div class="pos-demo pos-demo--relative">
+                      <div class="pos-demo__item pos-demo__item--relative">position: relative;</div>
+                      <div class="pos-demo__item pos-demo__item--relative">
+                        position: relative, top: 10px, left:10px;
+                      </div>
+                      <div class="pos-demo__item pos-demo__item--relative">position: relative;</div>
+                    </div>
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </details>
+          <!-- position-fixed -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="position-fixed">position-fixed</h3>
+              <p class="spoiler__text">
+                fixed — элемент вырван из потока. Позиционируется относительно окна браузера
+                <strong>окна браузера</strong> (viewport). Не двигается при скролле.
+              </p>
+            </summary>
+            <div class="spoiler__content">
+              <article class="info-card">
+                <ol class="info-card__list">
+                  <li class="info-card__item">
+                    <em>
+                      «В этом демо используется position: sticky для имитации поведения fixed внутри контейнера. В
+                      реальном проекте position: fixed позиционируется относительно окна браузера (viewport), а не
+                      родителя».
+                    </em>
+                    <div class="pos-demo pos-demo--fixed">
+                      <div class="pos-demo__item pos-demo__item--fixed">position: fixed;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed pos-demo__item--spacer"></div>
+                      <div class="pos-demo__item pos-demo__item--fixed pos-demo__item--spacer"></div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--fixed">position: static;</div>
+                    </div>
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </details>
+          <!-- position-sticky -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="position-sticky">position-sticky</h3>
+              <p class="spoiler__text">
+                sticky — гибрид relative и fixed. Работает как relative, пока не доскроллили до порога, затем
+                «прилипает». Для sticky: Позиционируется относительно ближайшего скролл-контейнера (родителя).
+              </p>
+            </summary>
+            <div class="spoiler__content">
+              <article class="info-card">
+                <ol class="info-card__list">
+                  <li class="info-card__item">
+                    <em> «А здесь уже настоящий position: sticky ;)» </em>
+                    <div class="pos-demo pos-demo--sticky">
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: sticky;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                      <div class="pos-demo__item pos-demo__item--sticky">position: static;</div>
+                    </div>
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </details>
+        </section>
+        <!-- Координаты смещения (Offset Properties) -->
+        <section class="content-section">
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="top">Координаты смещения (Offset Properties)</h3>
+              <p class="spoiler__text">
+                Работают только если position ≠ static. Аналог justify-content / align-items, но для точного указания
+                места. Так же можно использовать inset-block, inset-inline.
+              </p>
+            </summary>
+            <div class="spoiler__content">
+              <article class="info-card">
+                <ol class="info-card__list">
+                  <li class="info-card__item">
+                    <div class="pos-demo pos-demo--Offset">
+                      <div class="pos-demo__item pos-demo__item--Offset">
+                        <div class="pos-demo__item pos-demo__item--Offset pos-demo__item--top">
+                          top: 2rem; right: 2rem;
+                        </div>
+                      </div>
+                      <div class="pos-demo__item pos-demo__item--Offset">
+                        <div class="pos-demo__item pos-demo__item--Offset pos-demo__item--right">
+                          right: 2rem; bottom: 2rem;
+                        </div>
+                      </div>
+                      <div class="pos-demo__item pos-demo__item--Offset">
+                        <div class="pos-demo__item pos-demo__item--Offset pos-demo__item--bottom">
+                          bottom: 2rem; left: 2rem;
+                        </div>
+                      </div>
+                      <div class="pos-demo__item pos-demo__item--Offset">
+                        <div class="pos-demo__item pos-demo__item--Offset pos-demo__item--left">
+                          left: 2rem; top: 2rem;
+                        </div>
+                      </div>
+                      <div class="pos-demo__item pos-demo__item--Offset">
+                        <div class="pos-demo__item pos-demo__item--Offset pos-demo__item--inset">
+                          inset: 1rem 1rem 2rem 3rem;
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </details>
+        </section>
+        <!-- Слои наложения (Stacking Context) -->
+        <section class="content-section">
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h3 class="spoiler__title" id="z-index">Слои наложения (Stacking Context)</h3>
+              <p class="spoiler__text">
+                Когда элементы накладываются друг на друга (из-за absolute или перекрытия потоков). Элемент должен быть
+                позиционирован. Не работает с position-static (значением по-умолчанию). z-index: -1 - ЗА белым фоном.
+              </p>
+            </summary>
+            <div class="spoiler__content">
+              <article class="info-card">
+                <ol class="info-card__list">
+                  <li class="info-card__item">
+                    <div class="pos-demo pos-demo--Stacking">
+                      <div class="pos-demo__item pos-demo__item--Stacking-z1">z-index: 4;</div>
+                      <div class="pos-demo__item pos-demo__item--Stacking-z2">z-index: 3;</div>
+                      <div class="pos-demo__item pos-demo__item--Stacking-z3">z-index: 2;</div>
+                      <div class="pos-demo__item pos-demo__item--Stacking-z4">z-index: 1;</div>
+                      <div class="pos-demo__item pos-demo__item--Stacking-z0">z-index: -1;</div>
+                    </div>
+                  </li>
+                </ol>
+              </article>
+            </div>
+          </details>
+        </section>
+      </main>
+    </div>
+    <footer class="footer">
+      <a href="/" class="footer__logo">HTML/CSS/JS Handbook</a>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="cssanatomy.html">cssanatomy</a></li>
+          <li class="nav__item"><a class="nav__link" href="colors.html">colors</a></li>
+          <li class="nav__item"><a class="nav__link" href="display.html">display</a></li>
+          <li class="nav__item"><a class="nav__link" href="fonts.html">fonts</a></li>
+          <li class="nav__item"><a class="nav__link" href="form.html">form</a></li>
+          <li class="nav__item"><a class="nav__link" href="list.html">list</a></li>
+          <li class="nav__item"><a class="nav__link" href="table.html">table</a></li>
+          <li class="nav__item"><a class="nav__link" href="inheritance.html">inheritance</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__info">
+        <address class="address">
+          <a class="address__link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+        </address>
+        <a class="footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram-канал</a>
+      </div>
+    </footer>
+    <script src="./script/theme.js"></script>
+  </body>
+</html>

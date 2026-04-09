@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>display</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+      <a href="/" class="header__logo">HTML/CSS/JS Handbook</a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ОСНОВЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="selectors.html"> Селекторы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Каскад и специфичность</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Единицы измерения</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Переменные</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">МАКЕТ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="display.html#topic-box-sizing"> Блочная модель</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="display.html"> Display и Поток</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="flexbox.html"> Flexbox</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="grid.html"> Grid</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="position.html"> Позиционирование</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="float.html">Float и обтекание</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="colors.html"> Цвета и фон</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Шрифт и текст</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="bordershadow.html"> Границы и тени</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="images.html"> Изображения и медиа</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="transfrom.html"> Трансформация</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="dropcap.html">Буквица</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Кнопки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Формы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Карточки</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Таблицы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Списки</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">СЕРВИС</button>
+            <ul class="nav__dropdown">
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Адаптивность</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Медиа-запросы</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Сброс стилей</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Доступность</a></li>
+            </ul>
+          </li>
+
+          <li class="nav__item">
+            <button class="nav__trigger" type="button">Java script</button>
+            <ul class="nav__dropdown">
+              <span class="content-section__nav-label">Старт:</span>
+
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Где писать JS</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Консоль и логирование</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Переменные</a></li>
+              <span class="content-section__nav-label">DOM:</span>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Поиск элементов</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">События</a></li>
+              <li class="nav__dropdown-item"><a class="nav__link" href="#">Классы</a></li>
+
+              <!-- 
+<div class="content-section__nav-group">
+  <span class="content-section__nav-label">Практика:</span>
+  <a class="content-section__link" href="#js-task-theme">Задача: Тема</a>
+  <a class="content-section__link" href="#js-task-spoiler">Задача: Спойлер</a>
+</div> -->
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <button class="theme-btn" id="theme-btn">🌓 Тема</button>
+    </header>
+    <!-- ===== LAYOUT ===== -->
+    <div class="layout">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h3 class="sidebar__title">ASIDE</h3>
+        <p class="sidebar__text">Здесь будет полезная информация</p>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main" id="main-content">
+        <!-- СЕКЦИЯ-БЫСТРАЯ НАВИГАЦИЯ -->
+        <section class="content-section">
+          <h2 class="content-section__title">Поток документа</h2>
+
+          <nav class="content-section__nav">
+            <p class="content-section__text">
+              Это стандартное поведение элементов на странице, когда не применяются никакие специальные стили позиционирования.
+              <strong>Блочные элементы</strong> (например, <code>div</code>, <code>p</code>, <code>h1</code>...) стоят друг под другом, каждый
+              занимает всю доступную ширину. <strong>Строчные элементы</strong> (например, <code>span</code>, <code>a</code>, <code>b</code>...) стоят
+              в одну строку, пока не закончится место, затем переносятся.
+            </p>
+            <p class="content-section__text"><code>display</code> говорит браузеру, как именно отображать элемент.</p>
+
+            <div class="content-section__nav-group">
+              <p class="content-section__text">Свойства display:</p>
+              <a class="content-section__link" href="#topic-display-block">display: block</a>
+              <a class="content-section__link" href="#topic-display-inline">display: inline</a>
+              <a class="content-section__link" href="#topic-display-inline-block">display: inline-block</a>
+              <a class="content-section__link" href="#topic-display-none">display: none</a>
+              <a class="content-section__link" href="#topic-display-contents">display: contents</a>
+              <a class="content-section__link" href="#topic-display-flow-root">display: flow-root</a>
+            </div>
+
+            <div class="content-section__nav-group">
+              <p class="content-section__text">Размеры и отступы:</p>
+              <a class="content-section__link" href="bordershadow.html#topic-border">border</a>
+              <a class="content-section__link" href="#topic-width-height">width / height</a>
+              <a class="content-section__link" href="#topic-padding">padding</a>
+              <a class="content-section__link" href="#topic-margin">margin</a>
+              <a class="content-section__link" href="#topic-logical-properties">Логические margin / padding / border</a>
+              <a class="content-section__link" href="#topic-logical-sizes">inline-size / block-size</a>
+              <a class="content-section__link" href="#topic-min-max-sizes">min-width / max-width / min-height / max-height</a>
+              <a class="content-section__link" href="#topic-intrinsic-keywords">min-content / max-content / fit-content / stretch</a>
+              <a class="content-section__link" href="#topic-aspect-ratio">aspect-ratio</a>
+            </div>
+
+            <div class="content-section__nav-group">
+              <p class="content-section__text">Блочная модель:</p>
+              <a class="content-section__link" href="#boxmodel">box-sizing</a>
+            </div>
+
+            <div class="content-section__nav-group">
+              <p class="content-section__text">Поведение в потоке:</p>
+              <a class="content-section__link" href="#topic-white-space">white-space</a>
+              <a class="content-section__link" href="#topic-overflow">overflow / overflow-x / overflow-y</a>
+              <a class="content-section__link" href="#topic-text-overflow">text-overflow</a>
+              <a class="content-section__link" href="#topic-vertical-align">vertical-align</a>
+              <a class="content-section__link" href="#topic-position-sticky">position: sticky</a>
+              <a class="content-section__link" href="#topic-writing-mode">writing-mode / direction</a>
+            </div>
+
+            <div class="content-section__nav-group">
+              <p class="content-section__text">Форматирующие контексты:</p>
+              <a class="content-section__link" href="#topic-bfc">BFC (Block Formatting Context)</a>
+              <a class="content-section__link" href="#topic-ifc">IFC (Inline Formatting Context)</a>
+              <a class="content-section__link" href="#topic-formatting-contexts">GFC / FFC / TFC</a>
+            </div>
+
+            <div class="content-section__nav-group">
+              <p class="content-section__text">Оптимизация:</p>
+              <a class="content-section__link" href="#topic-content-visibility">content-visibility</a>
+              <a class="content-section__link" href="#topic-contain">contain / contain-intrinsic-size</a>
+              <a class="content-section__link" href="#topic-visibility-hidden">visibility vs display</a>
+            </div>
+
+            <div class="content-section__nav-group">
+              <p class="content-section__text">Дополнительно:</p>
+              <a class="content-section__link" href="#topic-replaced-elements">Заменяемые элементы</a>
+              <a class="content-section__link" href="#topic-object-fit">object-fit / object-position</a>
+              <a class="content-section__link" href="#topic-global-values">initial / inherit / revert / unset</a>
+            </div>
+          </nav>
+        </section>
+
+        <!-- СЕКЦИЯ-КОНТЕНТ -->
+        <section class="content-section">
+          <!-- СВОЙСТВА DISPLAY  -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h2 class="content-section__title">Свойства</h2>
+            </summary>
+
+            <!-- block  -->
+            <details class="spoiler spoiler--inner" id="topic-display-block">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">display:block</h3>
+                <p class="spoiler__text">
+                  Занимает всю доступную ширину родителя. Всегда начинается с новой строки. Принимает width, height, min/max-width/height. Все margin
+                  и padding работают со всех сторон. Может содержать строчные и блочные элементы.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--display-block">
+                    <div class="card__demo-item card__demo-item--display-block">
+                      Lorem ipsum dolor sit amet consectetur. Lorem ipsum dolor sit amet consectetur. Lorem ipsum dolor sit amet consectetur. Lorem
+                      ipsum dolor sit amet consectetur.
+                    </div>
+                    <div class="card__demo-item card__demo-item--display-block">Lorem ipsum dolor sit amet consectetur.</div>
+                    <div class="card__demo-item card__demo-item--display-block">
+                      Lorem ipsum dolor sit amet consectetur. Lorem ipsum dolor sit amet consectetur. Lorem ipsum dolor sit amet consectetur. Lorem
+                      ipsum dolor sit amet consectetur. Lorem ipsum dolor sit amet consectetur. Lorem ipsum dolor sit amet consectetur. Lorem ipsum
+                      dolor sit amet consectetur. Lorem ipsum dolor sit amet consectetur. Lorem ipsum dolor sit amet consectetur.
+                    </div>
+                  </div>
+                  <div class="caption">
+                    Вертикальные margin схлопываются: Если у двух соседних блочных элементов есть вертикальные отступы, они не суммируются, а
+                    «схлопываются» в больший из них. Высота по умолчанию: height: auto — блок растягивается по контенту. Центрирование: Блок с
+                    заданной шириной можно центрировать через margin: 0. Нельзя выстроить вряд без flex. auto.
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <!-- inline  -->
+            <details class="spoiler spoiler--inner" id="topic-display-inline">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">display:inline</h3>
+                <p class="spoiler__text">
+                  Не начинает новую строку. Занимает ширину по контенту. Переносится, если не влезает. width и height игнорируются. Горизонтальные
+                  margin/padding работают. Вертикальные padding визуально есть, но не сдвигают соседние строки. Вертикальные margin игнорируются.
+                  Может содержать только строчные элементы (по спецификации).
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--display-inline">
+                    <div class="card__demo-item card__demo-item--display-inline">
+                      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe repudiandae vero est vitae omnis vitae omnis vitae omnis
+                    </div>
+                    <div class="card__demo-item card__demo-item--display-inline">content</div>
+                    <div class="card__demo-item card__demo-item--display-inline">content</div>
+                    <div class="card__demo-item card__demo-item--display-inline">content</div>
+                  </div>
+                  <div class="caption">
+                    Нельзя задать размеры: Если напишешь span { width: 100px; } — ничего не произойдёт. Вертикальные отступы не работают: margin-top:
+                    50px у inline не сдвинет строку вниз. Разрыв строки: Элемент переносится целиком, если не влезает. Не разрывается посередине.
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <!-- inline-block  -->
+            <details class="spoiler spoiler--inner" id="topic-display-inline-block">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">display:inline-block</h3>
+                <p class="spoiler__text">
+                  Стоит в строке, как inline. Не начинает новую строку. Принимает width, height, min/max-width/height. Все margin и padding работают
+                  со всех сторон. Может содержать строчные и блочные элементы. Это блочный элемент, который притворяется строчным. Он занимает место
+                  только по своему размеру (не растягивается на 100%), но ведёт себя как полноценный блок.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--display-inline-block">
+                    <div class="card__demo-item card__demo-item--display-inline-block">
+                      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsa, nam. width: 80px;
+                    </div>
+                    <div class="card__demo-item card__demo-item--display-inline-block">content. width: 120px;</div>
+                    <div class="card__demo-item card__demo-item--display-inline-block">content. width: 160px;</div>
+                  </div>
+                  <div class="caption">
+                    Если не задавать width, элемент сжимается под контент (как строчный). Если задать width и/или height, элемент принимает эти
+                    размеры (как блочный), но остается в строке. В отличие от флекса, в обычном потоке пробелы и переносы строк в HTML-коде создают
+                    визуальный отступ (~4px) между inline-block элементами. По умолчанию inline-block элементы выравниваются по baseline (базовой
+                    линии текста). Если в одном ряду элементы разной высоты или с разным размером шрифта, может появиться «лишний отступ» снизу
+                    (Решение: задать
+                    <code>vertical-align: top</code> (или <code>middle</code> / <code>bottom</code>).)
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <!-- NONE  -->
+            <details class="spoiler spoiler--inner" id="topic-display-none">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">display:none</h3>
+                <p class="spoiler__text">
+                  Полностью скрывает элемент со страницы. Удаляется из потока! Элемент не отображается, не занимает место, соседние элементы
+                  сдвигаются, заполняя пустоту. (В отличие от
+                  <a href="colors.html#visibility">visibility: hidden</a>) Если у родителя display: none, все дети исчезают (даже если у них display:
+                  block). Свойство display Нельзя анимировать через CSS transition/@keyframes (нет промежуточных состояний). Плавное исчезновение
+                  <code>opacity</code> + <code>visibility</code>.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--display-none">
+                    <div class="card__demo-item card__demo-item--1">element 1</div>
+                    <div class="card__demo-item card__demo-item card__demo-item--2 card__demo-item--target">element 2</div>
+                    <div class="card__demo-item card__demo-item--3">element 3</div>
+                  </div>
+                  <div class="caption"></div>
+                  <div class="checker">
+                    <button type="button" class="button button-checker" id="toggle-display-none">
+                      <code>display</code>
+                    </button>
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <!-- CONTENTS  -->
+            <details class="spoiler spoiler--inner" id="topic-display-contents">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">display:contents</h3>
+                <p class="spoiler__text">Тоже что <code>display:none</code>, но его дети остаются в потоке. Элемент исчезает, дети остаются.</p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--display-contents">
+                    <div class="card__demo-item">element</div>
+                    <div class="card__demo-item">element</div>
+                    <div class="card__demo-item">element</div>
+                  </div>
+                  <div class="caption">
+                    Родитель flex-box. С применением <code>display:contents</code> дети ведут себя как прямые потомки родителя. Стили элемента
+                    игнорируются.
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <!-- FLOW-ROOT  -->
+            <details class="spoiler spoiler--inner" id="topic-display-flow-root">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">display:flow-root</h3>
+                <p class="spoiler__text">
+                  значение display, которое создаёт новый
+                  <a href="#topic-bfc">Block Formatting Context (BFC)</a>, при этом сохраняя обычное блочное поведение элемента. Элемент ведёт себя
+                  как display: block, но с «защищённым» внутренним потоком.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--none"></div>
+                  <div class="caption">
+                    Чистая альтернатива хакам (overflow: hidden, clearfix) для создания BFC. Float-очистка: Контейнер автоматически «обнимает»
+                    floated-детей (не схлопывается). Элемент не обтекает floated-соседей.
+                    <strong>Когда применять:</strong><br />
+                    1. Родитель схлопывается по высоте (внутри <code>float: left/right</code>). У элемента есть дочерние блоки, но его высота равна
+                    0<br />
+                    2. <code>margin</code> дочернего элемента «вылезает» за пределы родителя.<br />
+                    3. Нужно очистить обтекание без хаков (clearfix).<br /><br />
+                    ⚠️ <strong>Визуально неотличимо от <code>block</code></strong
+                    >. Эффект виден только в поведении потока (DevTools → покажет BFC).<br />
+                  </div>
+                </article>
+              </div>
+            </details>
+          </details>
+
+          <!-- Размеры и отступы: -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h2 class="content-section__title">Размеры и отступы</h2>
+            </summary>
+
+            <!-- width  -->
+            <details class="spoiler spoiler--inner" id="topic-width-height">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">width / height</h3>
+                <p class="spoiler__text">
+                  width - Задаёт ширину контента элемента (без padding, border, margin). height - Задаёт высоту контента элемента (без padding,
+                  border, margin). Оба по умолчанию auto. Не работает у inline элементов. Принимает все стандартные единицы измерения.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo">
+                    <div class="card__demo-item">content</div>
+                  </div>
+                  <div class="caption"><code>width: 100px</code>, <code>height:30px</code> При height 100% требует высоту у родителя.</div>
+                </article>
+              </div>
+            </details>
+
+            <!-- min(max)-width / min(max)-height  -->
+            <details class="spoiler spoiler--inner" id="topic-min-max-sizes">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">min(max)-width / min(max)-height</h3>
+                <p class="spoiler__text">
+                  Ограничивающие свойства для размеров. Используются в адаптивной верстке. Имеют приоритет над
+                  <code>width</code> / <code>height</code>. <code>min-</code> задаёт нижнюю границу (не сожмётся меньше), <code>max-</code> задаёт
+                  верхнюю границу (не растянется больше).
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--none">
+                    <div class="card__demo-item"></div>
+                  </div>
+                  <div class="caption">
+                    <strong>Приоритет:</strong> <code>min-</code> → <code>width/height</code> → <code>max-</code> (<code>min-</code> всегда
+                    побеждает).<br />
+                    <strong>max-width: 100%</strong> — адаптивные изображения (не вылезут за родителя).<br />
+                    <strong>min-height: 100vh</strong> — секции на весь экран (растянутся при контенте).<br />
+                    <strong>max-height + overflow</strong> — скролл-контейнеры (обязательно добавлять overflow).<br />
+                    ⚠️ Процентная высота требует явной высоты у родителя.<br />
+                    ⚠️ Конфликт <code>min-</code> и <code>max-</code>: <code>min-</code> имеет приоритет.
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <!-- padding  -->
+            <details class="spoiler spoiler--inner" id="topic-padding">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">padding</h3>
+                <p class="spoiler__text">
+                  внутренний отступ элемента между его контентом и границей (border). Входит в состав
+                  <a href="#topic-box-sizing">блочной модели. </a>Имеет фон родителя, не схлопывается, не может быть отрицательным.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--none"></div>
+                  <div class="caption">
+                    Принимает стандартные единицы измерения.<br />
+                    ⚠️ <code>%</code> для <code>top</code>/<code>bottom</code> считается от <strong>ширины</strong> родителя.<br />
+                    Входит в область фона.<br /><br />
+                    <strong>Синтаксис:</strong><br />
+                    <code>padding: 10px</code> (внутренний отступ со всех сторон по 10px).<br />
+                    <code>padding-left: 2rem; padding-top: 1rem;</code> (отступ слева и сверху).
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <!-- margin  -->
+            <details class="spoiler spoiler--inner" id="topic-margin">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">margin</h3>
+                <p class="spoiler__text">
+                  Внешний отступ элемента между его границей (border) и соседними элементами. Входит в состав
+                  <a href="#topic-box-sizing">блочной модели. </a>
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo">
+                    <div class="topic-margin-wrapper">
+                      <div class="card__demo-item card__demo-item--topic-margin10px">margin-bottom: 10px;</div>
+                      <div class="card__demo-item card__demo-item--topic-margin30px">margin-top: 30px; margin-bottom: 60px;</div>
+                      <div class="card__demo-item card__demo-item--topic-margin1rem">margin-top: 2rem;</div>
+                    </div>
+                  </div>
+
+                  <div class="caption">Из заданных отступов срабатывает большее значение.</div>
+                </article>
+                <article class="card">
+                  <div class="card__demo card__demo--topic-margin-center">
+                    <div class="card__demo-item card__demo-item--topic-margin-center">element</div>
+                  </div>
+                  <div class="caption"><code>margin: 0 auto</code> Центрирование элемента по горизонтали</div>
+                </article>
+                <article class="card">
+                  <div class="card__demo">
+                    <div class="topic-margin-wrapper">
+                      <div class="card__demo-item">element</div>
+                      <div class="card__demo-item card__demo-item--negative">margin-top: -10px;</div>
+                    </div>
+                  </div>
+                </article>
+                <div class="caption">
+                  Отрицательный margin. <strong>Отрицательные значения:</strong> ✅ Можно (<code>margin-left: -20px</code>).<br />
+                  <strong>Зачем:</strong> наложение элементов, компенсация отступов, вытягивание за границы.<br />
+                  ⚠️ <strong>Риск:</strong> может сломать макет или вызвать горизонтальный скролл.
+                  <hr class="separation-line" />
+                  Принимает стандартные единицы измерения.<br />
+                  ⚠️ <code>%</code> для <code>top</code>/<code>bottom</code> считается от <strong>ширины</strong> родителя.<br />
+                  Не входит в область фона (снаружи прозрачный). Может быть отрицательным.⚠️ Не работает у inline для top/bottom. ⚠️ Margin ребёнка
+                  может «вылезти» из родителя (схлопывание). Элементы внутри обычный блочный поток — вертикальные.
+                  <code>margin</code> схлопываются до большего значения.<br />
+                  <code>10px + 30px = 30px</code> (между 1 и 2).<br />
+                  <code>60px + 2rem ≈ 60px</code> (между 2 и 3).<br /><br />
+                  <hr class="separation-line" />
+                  ⚠️ Сами элементы сохраняют <code>display: flex</code> для внутреннего контента (центровка, gap и т.д.).<br />
+                  ⚠️ Во Flexbox напрямую (без обёртки) — <code>margin</code> НЕ схлопываются.
+                </div>
+              </div>
+            </details>
+
+            <!-- Логические margin / padding / border  -->
+            <details class="spoiler spoiler--inner" id="topic-logical-properties">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">Логические margin / padding / border</h3>
+                <p class="spoiler__text">
+                  Это аналог физических свойств, но с прицелом на мультиязычность. Физические Стороны экрана (верх, низ, лево, право)
+                  <code>padding-left, margin-top</code>. Логические Поток текста (начало строки, конец строки)
+                  <code>padding-inline-start, margin-block</code>.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--none">
+                    <div class="card__demo-item">content</div>
+                  </div>
+                  <div class="caption">
+                    <hr class="separation-line" />
+                    <strong>Синтаксис:</strong> <code>margin/padding-inline:10px</code> (Отступы по горизонтали).
+                    <code> margin/padding-block:10px</code> (Отступы по вертикали). <br />
+                    <code>margin-block-start</code> (margin-top - начало блока), <code>margin-inline-start</code> (margin-left - начало строки),
+                    <code>margin-inline-end</code> (margin-right - конец строки). <br />
+                    Удобство кода + автоматическая поддержка RTL (арабский, иврит). Т.е. речь идет о направлении строки.<br />
+                    ⚠️ Визуально в обычном режиме неотличимы от физических свойств. Логическое свойство адаптируется под язык сайта. Физическое —
+                    «прибито» к экрану гвоздями.
+                  </div>
+                </article>
+                <!-- BORDER  -->
+                <article class="card card--logical-border">
+                  <div class="card__demo card__demo--logical-border">
+                    <div class="card__demo-item card__demo-item--border-block-start"><code> direction: rtl; </code></div>
+                    <div class="card__demo-item card__demo-item--border-block-end"><code> direction: rtl; </code></div>
+                    <div class="card__demo-item card__demo-item--border-inline-start"><code> direction: rtl; </code></div>
+                    <div class="card__demo-item card__demo-item--border-inline-end"><code> direction: rtl; </code></div>
+                    <div class="caption">border-block-start</div>
+                    <div class="caption">border-block-end</div>
+                    <div class="caption">border-inline-start</div>
+                    <div class="caption">border-inline-end</div>
+                  </div>
+                  <div class="card__demo card__demo--logical-border">
+                    <div class="card__demo-item card__demo-item--border-start-start-radius"><code> direction: rtl; </code></div>
+                    <div class="card__demo-item card__demo-item--border-start-end-radius"><code> direction: rtl; </code></div>
+                    <div class="card__demo-item card__demo-item--border-end-start-radius"><code> direction: rtl; </code></div>
+                    <div class="card__demo-item card__demo-item--border-end-end-radius"><code> direction: rtl; </code></div>
+                    <div class="caption">border-start-start-radius</div>
+                    <div class="caption">border-start-end-radius</div>
+                    <div class="caption">border-end-start-radius</div>
+                    <div class="caption">border-end-end-radius</div>
+                  </div>
+                </article>
+                <div class="caption">
+                  <hr class="separation-line" />
+                  <strong>Синтаксис:</strong> <code>margin/padding-inline:10px</code> (Отступы по горизонтали).
+                  <code> margin/padding-block:10px</code> (Отступы по вертикали). <br />
+                  <code>margin-block-start</code> (margin-top - начало блока), <code>margin-inline-start</code> (margin-left - начало строки),
+                  <code>margin-inline-end</code> (margin-right - конец строки). <br />
+                  Удобство кода + автоматическая поддержка RTL (арабский, иврит). Т.е. речь идет о направлении строки.<br />
+                  ⚠️ Визуально в обычном режиме неотличимы от физических свойств. Логическое свойство адаптируется под язык сайта. Физическое —
+                  «прибито» к экрану гвоздями.
+                </div>
+              </div>
+            </details>
+
+            <!-- ЛОГИЧЕСКИ РАЗМЕРЫ   -->
+            <details class="spoiler spoiler--inner" id="topic-logical-sizes">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">Логические размеры. inline-size / block-size.</h3>
+                <p class="spoiler__text">
+                  Это логические аналоги свойств width и height. Они определяют размер элемента не по сторонам света (лево/право/верх/низ), а по
+                  <a href="#topic-writing-mode">направлению</a> текста. Синтаксис: inline-size,block-size,min-inline-size,max-inline-size,
+                  min-block-size,max-block-size. Мультиязычные сайты Арабский (RTL), японский (вертикальный) — макет адаптируется сам Универсальные
+                  компоненты Кнопки, карточки работают в любом языке без дублирования CSS Читаемость кода inline-size понятнее описывает намерение,
+                  чем абстрактное width
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--logical-size-grid">
+                    <div class="card__demo-item card__demo-item--inlinesize">
+                      Традиции нерушимы. В олимпийской борьбе: негры лидируют в беге, белые люди в стрельбе.
+                    </div>
+                    <div class="card__demo-item card__demo-item--inlineblock">
+                      Традиции нерушимы. В олимпийской борьбе: негры лидируют в беге, белые люди в стрельбе.
+                    </div>
+                    <div class="caption">(<code> writing-mode: horizontal-tb; inline-size: 14rem; block-size: 10rem;</code>)</div>
+                    <div class="caption">( <code> writing-mode: vertical-rl; inline-size: 14rem; block-size: 10rem;</code>)</div>
+                  </div>
+                  <div class="caption">
+                    Логические размеры работают в связке с направлением письма:writing-mode: horizontal-tb влияет на inline-size
+                    (ширина)/block-size(высота).⚠️ Не путать с inline-block — это свойство размера, а не тип элемента.
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <!-- intrinsic-keywords -->
+
+            <details class="spoiler spoiler--inner" id="topic-intrinsic-keywords">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">Внутренние ключевые слова. intrinsic-keywords</h3>
+                <p class="spoiler__text">
+                  Ключевые слова для width и height. Позволяют элементу самому определить размер на основе контента (intrinsic sizing). min- сжимает,
+                  max- растягивает, fit- адаптивно, stretch заполняет место.
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <!-- WIDTH  -->
+                <article class="card card--intrinsic-keywords-width">
+                  <div class="card__demo card__demo--intrinsic-keywords-width">
+                    <div class="card__demo-item card__demo-item--min-content-width">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, sequi?
+                    </div>
+                  </div>
+                  <div class="caption"><code> width: min-content;</code></div>
+
+                  <div class="card__demo card__demo--intrinsic-keywords-width">
+                    <div class="card__demo-item card__demo-item--max-content-width">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, sequi?
+                    </div>
+                  </div>
+                  <div class="caption"><code> width: max-content;</code></div>
+
+                  <div class="card__demo card__demo--intrinsic-keywords-width-fit">
+                    <div class="card__demo-item card__demo-item--fit-content-width">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam vitae ad earum doloribus reiciendis optio!
+                    </div>
+                  </div>
+                  <div class="caption"><code>width: fit-content;</code></div>
+
+                  <div class="card__demo card__demo--intrinsic-keywords-width">
+                    <div class="card__demo-item card__demo-item--stretch-width">Lorem, ipsum dolor.</div>
+                  </div>
+                  <div class="caption"><code> width: stretch;</code></div>
+                </article>
+                <div class="caption">
+                  min-content: сжимается до самого широкого слова (без переносов). max-content: растягивается по контенту в одну строку (может вылезти
+                  за экран, без ограничений может сломать макет на мобильных. ). fit-content: адаптивно — по контенту, но не шире родителя
+                  (безопасно). stretch: заполняет всё доступное пространство (умнее, чем 100%). Применение: min-content - Теги, бейджи, узкие колонки.
+                  max-content - Кнопки, заголовки (с осторожностью). fit-content - Карточки, изображения, универсально. stretch - Input, grid,
+                  sticky-элементы.
+                </div>
+
+                <div class="caption">
+                  <strong>Важно:</strong> Блок по контенту - fit-content. Блок на всю высоту - stretch. Контент должен быть виден весь - max-content.
+                  Однострочный элемент - min-content + white-space: nowrap.
+                </div>
+                <!-- HEIGHT  -->
+                <div class="caption">
+                  <strong>Для <code>width</code>:</strong><br />
+                  Все значения работают наглядно. Текст переносится по ширине, поэтому
+                  <code>min-content</code> сжимает, <code>max-content</code> растягивает. Полезно для кнопок, карточек, тегов. <br /><br />
+                  <strong>Для <code>height</code>:</strong><br />
+                  <code>fit-content</code> и <code>stretch</code> — работают (ограничиваются высотой родителя).<br />
+                  <code>min-content</code> и <code>max-content</code> — для текста почти бесполезны. Текст течёт вниз без переносов, поэтому блок
+                  просто растёт по контенту (как <code>auto</code>). <br /><br />
+                  <strong>Где используется <code>height: min/max-content</code>:</strong><br />
+                  Grid-треки (<code>grid-template-rows</code>), формы (input, button), заменённые элементы (картинки, видео, iframe).
+                  <br /><br />
+                  ⚠️ <strong>Вывод:</strong> для высоты в обычной вёрстке используй <code>auto</code>, <code>fit-content</code>,
+                  <code>stretch</code> или фиксированные значения.
+                </div>
+              </div>
+            </details>
+
+            <!-- aspect-ratio  -->
+            <details class="spoiler spoiler--inner" id="topic-aspect-ratio">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">aspect-ratio</h3>
+                <p class="spoiler__text">
+                  Это свойство задаёт пропорции элемента (ширина : высота). Браузер автоматически рассчитывает одну сторону, когда задана другая.
+                  Синтаксис: <code>aspect-ratio: 16 / 9;</code> <code>aspect-ratio: 1.7777;</code> <code>aspect-ratio: 1 / 1;</code>
+                  <code>aspect-ratio: 9 / 16;</code>
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--ratio-grid">
+                    <div class="card__demo-item card__demo-item--aspect-16-9">content</div>
+                    <div class="card__demo-item card__demo-item--aspect-1-1">content</div>
+                    <div class="card__demo-item card__demo-item--aspect-21-9">content</div>
+                    <div class="card__demo-item card__demo-item--aspect-3-4">content</div>
+                    <div class="caption">aspect-ratio: 16 / 9;</div>
+                    <div class="caption">aspect-ratio: 1 / 1;</div>
+                    <div class="caption">aspect-ratio: 21 / 9;</div>
+                    <div class="caption">aspect-ratio: 3 / 4;</div>
+                  </div>
+                  <div class="caption">
+                    Сохраняет пропорции без JavaScript. Не работает без width/height. Полезно для видео, изображений, карточек.
+                    <strong>1:1</strong> — квадраты (аватарки, карточки).<br />
+                    <strong>16:9</strong> — видео, баннеры.<br />
+                    <strong>4:3</strong> — фото, классические пропорции.<br />
+                    <strong>9:16</strong> — Stories, вертикальное видео.<br /><br />
+                    Требуется хотя бы одна заданная сторона (<code>width</code> или <code>height</code>).<br />
+                    Для картинок добавляй <code>object-fit: cover</code>, чтобы не искажались.<br />
+                  </div>
+                </article>
+              </div>
+            </details>
+          </details>
+
+          <!-- БЛОЧНАЯ МОДЕЛЬ  -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h2 class="content-section__title">Блочная модель</h2>
+            </summary>
+            <details class="spoiler spoiler--inner" id="boxmodel">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">box-sizing</h3>
+                <p class="spoiler__text">Меняет формулу расчета фактической высоты элемента.</p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card card__boxmodel-grid">
+                  <div class="boxmodel">
+                    <div class="boxmodel__item boxmodel__item--margin-cb" data-label="margin">
+                      <div class="boxmodel__item boxmodel__item--border-cb" data-label="border">
+                        <div class="boxmodel__item boxmodel__item--padding-cb" data-label="padding">
+                          <div class="boxmodel__item boxmodel__item--content-cb">Content-box</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="boxmodel boxmodel--topic-bb">
+                    <div class="boxmodel__item boxmodel__item--margin-bb" data-label="margin">
+                      <div class="boxmodel__item boxmodel__item--border-bb" data-label="border">
+                        <div class="boxmodel__item boxmodel__item--padding-bb" data-label="padding">
+                          <div class="boxmodel__item boxmodel__item--content-bb">Border-box</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="caption caption--grid">
+                    <strong>Content-box:</strong><br />
+                    <code>width: 180px</code> (только контент).<br />
+                    180 (контент) + 30 (padding: 15×2) + 30 (border: 15×2) + 30 (margin: 15×2) =
+                    <strong>270px</strong>.<br /><br />
+                  </div>
+                  <div class="caption caption--grid">
+                    <strong>Border-box:</strong><br />
+                    90 (контент) + 30 (padding: 15×2) + 30 (border: 15×2) + 30 (margin: 15×2) =
+                    <strong>180px</strong>.<br /><br />
+                  </div>
+                </article>
+              </div>
+            </details>
+          </details>
+
+          <!-- ПОВЕДЕНИЕ В ПОТОКЕ  -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h2 class="content-section__title">Поведение в потоке</h2>
+            </summary>
+
+            <!-- WHITE-SPACE  -->
+            <details class="spoiler spoiler--inner" id="topic-white-space">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">white-space</h3>
+                <p class="spoiler__text">
+                  Свойство управляет пробелами, переносами строк и табуляцией в тексте. Определяет, как браузер обрабатывает «белое пространство»
+                  (spaces, tabs, line breaks).
+                </p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo">
+                    <div class="card__demo-item">content</div>
+                  </div>
+                  <div class="caption">
+                    Свойство управляет пробелами, переносами строк и табуляцией в тексте. Определяет, как браузер обрабатывает «белое пространство»
+                    (spaces, tabs, line breaks).
+                  </div>
+                </article>
+              </div>
+            </details>
+
+            <!-- WRITING-MODE  -->
+            <details class="spoiler spoiler--inner" id="topic-writing-mode">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">writing-mode</h3>
+                <p class="spoiler__text">Задает направление потока документа. Определяет, как располагаются строки текста и блочные элементы.</p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--flow-direction">
+                    <div class="card__demo-item card__demo-item--horizontal-tb">
+                      1. <br />
+                      Вот дом, Который построил Джек. <br />
+                      А это пшеница, Которая в тёмном чулане хранится В доме, Который построил Джек. <br />
+                      А это весёлая птица-синица, Которая часто ворует пшеницу, Которая в тёмном чулане хранится В доме, Который построил Джек.
+                    </div>
+                    <div class="card__demo-item card__demo-item--vertical-rl">
+                      2. <br />
+                      Вот кот, Который пугает и ловит синицу, Которая часто ворует пшеницу, Которая в тёмном чулане хранится В доме, Который построил
+                      Джек. <br />
+                      Вот пёс без хвоста, Который за шиворот треплет кота, Который пугает и ловит синицу, Которая часто ворует пшеницу, Которая в
+                      тёмном чулане хранится В доме, Который построил Джек.
+                    </div>
+                    <div class="card__demo-item card__demo-item--vertical-lr">
+                      3. <br />
+                      А это корова безрогая, Лягнувшая старого пса без хвоста, Который за шиворот треплет кота, Который пугает и ловит синицу, Которая
+                      часто ворует пшеницу, Которая в тёмном чулане хранится В доме, Который построил Джек. <br />
+                      А это старушка, седая и строгая, Которая доит корову безрогую, Лягнувшую старого пса без хвоста, Который за шиворот треплет
+                      кота, Который пугает и ловит синицу, Которая часто ворует пшеницу, Которая в тёмном чулане хранится В доме, Который построил
+                      Джек.
+                    </div>
+                    <div class="card__demo-item card__demo-item--sideways-rl">
+                      4. <br />
+                      А это ленивый и толстый пастух, Который бранится с коровницей строгою, Которая доит корову безрогую, Лягнувшую старого пса без
+                      хвоста, Который за шиворот треплет кота, Который пугает и ловит синицу, Которая часто ворует пшеницу, Которая в тёмном чулане
+                      хранится В доме, Который построил Джек.
+                    </div>
+                    <div class="card__demo-item card__demo-item--sideways-lr">
+                      5. <br />
+                      Вот два петуха, Которые будят того пастуха, Который бранится с коровницей строгою, Которая доит корову безрогую, Лягнувшую
+                      старого пса без хвоста, Который за шиворот треплет кота, Который пугает и ловит синицу, Которая часто ворует пшеницу, Которая в
+                      тёмном чулане хранится В доме, Который построил Джек.
+                    </div>
+                    <div class="caption"><code>writing-mode: horizontal-tb; </code> (Стандарт (русский, английский))</div>
+                    <div class="caption"><code> writing-mode: vertical-rl; text-orientation: upright; </code> (Японский, китайский, корейский)</div>
+                    <div class="caption"><code> writing-mode: vertical-lr; text-orientation: upright; </code> (Монгольский)</div>
+                    <div class="caption"><code> writing-mode: sideways-rl; </code> (Заголовки, этикетки (редко))</div>
+                    <div class="caption"><code> writing-mode: sideways-lr; </code> (Заголовки, этикетки (редко))</div>
+                  </div>
+                  <div class="caption">writing-mode. Влияет на блоки, текст, таблицы, формы</div>
+                </article>
+              </div>
+            </details>
+
+            <!-- DIRECTION  -->
+            <details class="spoiler spoiler--inner">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">direction</h3>
+                <p class="spoiler__text">Задает направление потока документа. Определяет, в какую сторону движется текст внутри строки.</p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo card__demo--direction">
+                    <div class="card__demo-item card__demo-item--ltr">Аргентина манит негра.</div>
+                    <div class="card__demo-item card__demo-item--rtl">Аргентина манит негра.</div>
+                    <div class="caption">direction: ltr;</div>
+                    <div class="caption">direction: rtl;</div>
+                  </div>
+                </article>
+                <article class="card">
+                  <div class="card__demo card__demo--direction">
+                    <div class="card__demo-item card__demo-item--ltr">
+                      <ul class="direction-list">
+                        <li>Первый пункт</li>
+                        <li>Второй пункт</li>
+                        <li>Третий пункт</li>
+                      </ul>
+                    </div>
+                    <div class="card__demo-item card__demo-item--rtl">
+                      <ul class="direction-list">
+                        <li>Первый пункт</li>
+                        <li>Второй пункт</li>
+                        <li>Третий пункт</li>
+                      </ul>
+                    </div>
+                    <div class="caption">direction: ltr;</div>
+                    <div class="caption">direction: rtl;</div>
+                  </div>
+                </article>
+              </div>
+            </details>
+          </details>
+
+          <!-- Форматирующие КОНТЕКСТЫ  -->
+          <details class="spoiler">
+            <summary class="spoiler__summary">
+              <h2 class="content-section__title">Форматирующие контексты</h2>
+            </summary>
+            <details class="spoiler spoiler--inner" id="topic-bfc">
+              <summary class="spoiler__summary">
+                <h3 class="spoiler__title">Block Formatting Context (BFC)</h3>
+                <p class="spoiler__text"></p>
+              </summary>
+              <div class="spoiler__content">
+                <article class="card">
+                  <div class="card__demo">
+                    <div class="card__demo-item">content</div>
+                  </div>
+                  <div class="caption">caption</div>
+                </article>
+              </div>
+            </details>
+          </details>
+        </section>
+      </main>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <a href="/" class="footer__logo">HTML/CSS/JS Handbook</a>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="cssanatomy.html">cssanatomy</a></li>
+          <li class="nav__item"><a class="nav__link" href="colors.html">colors</a></li>
+          <li class="nav__item"><a class="nav__link" href="display.html">display</a></li>
+          <li class="nav__item"><a class="nav__link" href="fonts.html">fonts</a></li>
+          <li class="nav__item"><a class="nav__link" href="form.html">form</a></li>
+          <li class="nav__item"><a class="nav__link" href="list.html">list</a></li>
+          <li class="nav__item"><a class="nav__link" href="table.html">table</a></li>
+          <li class="nav__item"><a class="nav__link" href="inheritance.html">inheritance</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__info">
+        <address class="address">
+          <a class="address__link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+        </address>
+        <a class="footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram-канал</a>
+      </div>
+    </footer>
+    <script src="./script/theme.js"></script>
+    <script src="./script/display-none.js"></script>
+  </body>
+</html>

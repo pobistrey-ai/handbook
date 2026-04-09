@@ -1,0 +1,41 @@
+// * {
+//   outline: 1px solid red;
+// }
+.card {
+  &__demo {
+    // display:flex
+
+    &--inline-flex {
+      display: inline-flex;
+    }
+    &--display-flex {
+      display: flex;
+    }
+    &-item {
+    }
+    // flex-direction
+    &--row,
+    &--row-reverse,
+    &--column,
+    &--column-reverse {
+      align-items: center;
+    }
+
+    &--row-reverse {
+      flex-direction: row-reverse;
+    }
+    &--column {
+      flex-direction: column;
+    }
+    &--column-reverse {
+      flex-direction: column-reverse;
+    }
+  }
+  //   flex-direction
+  &--direction-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: var(--spacing-gap);
+  }
+}

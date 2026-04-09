@@ -1,0 +1,83 @@
+/* === ГЛОБАЛЬНЫЙ АДАПТИВ (КАРКАС) === */
+
+@media (max-width: 1024px) {
+  body {
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar"
+      "footer";
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .site-aside {
+    order: 3;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    padding-inline: var(--spacing-sm);
+    gap: var(--spacing-md);
+  }
+}
+
+/* === КОМПОНЕНТЫ === */
+/* Заполнять по мере работы */
+
+// DROP-DOWN MENU
+@media (max-width: 640px) {
+  body {
+    .site-header,
+    .site-footer {
+      &__nav {
+        display: none;
+      }
+    }
+    .site-menu-modal {
+      display: flex;
+      flex-direction: column;
+      width: 60%;
+      max-width: 30rem;
+      height: min(600px, 85vh);
+      background-color: oklch(70% 0.18 260);
+      overflow: auto;
+      padding-inline: var(--spacing-md);
+      &__wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        inset: 0;
+        background: hsl(0, 0, 100%);
+      }
+    }
+  }
+}
+
+@media (max-width: 366px) {
+  body {
+    .site-header,
+    .site-footer {
+      &__nav {
+        display: none;
+      }
+    }
+    .site-menu-modal {
+      display: flex;
+      flex-direction: column;
+      width: clamp(18rem, 90%, 500px);
+      height: min(600px, 85vh);
+      background-color: oklch(70% 0.18 260);
+      overflow: auto;
+      padding-inline: var(--spacing-md);
+      &__wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        inset: 0;
+        background: hsl(0, 0, 100%);
+      }
+    }
+  }
+}

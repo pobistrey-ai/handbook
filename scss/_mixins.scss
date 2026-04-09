@@ -1,0 +1,36 @@
+@mixin flex-element($width, $height) {
+  min-width: $width;
+  min-height: $height;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--border);
+  border-radius: var(--border-radius-small);
+  background-color: var(--color-square);
+  overflow: hidden;
+}
+
+@mixin pos-element($width, $height, $bgcolor) {
+  width: $width;
+  height: $height;
+  background-color: $bgcolor;
+  border-radius: var(--border-radius-small);
+}
+
+@mixin element-reset {
+  width: auto;
+  height: auto;
+  display: block;
+  max-width: none;
+  min-width: 0;
+  flex: none;
+  text-align: center;
+}
+
+@mixin blend-base($width, $height) {
+  width: $width;
+  height: $height;
+  background-image: url("#{$image-bg}pingvin.webp");
+  background-size: cover;
+  color: var(--color-white);
+}
