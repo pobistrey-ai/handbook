@@ -2462,4 +2462,44 @@ h6 {
   min-width: 150px;
 }
 
+/* === Убираем стрелку у <details> === */
+details {
+  list-style: none; /* Для старых версий */
+}
+
+details > summary {
+  list-style: none; /* Стандарт */
+  -webkit-list-style: none; /* Для Safari */
+  list-style-image: none; /* Для старых Safari */
+}
+
+/* Убираем стандартный маркер */
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* === Убираем синие подсветки при тапе === */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* === Убираем синие тени у кнопок === */
+button,
+input,
+select,
+textarea {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border-radius: 0;
+  outline: none;
+}
+
+/* === Убираем скругления у полей ввода === */
+input,
+textarea {
+  -webkit-border-radius: 0;
+  border-radius: 0;
+}
+
 /*# sourceMappingURL=styles.css.map */
