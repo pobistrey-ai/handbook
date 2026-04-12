@@ -1,8 +1,21 @@
 .site-aside {
   grid-area: sidebar;
-  border: var(--border);
-  border-radius: var(--border-radius);
   position: sticky;
-  max-height: 80vh;
-  top: 60px;
+  top: var(--layout-header-height);
+  align-self: start;
+  overflow: auto;
+  max-height: calc(100vh - var(--layout-header-height));
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-accent) transparent;
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: var(--color-accent);
+    border-radius: 3px;
+  }
 }

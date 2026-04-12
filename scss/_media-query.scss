@@ -1,23 +1,25 @@
 /* === ГЛОБАЛЬНЫЙ АДАПТИВ (КАРКАС) === */
 
 @media (max-width: 1024px) {
-  body {
-    grid-template-areas:
-      "header"
-      "main"
-      "sidebar"
-      "footer";
-    grid-template-columns: minmax(0, 1fr);
+  .local-grid-wrapper {
+    grid-template-columns: 10rem 1fr; /* сайдбар уже */
+    gap: var(--spacing-sm);
   }
-  .site-aside {
-    order: 3;
-  }
-}
 
-@media (max-width: 640px) {
-  body {
-    padding-inline: var(--spacing-sm);
-    gap: var(--spacing-md);
+  /* Скрываем кнопку в хедере на мобильных */
+  // .theme-btn--header {
+  //   display: none;
+  // }
+
+  /* Показываем кнопку в модалке на мобильных */
+  .theme-btn--modal {
+    display: block;
+  }
+
+  body .site-header {
+    &__menu-btn {
+      visibility: visible;
+    }
   }
 }
 
@@ -25,59 +27,57 @@
 /* Заполнять по мере работы */
 
 // DROP-DOWN MENU
-@media (max-width: 640px) {
+@media (max-width: 768px) {
+  .local-grid-wrapper {
+    grid-template-areas: "main";
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .site-footer__nav {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+  .theme-btn--header {
+    display: none;
+  }
+  .theme-btn--modal {
+    display: block;
+  }
+  .theme-btn {
+    display: block;
+  }
+
   body {
-    .site-header,
-    .site-footer {
-      &__nav {
-        display: none;
-      }
+    padding-inline: var(--spacing-sm);
+    gap: var(--spacing-md);
+  }
+
+  .site-header {
+    &__menu-btn {
+      margin-left: auto;
     }
-    .site-menu-modal {
-      display: flex;
-      flex-direction: column;
-      width: 60%;
-      max-width: 30rem;
-      height: min(600px, 85vh);
-      background-color: oklch(70% 0.18 260);
-      overflow: auto;
-      padding-inline: var(--spacing-md);
-      &__wrapper {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        position: fixed;
-        inset: 0;
-        background: hsl(0, 0, 100%);
-      }
+  }
+  .site-aside {
+    display: none;
+  }
+
+  .site-header {
+    &__nav {
+      display: none;
     }
   }
 }
 
-@media (max-width: 366px) {
-  body {
-    .site-header,
-    .site-footer {
-      &__nav {
-        display: none;
-      }
-    }
-    .site-menu-modal {
-      display: flex;
-      flex-direction: column;
-      width: clamp(18rem, 90%, 500px);
-      height: min(600px, 85vh);
-      background-color: oklch(70% 0.18 260);
-      overflow: auto;
-      padding-inline: var(--spacing-md);
-      &__wrapper {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        position: fixed;
-        inset: 0;
-        background: hsl(0, 0, 100%);
-      }
-    }
+// THEME BUTTON
+body.modal-open .theme-btn--header {
+  display: none !important;
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .site-footer__nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
   }
 }

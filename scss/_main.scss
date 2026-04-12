@@ -1,4 +1,8 @@
 .site-main {
   grid-area: main;
-  min-width: 0;
+
+  // overflow-y: auto;
+  // height: 100%;
+  padding-left: 4px;
+  min-width: 0; /* ← Чтобы контент не ломал грид */
 }

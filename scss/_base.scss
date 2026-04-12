@@ -10,9 +10,8 @@ body {
 
 html {
   scroll-behavior: smooth;
-  overflow-y: auto;
   scroll-padding-top: 100px;
-  overflow-x: hidden; /* Защита от горизонтального скролла */
+  overflow-x: hidden;
 }
 
 /* Убираем маркеры у списков (по умолчанию) */

@@ -1,13 +1,15 @@
 .site-header {
+  min-height: var(--layout-header-height);
   width: 100%;
-  grid-area: header;
   position: sticky;
   top: 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
   z-index: 100;
+  display: flex;
   background-color: var(--color-nav);
+
+  &__menu-btn {
+    visibility: hidden;
+  }
 }
 .site-header,
 .nav__trigger:hover {
@@ -16,31 +18,99 @@
 
 // MODAL WINDOW MENU
 .site-menu-modal {
-  display: none;
+  &__wrapper {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: hsla(0, 0, 100%, 0.4);
+    backdrop-filter: blur(4px);
+
+    &.is-open {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  & {
+    display: flex;
+    flex-direction: column;
+    width: clamp(18rem, 60%, 30rem);
+    background-color: oklch(70% 0.18 260);
+    padding-inline: var(--spacing-md);
+    padding-block: var(--spacing-md);
+    border: var(--border);
+    border-radius: var(--radius-md);
+    animation: slideUp 0.3s ease;
+    overflow-y: auto;
+  }
 
   &__content {
+    overflow-y: auto;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    border: var(--border);
+    border-radius: var(--radius-md);
+    height: 80%;
+    min-height: 70vh;
+    margin-top: 1rem;
   }
   &__header {
     padding-inline: var(--spacing-md);
   }
+  &-btn {
+    border-radius: var(--radius-md);
+  }
   &__title {
+    text-align: center;
+    width: 100%;
+    text-decoration: underline;
   }
   &__nav {
+    height: 100%;
+    margin-top: 1rem;
   }
   &__spoiler {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-height: 100%;
+    overflow: auto;
+    padding-inline: var(--spacing-md);
+
+    &-summary {
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      &:hover {
+        border: 1px solid var(--color-white);
+        padding-left: var(--spacing-md);
+      }
+    }
   }
-  // CROSS
-  &__close {
-  }
-  // BUTTON
-  &-btn {
-  }
+
   // DROP-DOWN MENU (ul)
-  &__dropdown {
-  }
+
   // DROP-DOWN MENU ITEM (li)
-  &__dropdown-item {
-  }
+
   &__link {
+    display: block;
+    color: #ffffff; // Явный белый
+    font-weight: 500; // Чуть жирнее
+    text-decoration: none;
+    transition: all 0.2s ease;
+    position: relative;
+
+    // При наведении
+    &:hover {
+      background: rgba(255, 255, 255, 0.15); // Подсветка фона
+      padding-left: var(--spacing-md);
+      color: var(--color-white);
+      transform: translateX(0.5rem);
+    }
+
+    // Активная страница (если хочешь подсветить текущую)
+    &.is-active {
+      background: rgba(255, 255, 255, 0.25);
+      font-weight: 600;
+    }
   }
 }

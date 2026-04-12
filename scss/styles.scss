@@ -13,6 +13,8 @@
 @import "nav";
 @import "spoiler";
 @import "button";
+@import "keyframes";
+@import "svg";
 @import "media-query";
 
 // СТРАНИЦЫ
@@ -65,3 +67,14 @@ textarea {
   -webkit-border-radius: 0;
   border-radius: 0;
 }
+// Скрываем гамбургер, когда модалка открыта
+body.modal-open .site-header__menu-btn {
+  display: none;
+}
+// "Если у body есть modal-open → скрой ТОЛЬКО кнопку в хедере"
+body.modal-open .site-header__theme-btn {
+  display: none;
+}
+// * {
+//   outline: 1px solid red;
+// }

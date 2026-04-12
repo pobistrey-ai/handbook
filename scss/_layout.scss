@@ -1,29 +1,41 @@
 /* === ГЛОБАЛЬНЫЙ КАРКАС === */
 
-body {
-  min-height: 100vh;
+.global-grid-wrapper {
   display: grid;
-
   grid-template-areas:
-    "header header"
-    "sidebar main"
-    "footer footer";
-
-  grid-template-columns: var(--layout-sidebar-width) 1fr;
-  grid-template-rows: var(--layout-header-height) 1fr var(--layout-footer-height);
-
-  gap: var(--layout-gap);
-  width: 100%;
-  max-width: var(--container-max-width);
-  margin: 0 auto;
-  // padding-inline: var(--container-padding-x);
-  // padding-block: var(--container-padding-y);
-
-  min-height: 100vh;
-  box-sizing: border-box;
+    "header"
+    "content"
+    "footer";
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  min-height: 100svh;
 
   background: linear-gradient(135deg, var(--color-bg-start), var(--color-bg-end));
   background-attachment: fixed;
   background-size: cover;
   color: var(--color-text-light);
+}
+
+.site-header {
+  grid-area: header;
+}
+
+.site-footer {
+  grid-area: footer;
+}
+// LOCAL-GRID-WRAPPER
+.local-grid-wrapper {
+  grid-area: content;
+
+  display: grid;
+  grid-template-areas: "sidebar main";
+  grid-template-columns: var(--layout-sidebar-width) 1fr;
+  grid-template-rows: auto;
+
+  gap: var(--spacing-md);
+
+  height: 100%;
+  min-height: 0;
+
+  overflow: visible;
 }

@@ -151,9 +151,11 @@ $image-bg: "../images/";
   --grid-gap-sm: var(--spacing-sm);
   --grid-gap-lg: var(--spacing-lg);
 
-  --layout-sidebar-width: clamp(200px, 14vw, 280px);
-  // --layout-sidebar-width: 10rem;
-  --layout-header-height: auto;
+  // --layout-sidebar-width: clamp(200px, 14vw, 280px);
+  --layout-sidebar-width: 14rem;
+  --layout-header-height: 2.2rem;
+  // --layout-header-height: auto;
+
   --layout-footer-height: auto;
 
   /* Отступы между зонами */

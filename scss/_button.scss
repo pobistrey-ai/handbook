@@ -35,11 +35,16 @@
 
 // КНОПКИ НАВИГАЦИИ
 .site-header__trigger {
+  text-align: center;
   color: black;
   background-color: var(--color-nav);
   border: none;
   padding: 5px;
   border-radius: var(--border-radius-small);
+
+  &:hover {
+    color: var(--color-white);
+  }
 }
 
 // КНОПКА ПЕРЕКЛЮЧЕНИЯ ТЕМЫ
@@ -47,6 +52,10 @@
   background-color: transparent;
   border-color: transparent;
   color: var(--color-text-dark);
+  &--header {
+    display: block; /* Видна на десктопе */
+  }
+  &--modal {
+    display: none; /* Скрыта на десктопе */
+  }
 }
-
-// КНОПКИ БЫСТРОЙ НАВИГАЦИИ
