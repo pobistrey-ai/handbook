@@ -6,9 +6,12 @@
   z-index: 100;
   display: flex;
   align-items: center;
-  background: rgba(13, 63, 124, 0.3);
-  backdrop-filter: blur(10px);
+  // background: rgba(13, 63, 124, 0.9);
+  // background: linear-gradient(135deg, rgba(13, 63, 124, 0.9), rgba(0, 33, 74, 0.9));
+  background: rgba(13, 63, 124, 0.9); // плотный полупрозрачный
   border-bottom: 1px solid rgba(4, 187, 236, 0.3);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+
   &__menu-btn {
     visibility: hidden;
   }
@@ -33,7 +36,7 @@
     filter: blur(4px);
   }
 }
-.site-header .site-header,
+.site-header,
 .nav__trigger:hover {
   box-shadow: var(--shadow-nav);
 }
@@ -46,6 +49,7 @@
     inset: 0;
     background: hsla(0, 0, 100%, 0.4);
     backdrop-filter: blur(4px);
+    isolation: isolate;
 
     &.is-open {
       display: flex;
@@ -58,13 +62,40 @@
     display: flex;
     flex-direction: column;
     width: clamp(18rem, 60%, 30rem);
-    background-color: oklch(70% 0.18 260);
+    // background-color: oklch(70% 0.18 260);
+    // СТЕКЛО (безопасное, без backdrop-filter на родителях)
+    background: rgba(13, 63, 124, 0.4);
+    backdrop-filter: blur(16px);
+
+    // НЕОН: граница + свечение
+    border: 1px solid rgba(4, 187, 236, 0.6);
+    border-radius: var(--radius-md);
+
+    // ГЛУБИНА + СВЕЧЕНИЕ
+    box-shadow:
+      0 20px 35px -10px rgba(0, 0, 0, 0.5),
+      0 0 0 1px rgba(4, 187, 236, 0.2) inset,
+      0 0 20px rgba(4, 187, 236, 0.3);
+
     padding-inline: var(--spacing-md);
     padding-block: var(--spacing-md);
     border: var(--border);
     border-radius: var(--radius-md);
     animation: slideUp 0.3s ease;
     overflow-y: auto;
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 10%;
+      width: 80%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #04bbec, #ff82f4, #04bbec, transparent);
+      border-radius: 100%;
+      filter: blur(1px);
+    }
   }
 
   &__content {
@@ -110,9 +141,13 @@
   }
 
   // DROP-DOWN MENU (ul)
-
+  &__dropdown {
+    padding-inline: 1rem;
+  }
   // DROP-DOWN MENU ITEM (li)
-
+  &__dropdown-item {
+    padding-inline: 1rem;
+  }
   &__link {
     display: block;
     color: #ffffff; // Явный белый

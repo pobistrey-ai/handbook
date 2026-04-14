@@ -26,16 +26,15 @@
     border-radius: var(--border-radius-small);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     z-index: 100;
-    padding-block: 8px;
     list-style: none;
   }
   &__dropdown-item {
-    margin: 0;
+    // margin: 0;
   }
 
   &__link {
     display: block;
-    padding: var(--spacing-xs) var(--spacing-sm);
+    // padding: var(--spacing-xs) var(--spacing-sm);
     color: var(--color-text-light);
     text-decoration: none;
 

@@ -518,9 +518,9 @@ h6 {
   z-index: 100;
   display: flex;
   align-items: center;
-  background: rgba(13, 63, 124, 0.3);
-  backdrop-filter: blur(10px);
+  background: rgba(13, 63, 124, 0.9);
   border-bottom: 1px solid rgba(4, 187, 236, 0.3);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
 }
 .site-header__menu-btn {
   visibility: hidden;
@@ -546,7 +546,7 @@ h6 {
   filter: blur(4px);
 }
 
-.site-header .site-header,
+.site-header,
 .nav__trigger:hover {
   box-shadow: var(--shadow-nav);
 }
@@ -557,6 +557,7 @@ h6 {
   inset: 0;
   background: hsla(0, 0%, 100%, 0.4);
   backdrop-filter: blur(4px);
+  isolation: isolate;
 }
 .site-menu-modal__wrapper.is-open {
   display: flex;
@@ -567,13 +568,29 @@ h6 {
   display: flex;
   flex-direction: column;
   width: clamp(18rem, 60%, 30rem);
-  background-color: oklch(70% 0.18 260deg);
+  background: rgba(13, 63, 124, 0.4);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(4, 187, 236, 0.6);
+  border-radius: var(--radius-md);
+  box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(4, 187, 236, 0.2) inset, 0 0 20px rgba(4, 187, 236, 0.3);
   padding-inline: var(--spacing-md);
   padding-block: var(--spacing-md);
   border: var(--border);
   border-radius: var(--radius-md);
   animation: slideUp 0.3s ease;
   overflow-y: auto;
+  position: relative;
+}
+.site-menu-modal::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10%;
+  width: 80%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #04bbec, #ff82f4, #04bbec, transparent);
+  border-radius: 100%;
+  filter: blur(1px);
 }
 .site-menu-modal__content {
   overflow-y: auto;
@@ -614,6 +631,12 @@ h6 {
 .site-menu-modal__spoiler-summary:hover {
   border: 1px solid var(--color-white);
   padding-left: var(--spacing-md);
+}
+.site-menu-modal__dropdown {
+  padding-inline: 1rem;
+}
+.site-menu-modal__dropdown-item {
+  padding-inline: 1rem;
 }
 .site-menu-modal__link {
   display: block;
@@ -741,15 +764,10 @@ h6 {
   border-radius: var(--border-radius-small);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   z-index: 100;
-  padding-block: 8px;
   list-style: none;
-}
-.site-header__dropdown-item {
-  margin: 0;
 }
 .site-header__link {
   display: block;
-  padding: var(--spacing-xs) var(--spacing-sm);
   color: var(--color-text-light);
   text-decoration: none;
 }
