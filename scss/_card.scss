@@ -1,6 +1,10 @@
 .card {
-  // display: grid;
   &__demo {
+    isolation: isolate;
+    transform: translateZ(0);
+
+    position: relative;
+    z-index: 100;
     contain: layout style paint;
     padding: var(--spacing-xs);
     margin-inline: var(--spacing-xs);

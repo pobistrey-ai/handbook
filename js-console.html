@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    <title>HTML/CSS/JS Handbook</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
+  </head>
+  <body>
+    <div class="global-grid-wrapper">
+      <!-- HEADER -->
+      <header class="site-header">
+        <a href="index.html" class="site-header__logo"></a>
+        <nav class="site-header__nav">
+          <!-- GROUP: BASICS -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">ОСНОВЫ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="selectors.html">Селекторы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Каскад и специфичность</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Единицы измерения</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Переменные</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Семантика</a></li>
+            </ul>
+          </div>
+          <!-- GROUP : LAYOUT -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">МАКЕТ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="display.html#topic-box-sizing">Блочная модель</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="display.html">Display и Поток</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="flexbox.html">Flexbox</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="grid.html">Grid</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="position.html">Позиционирование</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="float.html">Float и обтекание</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: VISUAL -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="colors.html">Цвета и фон</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Шрифт и текст</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="bordershadow.html">Границы и тени</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="images.html">Изображения и медиа</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="transfrom.html">Трансформация</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="dropcap.html">Буквица</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: COMPONENTS -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Кнопки</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Формы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Карточки</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Таблицы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Списки</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: SERVICE -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">СЕРВИС</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="adaptability.html">Адаптивность</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Медиа-запросы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Сброс стилей</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="adaptability.html">Доступность</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: JavaScript -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">JavaScript</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-connect.html">Где писать JS</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-console.html">Консоль и типы данных</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-variables.html">Переменные и область видимости</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-conditions.html">Условия и циклы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-functions.html">Функции</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-data.html">Объекты и массивы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-dom-selectors.html">Поиск элементов (DOM)</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-dom-manipulation.html">Манипуляция DOM</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-events.html">События</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-storage.html">localStorage и формы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="js-classes.html">Классы и модули</a></li>
+            </ul>
+          </div>
+        </nav>
+        <!-- MODAL WINDOW MENU  -->
+        <div class="site-menu-modal__wrapper">
+          <div class="site-menu-modal">
+            <button class="site-menu-modal__close" aria-label="Закрыть"></button>
+            <div class="site-menu-modal__content">
+              <h2 class="site-menu-modal__title">HTML/CSS/JS Handbook</h2>
+              <button class="theme-btn theme-btn--modal" aria-label="Переключить тему"></button>
+              <nav class="site-menu-modal__nav">
+                <!-- GROUP: BASICS -->
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <summary class="site-menu-modal__spoiler-summary">BASICS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="selectors.html">Селекторы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Каскад и специфичность</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Единицы измерения</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Переменные</a></li>
+                  </ul>
+                </details>
+                <!-- GROUP: LAYOUT -->
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <summary class="site-menu-modal__spoiler-summary">LAYOUT</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item">
+                      <a class="site-menu-modal__link" href="display.html#topic-box-sizing">Блочная модель</a>
+                    </li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="display.html">Display и Поток</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="flexbox.html">Flexbox</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="grid.html">Grid</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="position.html">Позиционирование</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="float.html">Float и обтекание</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: VISUAL -->
+                  <summary class="site-menu-modal__spoiler-summary">COLORS & BACKGROUND</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="colors.html">Цвета и фон</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Шрифт и текст</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="bordershadow.html">Границы и тени</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="images.html">Изображения и медиа</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="transfrom.html">Трансформация</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="dropcap.html">Буквица</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: COMPONENTS -->
+                  <summary class="site-menu-modal__spoiler-summary">COMPONENTS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Кнопки</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Формы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Карточки</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Таблицы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Списки</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: SERVICE -->
+                  <summary class="site-menu-modal__spoiler-summary">SERVICE</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="adaptability.html">Адаптивность</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Медиа-запросы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Сброс стилей</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Доступность</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: JAVA SCRIPT -->
+                  <summary class="site-menu-modal__spoiler-summary">JS</summary>
+                  <ul class="site-header__dropdown">
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-connect.html">Где писать JS</a></li>
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-console.html">Консоль и типы данных</a></li>
+                    <li class="site-header__dropdown-item">
+                      <a class="site-header__link" href="js-variables.html">Переменные и область видимости</a>
+                    </li>
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-conditions.html">Условия и циклы</a></li>
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-functions.html">Функции</a></li>
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-data.html">Объекты и массивы</a></li>
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-dom-selectors.html">Поиск элементов (DOM)</a></li>
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-dom-manipulation.html">Манипуляция DOM</a></li>
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-events.html">События</a></li>
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-storage.html">localStorage и формы</a></li>
+                    <li class="site-header__dropdown-item"><a class="site-header__link" href="js-classes.html">Классы и модули</a></li>
+                  </ul>
+                </details>
+              </nav>
+            </div>
+          </div>
+        </div>
+        <button class="site-header__menu-btn" aria-label="Меню"></button>
+        <button class="theme-btn theme-btn--header" aria-label="Переключить тему"></button>
+      </header>
+
+      <div class="local-grid-wrapper">
+        <aside class="site-aside">
+          <h3 class="site-aside__title">ASIDE</h3>
+          <p class="site-aside__content">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam odio, delectus ipsa ipsum nisi impedit eius, est cum eaque nemo
+            exercitationem accusamus atque accusantium? Sit vero, adipisci earum cumque natus suscipit deserunt asperiores dolor assumenda laudantium
+            a sunt, corporis soluta amet modi nostrum, quidem consequuntur molestias dignissimos quis vitae eos recusandae! Itaque consequuntur, enim
+            esse rem expedita molestias! Modi, repudiandae a quia explicabo eum, nesciunt quo consectetur est corporis asperiores, minima sit
+            obcaecati nostrum voluptatem ex omnis animi quam doloremque sed! Odio iure, ad natus veritatis ipsum nemo, animi autem excepturi dicta ex
+            quis unde architecto quidem tenetur. Doloremque natus magnam molestias fugiat maiores dolorum? Asperiores sit enim modi hic, cumque nemo
+            nihil minus, reprehenderit quis quisquam, ut numquam est error sunt? Eum quos eligendi laborum. Explicabo harum eaque modi maxime magni
+            quae quos similique porro laudantium, accusamus corporis sint quo ea sed esse libero nesciunt reiciendis deleniti! Dolores dicta, hic
+            earum saepe consequuntur laboriosam repellat! Error deserunt magnam veniam accusantium fugit nostrum minima quo delectus ipsam facere
+            repellat similique laboriosam debitis tempora impedit quaerat, optio eos omnis. Sequi labore repellat aut molestias, amet vero vitae
+            consequatur eligendi, praesentium dicta, ea sint. Voluptas pariatur dolore veniam soluta quia at aspernatur?
+          </p>
+        </aside>
+
+        <main class="site-main" id="main-content">
+          <!-- СЕКЦИЯ-БЫСТРАЯ НАВИГАЦИЯ  -->
+          <section class="page-nav">
+            <nav class="page-nav__nav">
+              <h2 class="page-nav__title">Заголовок / название раздела</h2>
+              <p class="page-nav__text">Описание раздела</p>
+
+              <div class="page-nav__group">
+                <span class="page-nav__label">Свойства 1:</span>
+                <a class="page-nav__link" href="#">Ссылка</a>
+                <a class="page-nav__link" href="#">Ссылка</a>
+              </div>
+
+              <div class="page-nav__group">
+                <span class="page-nav__label">Свойства 2:</span>
+                <a class="page-nav__link" href="#">Ссылка</a>
+                <a class="page-nav__link" href="#">Ссылка</a>
+              </div>
+            </nav>
+          </section>
+          <!-- СЕКЦИЯ-КОНТЕНТ -->
+          <section class="content-block">
+            <details class="spoiler">
+              <summary class="spoiler__summary">
+                <h2 class="spoiler__title">Заголовок 2</h2>
+              </summary>
+
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested" id="#">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">Subtitle</h3>
+                    <p class="spoiler__text">Ключевые слова. color:red, color: currentColor, color: inherit.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+
+                <details class="spoiler spoiler--nested" id="#">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">Subtitle</h3>
+                    <p class="spoiler__text">Ключевые слова. color:red, color: currentColor, color: inherit.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                    icle>
+                  </div>
+                </details>
+              </div>
+            </details>
+
+            <details class="spoiler">
+              <summary class="spoiler__summary">
+                <h2 class="spoiler__title">Заголовок 2</h2>
+              </summary>
+
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested" id="#">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">Subtitle</h3>
+                    <p class="spoiler__text">Ключевые слова. color:red, color: currentColor, color: inherit.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+
+                <details class="spoiler spoiler--nested" id="#">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">Subtitle</h3>
+                    <p class="spoiler__text">Ключевые слова. color:red, color: currentColor, color: inherit.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                    icle>
+                  </div>
+                </details>
+              </div>
+            </details>
+          </section>
+        </main>
+      </div>
+      <!-- FOOTER  -->
+      <footer class="site-footer">
+        <!-- NAVIGATION -->
+        <nav class="site-footer__nav">
+          <a href="index.html" class="site-footer__brand">HTML/CSS/JS Handbook</a>
+          <!-- GROUP: BASICS -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Основы</h3>
+
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="selectors.html">Селекторы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Каскад и специфичность</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Единицы измерения</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Переменные</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Семантика</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: LAYOUT -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Макет</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="display.html">Display и поток</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="flexbox.html">Flexbox</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="grid.html">Grid</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="position.html">Position</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="float.html">Float обтекание</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: VISUAL -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Визуал</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="colors.html">Цвета и фон</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Шрифт и текст</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="bordershadow.html">Границы и тени</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="images.html">Изображение и Медиа</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="transfrom.html">Трансформация</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: COMPONENTS -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Компоненты</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Кнопки</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Формы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Карточки</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Таблицы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Списки</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: SERVICE -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Сервис</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="adaptability.html">Адаптивность</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Медиа-запросы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Сброс стилей</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Доступность</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: JavaScript -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">JavaScript</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Переменные</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">DOM</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">События</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Классы</a></li>
+            </ul>
+          </div>
+          <!-- INFO / CONTACTS -->
+          <div class="site-footer__info">
+            <address class="site-footer__address">
+              <a class="site-footer__address-link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+            </address>
+            <a class="site-footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram</a>
+          </div>
+        </nav>
+      </footer>
+    </div>
+
+    <script src="./script/hsl.js"></script>
+    <script src="./script/theme.js"></script>
+    <script src="./script/header.js" defer></script>
+  </body>
+</html>

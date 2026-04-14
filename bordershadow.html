@@ -8,353 +8,501 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
   </head>
   <body>
-    <header class="header">
-      <a href="/" class="header__logo">HTML/CSS/JS Handbook</a>
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">ОСНОВЫ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="selectors.html"> Селекторы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Каскад и специфичность</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Единицы измерения</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Переменные</a></li>
+    <div class="global-grid-wrapper">
+      <!-- HEADER -->
+      <header class="site-header">
+        <a href="index.html" class="site-header__logo"></a>
+        <nav class="site-header__nav">
+          <!-- GROUP: BASICS -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">ОСНОВЫ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="selectors.html">Селекторы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Каскад и специфичность</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Единицы измерения</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Переменные</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Семантика</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">МАКЕТ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="display.html#topic-box-sizing"> Блочная модель</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="display.html"> Display и Поток</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="flexbox.html"> Flexbox</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="grid.html"> Grid</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="position.html"> Позиционирование</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="float.html">Float и обтекание</a></li>
+          </div>
+          <!-- GROUP : LAYOUT -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">МАКЕТ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="display.html#topic-box-sizing">Блочная модель</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="display.html">Display и Поток</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="flexbox.html">Flexbox</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="grid.html">Grid</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="position.html">Позиционирование</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="float.html">Float и обтекание</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">ВИЗУАЛ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="colors.html"> Цвета и фон</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Шрифт и текст</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="bordershadow.html"> Границы и тени</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="images.html"> Изображения и медиа</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="transfrom.html"> Трансформация</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="dropcap.html">Буквица</a></li>
+          </div>
+          <!-- GROUP: VISUAL -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="colors.html">Цвета и фон</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Шрифт и текст</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="bordershadow.html">Границы и тени</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="images.html">Изображения и медиа</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="transfrom.html">Трансформация</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="dropcap.html">Буквица</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">КОМПОНЕНТЫ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Кнопки</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Формы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Карточки</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Таблицы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Списки</a></li>
+          </div>
+          <!-- GROUP: COMPONENTS -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Кнопки</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Формы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Карточки</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Таблицы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Списки</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">СЕРВИС</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Адаптивность</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Медиа-запросы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Сброс стилей</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Доступность</a></li>
+          </div>
+          <!-- GROUP: SERVICE -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">СЕРВИС</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="adaptability.html">Адаптивность</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Медиа-запросы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Сброс стилей</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="adaptability.html">Доступность</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">Java script</button>
-            <ul class="nav__dropdown">
-              <span class="content-section__nav-label">Старт:</span>
-
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Где писать JS</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Консоль и логирование</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Переменные</a></li>
-              <span class="content-section__nav-label">DOM:</span>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Поиск элементов</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">События</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Классы</a></li>
-
-              <!-- 
-<div class="content-section__nav-group">
-  <span class="content-section__nav-label">Практика:</span>
-  <a class="content-section__link" href="#js-task-theme">Задача: Тема</a>
-  <a class="content-section__link" href="#js-task-spoiler">Задача: Спойлер</a>
-</div> -->
+          </div>
+          <!-- GROUP: JavaScript -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">JavaScript</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Где писать JS</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Консоль и логирование</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Переменные</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Поиск элементов</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">События</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Классы</a></li>
             </ul>
-          </li>
-        </ul>
-      </nav>
-      <button class="theme-btn" id="theme-btn">🌓 Тема</button>
-    </header>
-    <div class="layout">
-      <aside class="sidebar">
-        <h3 class="sidebar__title">ASIDE</h3>
-        <p class="sidebar__content">Lorem ipsum dolor sit.</p>
-      </aside>
-
-      <main class="main" id="main-content">
-        <section class="content-section">
-          <nav class="content-section__nav">
-            <h2 class="content-section__title">Граница</h2>
-            <p class="content-section__text">
-              Граница (border) — это линия, обрамляющая элемент. Она является частью блочной модели и занимает место в макете (увеличивает размер
-              элемента), если не используется box-sizing: border-box (который включен в нормализаторе)
-            </p>
-            <div class="content-section__nav-group">
-              Свойства border:
-              <a class="content-section__link" href="#border-width">border-width</a>
-              <a class="content-section__link" href="#border-style">border-style</a>
-              <a class="content-section__link" href="#border-color">border-color</a>
-              <a class="content-section__link" href="#border-top">отдельные войства</a>
-              <a class="content-section__link" href="#border-radius">border-radius</a>
-              <a class="content-section__link" href="#shortcut">shortcut</a>
+          </div>
+        </nav>
+        <!-- MODAL WINDOW MENU  -->
+        <div class="site-menu-modal__wrapper">
+          <div class="site-menu-modal">
+            <button class="site-menu-modal__close" aria-label="Закрыть"></button>
+            <div class="site-menu-modal__content">
+              <h2 class="site-menu-modal__title">HTML/CSS/JS Handbook</h2>
+              <button class="theme-btn theme-btn--modal" aria-label="Переключить тему"></button>
+              <nav class="site-menu-modal__nav">
+                <!-- GROUP: BASICS -->
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <summary class="site-menu-modal__spoiler-summary">BASICS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="selectors.html">Селекторы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Каскад и специфичность</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Единицы измерения</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Переменные</a></li>
+                  </ul>
+                </details>
+                <!-- GROUP: LAYOUT -->
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <summary class="site-menu-modal__spoiler-summary">LAYOUT</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item">
+                      <a class="site-menu-modal__link" href="display.html#topic-box-sizing">Блочная модель</a>
+                    </li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="display.html">Display и Поток</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="flexbox.html">Flexbox</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="grid.html">Grid</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="position.html">Позиционирование</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="float.html">Float и обтекание</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: VISUAL -->
+                  <summary class="site-menu-modal__spoiler-summary">COLORS & BACKGROUND</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="colors.html">Цвета и фон</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Шрифт и текст</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="bordershadow.html">Границы и тени</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="images.html">Изображения и медиа</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="transfrom.html">Трансформация</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="dropcap.html">Буквица</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: COMPONENTS -->
+                  <summary class="site-menu-modal__spoiler-summary">COMPONENTS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Кнопки</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Формы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Карточки</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Таблицы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Списки</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: SERVICE -->
+                  <summary class="site-menu-modal__spoiler-summary">SERVICE</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="adaptability.html">Адаптивность</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Медиа-запросы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Сброс стилей</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Доступность</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: JAVA SCRIPT -->
+                  <summary class="site-menu-modal__spoiler-summary">JS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Где писать JS</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Консоль и логирование</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Переменные</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Поиск элементов</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">События</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Классы</a></li>
+                  </ul>
+                </details>
+              </nav>
             </div>
+          </div>
+        </div>
+        <button class="site-header__menu-btn" aria-label="Меню"></button>
+        <button class="theme-btn theme-btn--header" aria-label="Переключить тему"></button>
+      </header>
+      <div class="local-grid-wrapper">
+        <aside class="site-aside">
+          <h3 class="site-aside__title">ASIDE</h3>
+          <p class="site-aside__content">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam odio, delectus ipsa ipsum nisi impedit eius, est cum eaque nemo
+            exercitationem accusamus atque accusantium? Sit vero, adipisci earum cumque natus suscipit deserunt asperiores dolor assumenda laudantium
+            a sunt, corporis soluta amet modi nostrum, quidem consequuntur molestias dignissimos quis vitae eos recusandae! Itaque consequuntur, enim
+            esse rem expedita molestias! Modi, repudiandae a quia explicabo eum, nesciunt quo consectetur est corporis asperiores, minima sit
+            obcaecati nostrum voluptatem ex omnis animi quam doloremque sed! Odio iure, ad natus veritatis ipsum nemo, animi autem excepturi dicta ex
+            quis unde architecto quidem tenetur. Doloremque natus magnam molestias fugiat maiores dolorum? Asperiores sit enim modi hic, cumque nemo
+            nihil minus, reprehenderit quis quisquam, ut numquam est error sunt? Eum quos eligendi laborum. Explicabo harum eaque modi maxime magni
+            quae quos similique porro laudantium, accusamus corporis sint quo ea sed esse libero nesciunt reiciendis deleniti! Dolores dicta, hic
+            earum saepe consequuntur laboriosam repellat! Error deserunt magnam veniam accusantium fugit nostrum minima quo delectus ipsam facere
+            repellat similique laboriosam debitis tempora impedit quaerat, optio eos omnis. Sequi labore repellat aut molestias, amet vero vitae
+            consequatur eligendi, praesentium dicta, ea sint. Voluptas pariatur dolore veniam soluta quia at aspernatur?
+          </p>
+        </aside>
 
-            <h2 class="content-section__title">Тени</h2>
-            <p class="content-section__text">
-              Тени (box-shadow) добавляет тень к элементу. Создает эффект объема, отделяя элемент от фона. Через запятую можно задать несколько теней.
-              Тень описывается смещениями по оси X и Y относительно элемента, радиусом размытия и распространения, а также цветом. В отличие от
-              границы, тень не занимает места в макете (рисуется поверх других элементов или под ними) и не влияет на поток документа.
-            </p>
-            <div class="content-section__nav-group">
-              Свойства shadow:
-              <a class="content-section__link" href="#offset-x">offset-x</a>
-              <a class="content-section__link" href="#offset-y">offset-y</a>
-              <a class="content-section__link" href="#blur-radius">blur-radius</a>
-              <a class="content-section__link" href="#spread-radius">spread-radius</a>
-              <a class="content-section__link" href="#colorp">color</a>
-              <a class="content-section__link" href="#inset">inset</a>
-              <a class="content-section__link" href="#many-shadow">множественные тени</a>
-            </div>
+        <main class="site-main" id="main-content">
+          <!-- FAST NAVIGATION -->
+          <section class="page-nav">
+            <nav class="page-nav__nav">
+              <h2 class="page-nav__title">Граница</h2>
+              <p class="page-nav__text">
+                Граница (border) — это линия, обрамляющая элемент. Она является частью блочной модели и занимает место в макете (увеличивает размер
+                элемента), если не используется box-sizing: border-box (который включен в нормализаторе)
+              </p>
 
-            <h2 class="content-section__text">Outline</h2>
-            <p class="content-section__text">
-              Свойство outline в CSS используется для создания контура вокруг элемента. Его главная особенность в том, что, в отличие от рамки
-              (border), этот контур не влияет на размеры элемента и макет страницы .
-            </p>
-            <div class="content-section__nav-group">Свойства: <a class="content-section__link" href="#outline">outline</a></div>
-          </nav>
-        </section>
+              <div class="page-nav__group">
+                <span class="page-nav__label"> Свойства border: </span>
+                <a class="page-nav__link" href="#border-width">border-width</a>
+                <a class="page-nav__link" href="#border-style">border-style</a>
+                <a class="page-nav__link" href="#border-color">border-color</a>
+                <a class="page-nav__link" href="#border-top">отдельные войства</a>
+                <a class="page-nav__link" href="#border-radius">border-radius</a>
+                <a class="page-nav__link" href="#shortcut">shortcut</a>
+              </div>
 
-        <!-- BORDER  -->
-        <section class="content-section" id="#topic-border">
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title">border</h2>
-            </summary>
+              <h2 class="page-nav__title">Тени</h2>
+              <p class="page-nav__text">
+                Тени (box-shadow) добавляет тень к элементу. Создает эффект объема, отделяя элемент от фона. Через запятую можно задать несколько
+                теней. Тень описывается смещениями по оси X и Y относительно элемента, радиусом размытия и распространения, а также цветом. В отличие
+                от границы, тень не занимает места в макете (рисуется поверх других элементов или под ними) и не влияет на поток документа.
+              </p>
 
-            <details class="spoiler spoiler--inner">
+              <div class="page-nav__group">
+                <span class="page-nav__label"> Свойства shadow: </span>
+                <a class="page-nav__link" href="#offset-x">offset-x</a>
+                <a class="page-nav__link" href="#offset-y">offset-y</a>
+                <a class="page-nav__link" href="#blur-radius">blur-radius</a>
+                <a class="page-nav__link" href="#spread-radius">spread-radius</a>
+                <a class="page-nav__link" href="#colorp">color</a>
+                <a class="page-nav__link" href="#inset">inset</a>
+                <a class="page-nav__link" href="#many-shadow">множественные тени</a>
+              </div>
+
+              <h2 class="page-nav__title">Outline</h2>
+              <p class="page-nav__text">
+                Свойство outline в CSS используется для создания контура вокруг элемента. Его главная особенность в том, что, в отличие от рамки
+                (border), этот контур не влияет на размеры элемента и макет страницы .
+              </p>
+
+              <div class="page-nav__group">Свойства: <a class="page-nav__link" href="#outline">outline</a></div>
+            </nav>
+          </section>
+
+          <!-- CONTENT-SECTION  -->
+          <section class="content-section" id="#topic-border">
+            <!-- BORDER  -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title" id="border-width">border-width</h3>
-                <p class="spoiler__text"></p>
+                <h2 class="page-nav__title">border</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card card--with-caption">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item-box card__demo-item--width-thin">элемент</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--width-medium">элемент</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--width-thick">элемент</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--width-size">элемент</div>
+
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle" id="border-width">border-width</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item-box card__demo-item--width-thin">элемент</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--width-medium">элемент</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--width-thick">элемент</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--width-size">элемент</div>
+                      </div>
+                      <div class="card__caption">
+                        border-width:thin, border-width:medium ,border-width:thick, border-width:10px. Их реальная толщина зависит от браузера! Для
+                        точного контроля всегда используйте пиксели (px) или rem, ключевые слова оставьте для быстрых прототипов.
+                      </div>
+                    </article>
                   </div>
-                  <div class="caption">
-                    border-width:thin, border-width:medium ,border-width:thick, border-width:10px. Их реальная толщина зависит от браузера! Для
-                    точного контроля всегда используйте пиксели (px) или rem, ключевые слова оставьте для быстрых прототипов.
+                </details>
+
+                <details class="spoiler spoiler--nested">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle" id="border-style">border-style</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item-box card__demo-item--style-solid">solid</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--style-dashed">dashed</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--style-dotted">dotted</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--style-double">double</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--style-hidden">hidden</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--style-ridge">ridge</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--style-inset">inset</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--style-outset">outset</div>
+                      </div>
+                      <div class="card__caption">
+                        Стиль (border-style): Обязательное свойство! Без него граница не появится. border-style: hidden визуально выглядит так же, как
+                        none (границы нет). Lля обычных блоков это то же самое, что none, но имеет смысл только в таблицах.
+                      </div>
+                    </article>
                   </div>
-                </article>
+                </details>
+
+                <details class="spoiler spoiler--nested">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle" id="border-color">border-color</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item-box card__demo-item--border-color">элемент</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--color-currentcolor">элемент</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+
+                <details class="spoiler spoiler--nested">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle" id="shortcut">shortcut</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item-box card__demo-item--shortcut">элемент</div>
+                      </div>
+                      <div class="card__caption">
+                        border: 4px dotted blue. Цвет (border-color): Любое значение цвета (hex, rgb, rgba, name). Если не указан, берется цвет текста
+                        элемента (currentcolor).
+                      </div>
+                    </article>
+                  </div>
+                </details>
+
+                <details class="spoiler spoiler--nested">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle" id="border-top">individual</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item-box card__demo-item--individual-top">элемент</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--individual-bottom">элемент</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--individual-border-bottom-color">элемент</div>
+                      </div>
+                      <div class="card__caption">
+                        border-top: 4px dashed blueviolet, border-bottom: 4px solid greenyellow , border-bottom-color: red. Можно стилизовать каждую
+                        сторону отдельно
+                      </div>
+                    </article>
+                  </div>
+                </details>
+
+                <details class="spoiler spoiler--nested">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle" id="border-radius">border-radius</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item-box card__demo-item--border-radius10">элемент</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--border-radius50">элемент</div>
+                        <div class="card__demo-item card__demo-item-box card__demo-item--border-radius1234">элемент</div>
+                      </div>
+                      <div class="card__caption">
+                        border-radius: 10px, border-radius: 50%, border-radius: 10px 20px 30px 40px. Скругление углов (border-radius) Делает углы
+                        элемента круглыми или овальными. Не влияет на размер блока, но может обрезать контент (картинки, тени), если не настроить
+                        overflow. ⚠️
+                        <strong>Важно:</strong> Если вы задали border-radius и добавили фоновое изображение или внутреннюю тень, убедитесь, что у
+                        элемента стоит overflow: hidden, иначе контент может «вылезать» за скругленные края.
+                      </div>
+                    </article>
+                  </div>
+                </details>
               </div>
             </details>
 
-            <details class="spoiler spoiler--inner">
+            <!-- OUTLINE  -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title" id="border-style">border-style</h3>
-                <p class="spoiler__text"></p>
+                <h2 class="spoiler__subtitle">outline</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card card--with-caption">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item-box card__demo-item--style-solid">solid</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--style-dashed">dashed</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--style-dotted">dotted</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--style-double">double</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--style-hidden">hidden</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--style-ridge">ridge</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--style-inset">inset</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--style-outset">outset</div>
-                  </div>
-                  <div class="caption">
-                    Стиль (border-style): Обязательное свойство! Без него граница не появится. border-style: hidden визуально выглядит так же, как
-                    none (границы нет). Lля обычных блоков это то же самое, что none, но имеет смысл только в таблицах.
-                  </div>
-                </article>
-              </div>
+              <article class="card">
+                <div class="card__demo">
+                  Свойства те же, что у border. Кроме: Всегда со всех сторон одинаковый (Нельзя сделать outline-top). Не подчиняется скруглениям. Чаще
+                  всего используется для состояния :focus, чтобы показать пользователю клавиатуры, где он находится. Никогда не убирайте outline без
+                  замены на другой видимый стиль!
+                </div>
+              </article>
             </details>
 
-            <details class="spoiler spoiler--inner">
+            <!-- SHADOW  -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title" id="border-color">border-color</h3>
-                <p class="spoiler__text"></p>
+                <h2 class="page-nav__title">box-shadow</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card card--with-caption">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item-box card__demo-item--border-color">элемент</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--color-currentcolor">элемент</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
 
-            <details class="spoiler spoiler--inner">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title" id="shortcut">shortcut</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card card--with-caption">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item-box card__demo-item--shortcut">элемент</div>
-                  </div>
-                  <div class="caption">
-                    border: 4px dotted blue. Цвет (border-color): Любое значение цвета (hex, rgb, rgba, name). Если не указан, берется цвет текста
-                    элемента (currentcolor).
-                  </div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title" id="border-top">individual</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card card--with-caption">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item-box card__demo-item--individual-top">элемент</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--individual-bottom">элемент</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--individual-border-bottom-color">элемент</div>
-                  </div>
-                  <div class="caption">
-                    border-top: 4px dashed blueviolet, border-bottom: 4px solid greenyellow , border-bottom-color: red. Можно стилизовать каждую
-                    сторону отдельно
-                  </div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title" id="border-radius">border-radius</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card card--with-caption">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item-box card__demo-item--border-radius10">элемент</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--border-radius50">элемент</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item--border-radius1234">элемент</div>
-                  </div>
-                  <div class="caption">
-                    border-radius: 10px, border-radius: 50%, border-radius: 10px 20px 30px 40px. Скругление углов (border-radius) Делает углы элемента
-                    круглыми или овальными. Не влияет на размер блока, но может обрезать контент (картинки, тени), если не настроить overflow. ⚠️
-                    <strong>Важно:</strong> Если вы задали border-radius и добавили фоновое изображение или внутреннюю тень, убедитесь, что у элемента
-                    стоит overflow: hidden, иначе контент может «вылезать» за скругленные края.
-                  </div>
-                </article>
-              </div>
-            </details>
-          </details>
-        </section>
-
-        <!-- OUTLINE  -->
-        <section class="content-section">
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="spoiler__title">outline</h2>
-            </summary>
-            <article class="card card--with-caption">
-              <div class="card__demo">
-                Свойства те же, что у border. Кроме: Всегда со всех сторон одинаковый (Нельзя сделать outline-top). Не подчиняется скруглениям. Чаще
-                всего используется для состояния :focus, чтобы показать пользователю клавиатуры, где он находится. Никогда не убирайте outline без
-                замены на другой видимый стиль!
-              </div>
-            </article>
-          </details>
-        </section>
-
-        <!-- SHADOW  -->
-        <section class="content-section">
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title">box-shadow</h2>
-            </summary>
-
-            <details class="spoiler spoiler--inner">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title" id="shadow">shadow</h3>
-                <p class="spoiler__text">
-                  box-shadow: [сдвиг-X] [сдвиг-Y] [размытие/blur] [растяжение/spread] [цвет] [inset]; Требуется указать минимум два значения (Сдвиг-X
-                  и сдвиг-Y). Сдвиги (X, Y): <strong>ГДЕ</strong> лежит тень? Spread:
-                  <strong>КАКОГО она РАЗМЕРА?</strong>
-                  (Жирная или тонкая) Blur: <strong>НАСКОЛЬКО она МЯГКАЯ?</strong> (Резкая или размытая в ноль) При overflow: hidden тень обрезается,
-                  вся что вылезает за границы. Spread может иметь отрицательное значение.
-                </p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card card--with-caption">
-                  <div class="card__demo card__demo--shadow">
-                    <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-glow">box-shadow: 0 0 20px black</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-hovering">
-                      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8)
+              <details class="spoiler spoiler--nested">
+                <summary class="spoiler__summary">
+                  <h3 class="spoiler__subtitle" id="shadow">shadow</h3>
+                  <p class="spoiler__text">
+                    box-shadow: [сдвиг-X] [сдвиг-Y] [размытие/blur] [растяжение/spread] [цвет] [inset]; Требуется указать минимум два значения
+                    (Сдвиг-X и сдвиг-Y). Сдвиги (X, Y): <strong>ГДЕ</strong> лежит тень? Spread:
+                    <strong>КАКОГО она РАЗМЕРА?</strong>
+                    (Жирная или тонкая) Blur: <strong>НАСКОЛЬКО она МЯГКАЯ?</strong> (Резкая или размытая в ноль) При overflow: hidden тень
+                    обрезается, вся что вылезает за границы. Spread может иметь отрицательное значение.
+                  </p>
+                </summary>
+                <div class="spoiler__content">
+                  <article class="card">
+                    <div class="card__demo card__demo--shadow">
+                      <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-glow">box-shadow: 0 0 20px black</div>
+                      <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-hovering">
+                        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8)
+                      </div>
+                      <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-retro">box-shadow: 8px 8px 0px #000</div>
+                      <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-inset">
+                        box-shadow: inset 0 0 15px 10px rgba(0, 0, 0, 0.5)
+                      </div>
+                      <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-mutli">
+                        box-shadow: 0 0 5px red, 0 0 10px blue, 0 0 20px black
+                      </div>
+                      <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-circle"></div>
                     </div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-retro">box-shadow: 8px 8px 0px #000</div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-inset">
-                      box-shadow: inset 0 0 15px 10px rgba(0, 0, 0, 0.5)
-                    </div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-mutli">
-                      box-shadow: 0 0 5px red, 0 0 10px blue, 0 0 20px black
-                    </div>
-                    <div class="card__demo-item card__demo-item-box card__demo-item-box--shadow-circle"></div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
+                    <div class="card__caption">caption</div>
+                  </article>
+                </div>
+              </details>
             </details>
-          </details>
-        </section>
-      </main>
-    </div>
-
-    <footer class="footer">
-      <a href="/" class="footer__logo">HTML/CSS/JS Handbook</a>
-
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="cssanatomy.html">cssanatomy</a></li>
-          <li class="nav__item"><a class="nav__link" href="colors.html">colors</a></li>
-          <li class="nav__item"><a class="nav__link" href="display.html">display</a></li>
-          <li class="nav__item"><a class="nav__link" href="fonts.html">fonts</a></li>
-          <li class="nav__item"><a class="nav__link" href="form.html">form</a></li>
-          <li class="nav__item"><a class="nav__link" href="list.html">list</a></li>
-          <li class="nav__item"><a class="nav__link" href="table.html">table</a></li>
-          <li class="nav__item"><a class="nav__link" href="inheritance.html">inheritance</a></li>
-        </ul>
-      </nav>
-
-      <div class="footer__info">
-        <address class="address">
-          <a class="address__link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
-        </address>
-        <a class="footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram-канал</a>
+          </section>
+        </main>
       </div>
-    </footer>
+      <!-- FOOTER  -->
+      <footer class="site-footer">
+        <!-- NAVIGATION -->
+        <nav class="site-footer__nav">
+          <a href="index.html" class="site-footer__brand">HTML/CSS/JS Handbook</a>
+          <!-- GROUP: BASICS -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Основы</h3>
+
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="selectors.html">Селекторы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Каскад и специфичность</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Единицы измерения</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Переменные</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Семантика</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: LAYOUT -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Макет</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="display.html">Display и поток</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="flexbox.html">Flexbox</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="grid.html">Grid</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="position.html">Position</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="float.html">Float обтекание</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: VISUAL -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Визуал</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="colors.html">Цвета и фон</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Шрифт и текст</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="bordershadow.html">Границы и тени</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="images.html">Изображение и Медиа</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="transfrom.html">Трансформация</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: COMPONENTS -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Компоненты</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Кнопки</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Формы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Карточки</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Таблицы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Списки</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: SERVICE -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Сервис</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="adaptability.html">Адаптивность</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Медиа-запросы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Сброс стилей</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Доступность</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: JavaScript -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">JavaScript</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Переменные</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">DOM</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">События</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Классы</a></li>
+            </ul>
+          </div>
+          <!-- INFO / CONTACTS -->
+          <div class="site-footer__info">
+            <address class="site-footer__address">
+              <a class="site-footer__address-link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+            </address>
+            <a class="site-footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram</a>
+          </div>
+        </nav>
+      </footer>
+    </div>
+    <script src="./script/hsl.js"></script>
     <script src="./script/theme.js"></script>
+    <script src="./script/header.js" defer></script>
   </body>
 </html>

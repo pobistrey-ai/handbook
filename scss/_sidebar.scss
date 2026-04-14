@@ -1,4 +1,12 @@
 .site-aside {
+  background: rgba(13, 63, 124, 0.2);
+  backdrop-filter: blur(4px);
+  border-right: 1px solid var(--color-blue);
+  &:hover {
+    color: var(--color-pink-neon);
+    text-shadow: 0 0 4px var(--color-pink-neon);
+  }
+
   grid-area: sidebar;
   position: sticky;
   top: var(--layout-header-height);

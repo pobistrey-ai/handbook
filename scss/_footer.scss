@@ -1,8 +1,16 @@
 .site-footer {
-  // position: relative;
-  width: 100%;
-  // display: flex;
-  // justify-content: space-between;
-  // margin-top: auto;
-  // z-index: 100;
+  &__nav {
+    // position: relative;
+    width: 100%;
+    // display: flex;
+    // justify-content: space-between;
+    // margin-top: auto;
+    // z-index: 100;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+    gap: var(--spacing-lg);
+    background: #0a2a4a;
+    border-top: 1px solid var(--color-blue);
+  }
 }

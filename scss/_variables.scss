@@ -6,6 +6,13 @@
   /* Подсказка браузеру: база темная */
   color-scheme: dark;
 
+  // colore-scheme neon
+  --color-deep-blue-neon: #00214a;
+  --color-blue-neon: #0d3f7c;
+  --color-blue: #04bbec;
+  --color-pink-neon: #ff82f4;
+  --color-deep-pink-neon: #ea25b5;
+
   /* === ФОН (BODY) === */
   --color-bg-start: #1a1f2e;
   --color-bg-end: #2d3748;
@@ -33,8 +40,8 @@
   --color-white: hsl(0, 0%, 100%);
   --color-spoiler: hsl(175, 60%, 92%);
   --color-spoiler-hover: hsl(175, 55%, 75%);
-  --color-bg-block: orange;
-  --color-square: rgb(11, 145, 168);
+  --color-bg-block: hsl(20, 4%, 14%);
+  --color-square: hsl(270, 100%, 50%);
   --color-nav-list: rgb(7, 75, 87);
   --color-nav: rgb(217, 240, 232);
 
@@ -153,7 +160,9 @@ $image-bg: "../images/";
 
   // --layout-sidebar-width: clamp(200px, 14vw, 280px);
   --layout-sidebar-width: 14rem;
-  --layout-header-height: 2.2rem;
+  // --layout-header-height: 2.2rem;
+  --layout-header-height: 4rem;
+
   // --layout-header-height: auto;
 
   --layout-footer-height: auto;

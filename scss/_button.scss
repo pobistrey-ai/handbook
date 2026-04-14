@@ -34,16 +34,20 @@
 }
 
 // КНОПКИ НАВИГАЦИИ
-.site-header__trigger {
-  text-align: center;
-  color: black;
-  background-color: var(--color-nav);
-  border: none;
-  padding: 5px;
-  border-radius: var(--border-radius-small);
+.site-header {
+  &__trigger {
+    background: none;
+    border: none;
+    color: var(--color-text-light);
+    font: inherit;
+    cursor: pointer;
+    padding: var(--spacing-sm);
+    width: 100%;
 
-  &:hover {
-    color: var(--color-white);
+    &:hover {
+      background: var(--color-deep-pink-neon);
+      box-shadow: 0 0 10px var(--color-pink-neon);
+    }
   }
 }
 

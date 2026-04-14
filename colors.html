@@ -8,233 +8,307 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
   </head>
   <body>
-    <header class="header">
-      <a href="/" class="header__logo">HTML/CSS/JS Handbook</a>
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">ОСНОВЫ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="selectors.html"> Селекторы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Каскад и специфичность</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Единицы измерения</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Переменные</a></li>
+    <div class="global-grid-wrapper">
+      <header class="site-header">
+        <a href="index.html" class="site-header__logo"></a>
+        <nav class="site-header__nav">
+          <!-- GROUP: BASICS -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">ОСНОВЫ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="selectors.html">Селекторы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Каскад и специфичность</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Единицы измерения</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Переменные</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Семантика</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">МАКЕТ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="display.html#topic-box-sizing"> Блочная модель</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="display.html"> Display и Поток</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="flexbox.html"> Flexbox</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="grid.html"> Grid</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="position.html"> Позиционирование</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="float.html">Float и обтекание</a></li>
+          </div>
+          <!-- GROUP : LAYOUT -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">МАКЕТ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="display.html#topic-box-sizing">Блочная модель</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="display.html">Display и Поток</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="flexbox.html">Flexbox</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="grid.html">Grid</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="position.html">Позиционирование</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="float.html">Float и обтекание</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">ВИЗУАЛ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="colors.html"> Цвета и фон</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Шрифт и текст</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="bordershadow.html"> Границы и тени</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="images.html"> Изображения и медиа</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="transfrom.html"> Трансформация</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="dropcap.html">Буквица</a></li>
+          </div>
+          <!-- GROUP: VISUAL -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="colors.html">Цвета и фон</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Шрифт и текст</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="bordershadow.html">Границы и тени</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="images.html">Изображения и медиа</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="transfrom.html">Трансформация</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="dropcap.html">Буквица</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">КОМПОНЕНТЫ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Кнопки</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Формы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Карточки</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Таблицы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Списки</a></li>
+          </div>
+          <!-- GROUP: COMPONENTS -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Кнопки</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Формы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Карточки</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Таблицы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Списки</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">СЕРВИС</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Адаптивность</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Медиа-запросы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Сброс стилей</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Доступность</a></li>
+          </div>
+          <!-- GROUP: SERVICE -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">СЕРВИС</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="adaptability.html">Адаптивность</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Медиа-запросы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Сброс стилей</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="adaptability.html">Доступность</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">Java script</button>
-            <ul class="nav__dropdown">
-              <span class="content-section__nav-label">Старт:</span>
-
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Где писать JS</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Консоль и логирование</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Переменные</a></li>
-              <span class="content-section__nav-label">DOM:</span>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Поиск элементов</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">События</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Классы</a></li>
-
-              <!-- 
-<div class="content-section__nav-group">
-  <span class="content-section__nav-label">Практика:</span>
-  <a class="content-section__link" href="#js-task-theme">Задача: Тема</a>
-  <a class="content-section__link" href="#js-task-spoiler">Задача: Спойлер</a>
-</div> -->
+          </div>
+          <!-- GROUP: JavaScript -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">JavaScript</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Где писать JS</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Консоль и логирование</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Переменные</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Поиск элементов</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">События</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Классы</a></li>
             </ul>
-          </li>
-        </ul>
-      </nav>
-      <button class="theme-btn" id="theme-btn">🌓 Тема</button>
-    </header>
-    <div class="layout">
-      <aside class="sidebar">
-        <h3 class="sidebar__title">ASIDE</h3>
-        <p class="sidebar__content">Lorem ipsum dolor sit.</p>
-      </aside>
+          </div>
+        </nav>
+        <!-- MODAL WINDOW MENU  -->
+        <div class="site-menu-modal__wrapper">
+          <div class="site-menu-modal">
+            <button class="site-menu-modal__close" aria-label="Закрыть"></button>
+            <div class="site-menu-modal__content">
+              <h2 class="site-menu-modal__title">HTML/CSS/JS Handbook</h2>
+              <button class="theme-btn theme-btn--modal" aria-label="Переключить тему"></button>
+              <nav class="site-menu-modal__nav">
+                <!-- GROUP: BASICS -->
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <summary class="site-menu-modal__spoiler-summary">BASICS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="selectors.html">Селекторы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Каскад и специфичность</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Единицы измерения</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Переменные</a></li>
+                  </ul>
+                </details>
+                <!-- GROUP: LAYOUT -->
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <summary class="site-menu-modal__spoiler-summary">LAYOUT</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item">
+                      <a class="site-menu-modal__link" href="display.html#topic-box-sizing">Блочная модель</a>
+                    </li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="display.html">Display и Поток</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="flexbox.html">Flexbox</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="grid.html">Grid</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="position.html">Позиционирование</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="float.html">Float и обтекание</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: VISUAL -->
+                  <summary class="site-menu-modal__spoiler-summary">COLORS & BACKGROUND</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="colors.html">Цвета и фон</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Шрифт и текст</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="bordershadow.html">Границы и тени</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="images.html">Изображения и медиа</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="transfrom.html">Трансформация</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="dropcap.html">Буквица</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: COMPONENTS -->
+                  <summary class="site-menu-modal__spoiler-summary">COMPONENTS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Кнопки</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Формы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Карточки</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Таблицы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Списки</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: SERVICE -->
+                  <summary class="site-menu-modal__spoiler-summary">SERVICE</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="adaptability.html">Адаптивность</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Медиа-запросы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Сброс стилей</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Доступность</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: JAVA SCRIPT -->
+                  <summary class="site-menu-modal__spoiler-summary">JS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Где писать JS</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Консоль и логирование</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Переменные</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Поиск элементов</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">События</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Классы</a></li>
+                  </ul>
+                </details>
+              </nav>
+            </div>
+          </div>
+        </div>
+        <button class="site-header__menu-btn" aria-label="Меню"></button>
+        <button class="theme-btn theme-btn--header" aria-label="Переключить тему"></button>
+      </header>
 
-      <main class="main" id="main-content">
-        <section class="content-section">
+      <div class="local-grid-wrapper">
+        <aside class="site-aside">
+          <h3 class="site-aside__title">ASIDE</h3>
+          <p class="site-aside__content">Lorem ipsum dolor sit.</p>
+        </aside>
+
+        <main class="site-main" id="main-content">
           <!-- БЫСТРАЯ НАВИГАЦИЯ  -->
-          <nav class="content-section__nav">
-            <h2 class="content-section__title">Цвета</h2>
-            <p class="content-section__text">
-              Свойство color задает цвет текста и (по умолчанию) цвет границ (border-color), если не указано иное.
-              <br />
-              currentColor — это специальное ключевое слово (как встроенная переменная), которое всегда равно текущему вычисленному значению свойства
-              color элемента. Оно встроено в браузер по умолчанию. Зачем нужно? Чтобы не дублировать цвет в свойствах border, box-shadow, outline или
-              fill у SVG. Меняете цвет текста в одном месте — все элементы вокруг перекрашиваются сами.
-            </p>
-            <p class="content-section__text">Свойства:</p>
-            <div class="content-section__nav-group">
-              <a class="content-section__link" href="#color">color </a>
+          <section class="page-nav">
+            <nav class="page-nav__nav">
+              <h2 class="page-nav__title">Цвета</h2>
 
-              <!-- ПЕРЕНЕСТИ В РАЗДЕЛ ТЕКСТ  -->
-              <a class="content-section__link" href="#text-decoration-color">text-decoration-color</a>
-              <!-- ПЕРЕНЕСТИ В РАЗДЕЛ ТЕКСТ ИЛИ МАКЕТ  -->
-              <a class="content-section__link" href="#column-rule-color">column-rule-color</a>
-              <!-- ПЕРЕНЕСТИ В РАЗДЕЛ ФОРМЫ  -->
-              <a class="content-section__link" href="#scrollbar-color">scrollbar-color</a>
-              <!-- ПЕРЕНЕСТИВ В РАЗДЕЛ ФОРМЫ  -->
-              <a class="content-section__link" href="#accent-color">accent-color</a>
-              <!-- СОЗДАТЬ РАЗДЕЛ SVG (ГРАФИКА) И ПЕРЕНЕСТИ ТУДА  -->
-              <a class="content-section__link" href="#fill">fill</a>
-              <a class="content-section__link" href="#stroke">stroke</a>
-            </div>
+              <p class="page-nav__text">
+                Свойство color задает цвет текста и (по умолчанию) цвет границ (border-color), если не указано иное.
+                <br />
+                currentColor — это специальное ключевое слово (как встроенная переменная), которое всегда равно текущему вычисленному значению
+                свойства color элемента. Оно встроено в браузер по умолчанию. Зачем нужно? Чтобы не дублировать цвет в свойствах border, box-shadow,
+                outline или fill у SVG. Меняете цвет текста в одном месте — все элементы вокруг перекрашиваются сами.
+              </p>
+              <div class="page-nav__group">
+                <span class="page-nav__label">color:</span>
+                <a class="page-nav__link" href="#color">color </a>
+                <!-- ПЕРЕНЕСТИ В РАЗДЕЛ ТЕКСТ  -->
+                <a class="page-nav__link" href="#text-decoration-color">text-decoration-color</a>
+                <!-- ПЕРЕНЕСТИ В РАЗДЕЛ ТЕКСТ ИЛИ МАКЕТ  -->
+                <a class="page-nav__link" href="#column-rule-color">column-rule-color</a>
+                <!-- ПЕРЕНЕСТИ В РАЗДЕЛ ФОРМЫ  -->
+                <a class="page-nav__link" href="#scrollbar-color">scrollbar-color</a>
+                <!-- ПЕРЕНЕСТИВ В РАЗДЕЛ ФОРМЫ  -->
+                <a class="page-nav__link" href="#accent-color">accent-color</a>
+                <!-- СОЗДАТЬ РАЗДЕЛ SVG (ГРАФИКА) И ПЕРЕНЕСТИ ТУДА  -->
+                <a class="page-nav__link" href="#fill">fill</a>
+                <a class="page-nav__link" href="#stroke">stroke</a>
+              </div>
 
-            <p class="content-section__text">Управление цветом:</p>
-            <div class="content-section__nav-group">
-              <a class="content-section__link" href="#RGB">RGB (RGBA)</a>
-              <a class="content-section__link" href="#HEX">HEX</a>
-              <a class="content-section__link" href="#hsl">HSL</a>
-              <a class="content-section__link" href="#named-colors">Named colors</a>
-              <a class="content-section__link" href="#system-colors">System colors</a>
-              <a class="content-section__link" href="#oklch">OKLCH</a>
-            </div>
-            <h2 class="content-section__title">Фон (Background)</h2>
-            <p class="content-section__text">
-              Фон — это визуальное оформление элемента, которое может включать цвет, изображение, градиент и определять, как эти элементы
-              взаимодействуют. Слой, расположенный непосредственно под контентом элемента (текстом, изображениями, дочерними элементами). Фон
-              относится к области блочной модели, включающей контент, паддинги и границы, но не марджины (отступы снаружи).
-            </p>
-            <div class="content-section__nav-group">
-              <a class="content-section__link" href="#background-color">background-color</a>
-              <a class="content-section__link" href="#background-image">background-image</a>
-              <a class="content-section__link" href="#background-repeat">background-repeat</a>
-              <a class="content-section__link" href="#background-position">background-position</a>
-              <a class="content-section__link" href="#background-size">background-size</a>
-              <a class="content-section__link" href="#attachment">background-attachment</a>
-              <a class="content-section__link" href="#background-clip">background-clip</a>
-              <a class="content-section__link" href="#background-origin">background-origin</a>
-              <a class="content-section__link" href="#background-blend-mode">background-blend-mode</a>
-              <a class="content-section__link" href="#background-shortcut">background-shortcut</a>
-            </div>
-            <div class="content-section__nav-group">
-              <h2 class="content-section__title">Визуальные эффекты</h2>
-              <p class="content-section__text">Градиенты, прозрачность и управление видимостью элементов.</p>
-              <a class="content-section__link" href="#transparency">Прозрачность (transparent) </a>
-              <a class="content-section__link" href="#opacity">Непрозрачность (opacity)</a>
-              <a class="content-section__link" href="#visibility">visibility</a>
-              <a class="content-section__link" href="#linear-gradient">linear-gradient()</a>
-              <a class="content-section__link" href="#radial-gradient">radial-gradient()</a>
-              <a class="content-section__link" href="#conic-gradient">conic-gradient()</a>
-              <a class="content-section__link" href="#repeating-gradient">repeating-gradient()</a>
-              <a class="content-section__link" href="#multi-gradient">Множественные градиенты</a>
-              <a class="content-section__link" href="#gradientopacity"> Комбинации</a>
-            </div>
-          </nav>
-        </section>
+              <div class="page-nav__group">
+                <span class="page-nav__label">Управление цветом:</span>
+                <a class="page-nav__link" href="#RGB">RGB (RGBA)</a>
+                <a class="page-nav__link" href="#HEX">HEX</a>
+                <a class="page-nav__link" href="#hsl">HSL</a>
+                <a class="page-nav__link" href="#named-colors">Named colors</a>
+                <a class="page-nav__link" href="#system-colors">System colors</a>
+                <a class="page-nav__link" href="#oklch">OKLCH</a>
+              </div>
+              <h2 class="page-nav__title">Фон (Background)</h2>
+              <p class="page-nav__text">
+                Фон — это визуальное оформление элемента, которое может включать цвет, изображение, градиент и определять, как эти элементы
+                взаимодействуют. Слой, расположенный непосредственно под контентом элемента (текстом, изображениями, дочерними элементами). Фон
+                относится к области блочной модели, включающей контент, паддинги и границы, но не марджины (отступы снаружи).
+              </p>
+              <div class="page-nav__group">
+                <a class="page-nav__link" href="#background-color">background-color</a>
+                <a class="page-nav__link" href="#background-image">background-image</a>
+                <a class="page-nav__link" href="#background-repeat">background-repeat</a>
+                <a class="page-nav__link" href="#background-position">background-position</a>
+                <a class="page-nav__link" href="#background-size">background-size</a>
+                <a class="page-nav__link" href="#attachment">background-attachment</a>
+                <a class="page-nav__link" href="#background-clip">background-clip</a>
+                <a class="page-nav__link" href="#background-origin">background-origin</a>
+                <a class="page-nav__link" href="#background-blend-mode">background-blend-mode</a>
+                <a class="page-nav__link" href="#background-shortcut">background-shortcut</a>
+              </div>
+              <div class="page-nav__group">
+                <h2 class="page-nav__title">Визуальные эффекты</h2>
+                <p class="page-nav__text">Градиенты, прозрачность и управление видимостью элементов.</p>
+                <a class="page-nav__link" href="#transparency">Прозрачность (transparent) </a>
+                <a class="page-nav__link" href="#opacity">Непрозрачность (opacity)</a>
+                <a class="page-nav__link" href="#visibility">visibility</a>
+                <a class="page-nav__link" href="#linear-gradient">linear-gradient()</a>
+                <a class="page-nav__link" href="#radial-gradient">radial-gradient()</a>
+                <a class="page-nav__link" href="#conic-gradient">conic-gradient()</a>
+                <a class="page-nav__link" href="#repeating-gradient">repeating-gradient()</a>
+                <a class="page-nav__link" href="#multi-gradient">Множественные градиенты</a>
+                <a class="page-nav__link" href="#gradientopacity"> Комбинации</a>
+              </div>
+            </nav>
+          </section>
 
-        <!-- COLORS  -->
-        <section class="content-section">
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="spoiler-section__title">Свойства / Управление цветом</h2>
-            </summary>
-
-            <!-- COLOR  -->
-            <details class="spoiler spoiler--inner" id="color">
+          <!-- СЕКЦИЯ-КОНТЕНТ -->
+          <section class="content-block">
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title">color</h3>
-                <p class="spoiler__text">color по-умолчанию красит text, border, text-decoration.</p>
+                <h2 class="spoiler__title">Свойства / Управление цветом</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo-item-color">
-                    <div class="card__demo-item card__demo-item--color">
-                      <div>
-                        <p>Lorem, ipsum dolor.</p>
-                        <span>Lorem, ipsum dolor.</span>
+              <!-- COLOR  -->
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested" id="color">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">color</h3>
+                    <p class="spoiler__text">color по-умолчанию красит text, border, text-decoration.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--color">
+                          <div>
+                            <p>Lorem, ipsum dolor.</p>
+                            <span>Lorem, ipsum dolor.</span>
+                          </div>
+                        </div>
                       </div>
-                    </div>
+                      <div class="card__caption">
+                        Цвет задан родителю. Текст, рамка и декорации окрасились сами. Рамка использует currentColor (текущий цвет текста).
+                      </div>
+                    </article>
                   </div>
-                  <div class="caption">
-                    Цвет задан родителю. Текст, рамка и декорации окрасились сами. Рамка использует currentColor (текущий цвет текста).
-                  </div>
-                </article>
-              </div>
-            </details>
+                </details>
 
-            <!-- NAMED COLORS  -->
-            <details class="spoiler spoiler--inner" id="named-colors">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">named colors</h3>
-                <p class="spoiler__text">Ключевые слова. color:red, color: currentColor, color: inherit.</p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo--white">
-                    <div class="card__demo-item card__demo-item--namered">red;</div>
-                    <div class="card__demo-item card__demo-item--nameinherit">inherit</div>
-                    <div class="card__demo-item card__demo-item--tomato">tomato</div>
-                    <div class="card__demo-item card__demo-item--rebeccapurple">rebeccapurple</div>
-                    <div class="card__demo-item card__demo-item--gold">gold</div>
+                <!-- NAMED COLORS  -->
+                <details class="spoiler spoiler--nested" id="named-colors">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">named colors</h3>
+                    <p class="spoiler__text">Ключевые слова. color:red, color: currentColor, color: inherit.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo card__demo--white">
+                        <div class="card__demo-item card__demo-item--namered">red;</div>
+                        <div class="card__demo-item card__demo-item--nameinherit">inherit</div>
+                        <div class="card__demo-item card__demo-item--tomato">tomato</div>
+                        <div class="card__demo-item card__demo-item--rebeccapurple">rebeccapurple</div>
+                        <div class="card__demo-item card__demo-item--gold">gold</div>
+                      </div>
+                      <div class="card__caption">Их всего около 140 стандартных названий.</div>
+                    </article>
                   </div>
-                  <div class="caption">Их всего около 140 стандартных названий.</div>
-                </article>
-              </div>
-            </details>
+                </details>
 
-            <!-- SYSTEM COLORS  -->
-            <details class="spoiler spoiler--inner" id="system-colors">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">System colors</h3>
-                <p class="spoiler__text">
-                  Это ключевые слова, которые соответствуют текущим цветам операционной системы или браузера пользователя. Системные цвета
-                  используются не для дизайна, а для поддержки доступности (режим высокой контрастности в ОС).<strong> Важно: </strong> Системные
-                  цвета применяются только внутри <code>@media (forced-colors: active)</code>. В обычном режиме используйте свои переменные для
-                  контроля дизайна.
-                </p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo--white card__demo--code-block">
-                    <pre><code>/* =========================================
+                <!-- SYSTEM COLORS  -->
+                <details class="spoiler spoiler--nested" id="system-colors">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">System colors</h3>
+                    <p class="spoiler__text">
+                      Это ключевые слова, которые соответствуют текущим цветам операционной системы или браузера пользователя. Системные цвета
+                      используются не для дизайна, а для поддержки доступности (режим высокой контрастности в ОС).<strong> Важно: </strong> Системные
+                      цвета применяются только внутри <code>@media (forced-colors: active)</code>. В обычном режиме используйте свои переменные для
+                      контроля дизайна.
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo card__demo--white card__demo--code-block">
+                        <pre><code>/* =========================================
    SYSTEM COLORS - ПРИМЕР ИСПОЛЬЗОВАНИЯ
    Для поддержки режима высокой контрастности
    ========================================= */
@@ -309,689 +383,742 @@
 }
 
 </code></pre>
+                      </div>
+                      <div class="card__demo card__demo--white card__demo--code-block">
+                        <ul>
+                          <li type="disc"><code>Canvas</code> — фон приложения/окна</li>
+                          <li type="disc"><code>CanvasText</code> — текст на фоне Canvas</li>
+                          <li type="disc"><code>ButtonFace</code> — фон кнопки</li>
+                          <li type="disc"><code>ButtonText</code> — текст на кнопке</li>
+                          <li type="disc"><code>ButtonShadow</code> — рамка/тень кнопки</li>
+                          <li type="disc"><code>LinkText</code> — цвет ссылки</li>
+                          <li type="disc"><code>VisitedText</code> — цвет посещенной ссылки</li>
+                          <li type="disc"><code>Field</code> — фон поля ввода</li>
+                          <li type="disc"><code>FieldText</code> — текст в поле ввода</li>
+                          <li type="disc"><code>Highlight</code> — фон выделенного текста</li>
+                          <li type="disc"><code>HighlightText</code> — текст выделенного</li>
+                          <li type="disc"><code>GrayText</code> — неактивный/отключенный текст</li>
+                          <li type="disc"><code>AccentColor</code> — акцентный цвет ОС</li>
+                        </ul>
+                      </div>
+                      <div class="card__caption">
+                        Для 99% проектов достаточно обычного дизайна + темной темы через <code>color-scheme</code>. Системные цвета нужны только если
+                        ваш сайт должен соответствовать строгим требованиям доступности (гос. сайты, банки, медицина).
+                      </div>
+                    </article>
                   </div>
-                  <div class="card__demo card__demo--white card__demo--code-block">
-                    <ul>
-                      <li type="disc"><code>Canvas</code> — фон приложения/окна</li>
-                      <li type="disc"><code>CanvasText</code> — текст на фоне Canvas</li>
-                      <li type="disc"><code>ButtonFace</code> — фон кнопки</li>
-                      <li type="disc"><code>ButtonText</code> — текст на кнопке</li>
-                      <li type="disc"><code>ButtonShadow</code> — рамка/тень кнопки</li>
-                      <li type="disc"><code>LinkText</code> — цвет ссылки</li>
-                      <li type="disc"><code>VisitedText</code> — цвет посещенной ссылки</li>
-                      <li type="disc"><code>Field</code> — фон поля ввода</li>
-                      <li type="disc"><code>FieldText</code> — текст в поле ввода</li>
-                      <li type="disc"><code>Highlight</code> — фон выделенного текста</li>
-                      <li type="disc"><code>HighlightText</code> — текст выделенного</li>
-                      <li type="disc"><code>GrayText</code> — неактивный/отключенный текст</li>
-                      <li type="disc"><code>AccentColor</code> — акцентный цвет ОС</li>
-                    </ul>
+                </details>
+
+                <!-- RGBA  -->
+                <details class="spoiler spoiler--nested" id="RGB">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">RGB (RGBA)</h3>
+                    <p class="spoiler__text">Red Green Blue</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo card__demo--white">
+                        <div class="card__demo-item card__demo-item--rgbr">rgb(255, 0, 0);</div>
+                        <div class="card__demo-item card__demo-item--rgbg">rgb(0, 255, 0);</div>
+                        <div class="card__demo-item card__demo-item--rgbb">rgb(0, 0, 255);</div>
+                      </div>
+                      <div class="card__caption">
+                        Red, Green, Blue — каналы. Каждый канал: 0–255 (или 0%–100%). Смешивание трёх цветов даёт оттенки.
+                      </div>
+                    </article>
                   </div>
-                  <div class="caption">
-                    Для 99% проектов достаточно обычного дизайна + темной темы через <code>color-scheme</code>. Системные цвета нужны только если ваш
-                    сайт должен соответствовать строгим требованиям доступности (гос. сайты, банки, медицина).
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo card__demo--white">
+                        <div class="card__demo-item card__demo-item--rgbra">rgb(255 0 0 / 0.2)</div>
+                        <div class="card__demo-item card__demo-item--rgbga">rgb(0 255 0 / 0.4)</div>
+                        <div class="card__demo-item card__demo-item--rgbba">rgb(0 0 255 / 0.7)</div>
+                      </div>
+                      <div class="card__caption">
+                        То же, что RGB + Alpha (прозрачность). Alpha: 0–1 (0 = невидимый, 1 = непрозрачный). Если нужна прозрачность текста, теней,
+                        фона и т.д. Современный синтаксис — если проект свежий и не надо поддерживать древние браузеры.
+                      </div>
+                    </article>
                   </div>
-                </article>
+                </details>
+
+                <!-- HEX  -->
+                <details class="spoiler spoiler--nested" id="HEX">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">HEX</h3>
+                    <p class="spoiler__text">Hexadecimal color code. Цвет, заданный в шестнадцатеричной системе.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo card__demo--white">
+                        <div class="card__demo-item card__demo-item--hexr">#ff0000</div>
+                        <div class="card__demo-item card__demo-item--hexrshort">#f00</div>
+                        <div class="card__demo-item card__demo-item--hexg">#00ff00</div>
+                        <div class="card__demo-item card__demo-item--hexgshort">#0f0</div>
+                        <div class="card__demo-item card__demo-item--hexb">#0000ff</div>
+                        <div class="card__demo-item card__demo-item--hexbshort">#00f</div>
+                      </div>
+                      <div class="card__caption">
+                        #RRGGBB — Red, Green, Blue в шестнадцатеричной системе. Каждый канал: 00–ff (0–255 в десятичной). #ff0000 = красный, #00ff00 =
+                        зелёный, #0000ff = синий. HEX — просто короткая запись RGB в шестнадцатеричной системе. То же самое, другой синтаксис.
+                      </div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo card__demo--white">
+                        <div class="card__demo-item card__demo-item--hexrcc">#ff000099 60%</div>
+                        <div class="card__demo-item card__demo-item--hexrg80">#00ff0080 50%</div>
+                        <div class="card__demo-item card__demo-item--hexb4d">#0000ff4d 30%</div>
+                      </div>
+                      <div class="card__caption">
+                        HEX с прозрачностью. #RRGGBBAA — AA = альфа-канал. CC = 204 из 255 ≈ 80% непрозрачности (или 20% прозрачности). Сокращённо:
+                        #f00c (если #ff0000cc). Работает, только если каждая пара цифр идентична (например, AA, FF, 00).
+                      </div>
+                    </article>
+                  </div>
+                </details>
+
+                <!-- HSL  -->
+                <details class="spoiler spoiler--nested" id="hsl">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">HSL</h3>
+                    <p class="spoiler__text">Hue (тон), Saturation (насыщенность), Lightness (светлота)</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo card__demo--white">
+                        <div class="card__caption">
+                          <ul>
+                            <li type="disc">Hue (тон) — 0–360° (цветовой круг)</li>
+                            <li type="disc">Saturation (насыщенность) — 0–100%. 0% = серый (цвет исчезает) . 100% = максимально яркий цвет.</li>
+                            <li type="disc">
+                              Lightness (светлота) — 0–100%. 0% = чёрный (неважно какой тон). 50% = "чистый" цвет" 100% = белый (цвет не виден).
+                            </li>
+                            <li type="disc">
+                              0% = ⚫ чёрный 25% = 🟤 тёмно-красный 50% = 🔴 чистый красный 75% = 🟥 светло-красный (розоватый) 100% = ⚪ белый
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </article>
+
+                    <article class="card">
+                      <div class="card__demo card__demo--hsl-interactive" id="hslWidget">
+                        <!-- Визуальный блок -->
+                        <div class="hsl-box" id="hslBox">
+                          <span>HSL Demo</span>
+                        </div>
+
+                        <!-- Ползунки -->
+                        <div class="hsl-controls">
+                          <label class="hsl-label">
+                            Hue:
+                            <input type="range" min="0" max="360" value="200" data-type="h" />
+                            <span class="val-display" data-val="h">200</span>°
+                          </label>
+
+                          <label class="hsl-label">
+                            Saturation:
+                            <input type="range" min="0" max="100" value="100" data-type="s" />
+                            <span class="val-display" data-val="s">100</span>%
+                          </label>
+
+                          <label class="hsl-label">
+                            Lightness:
+                            <input type="range" min="0" max="100" value="50" data-type="l" />
+                            <span class="val-display" data-val="l">50</span>%
+                          </label>
+                        </div>
+
+                        <div class="hsl-code-output">hsl(<span id="out-h">200</span>, <span id="out-s">100</span>%, <span id="out-l">50</span>%)</div>
+                      </div>
+                    </article>
+                  </div>
+                </details>
+
+                <!-- OKLCH  -->
+                <details class="spoiler spoiler--nested" id="oklch">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">OKLCH</h3>
+                    <p class="spoiler__text">
+                      Oklab — цветовое пространство. OKLCH = Oklab + Lightness (Светлота) + Chroma (Насыщенность) + Hue (Оттенок).
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo card__demo--white">
+                        <div class="card__demo-item card__demo-item--oklch-yellow">background-color: oklch(70% 0.18 90)</div>
+                        <div class="card__demo-item card__demo-item--oklch-green">background-color: oklch(70% 0.18 160)</div>
+                        <div class="card__demo-item card__demo-item--oklch-blue">background-color: oklch(70% 0.18 260)</div>
+                        <div class="card__demo-item card__demo-item--oklch-red">background-color: oklch(70% 0.18 30)</div>
+                        <div class="card__demo-item card__demo-item--oklch-red-opacity">background-color: oklch(70% 0.18 30 / 60%)</div>
+                      </div>
+                      <div class="card__caption">
+                        Синтаксис: background-color: oklch(65% 0.25 260). Можно использовать пробелы или запятые (современный стандарт рекомендует
+                        пробелы). Все цвета в этом демо имеют одинаковую светлоту L=70%. В формате HSL синий был бы намного темнее желтого. В OKLCH
+                        они воспринимаются глазом как одинаково яркие. Идеально для создания сбалансированных палитр
+                      </div>
+                    </article>
+                  </div>
+                </details>
               </div>
             </details>
 
-            <!-- RGBA  -->
-            <details class="spoiler spoiler--inner" id="RGB">
+            <!-- BACKGROUND  -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title">RGB (RGBA)</h3>
-                <p class="spoiler__text">Red Green Blue</p>
+                <h2 class="spoiler__title">Фон</h2>
+                <p class="spoiler__text"></p>
               </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo--white">
-                    <div class="card__demo-item card__demo-item--rgbr">rgb(255, 0, 0);</div>
-                    <div class="card__demo-item card__demo-item--rgbg">rgb(0, 255, 0);</div>
-                    <div class="card__demo-item card__demo-item--rgbb">rgb(0, 0, 255);</div>
+              <div class="spoiler__group">
+                <!-- BACKGROUND-COLOR  -->
+                <details class="spoiler spoiler--nested" id="background-color">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background-color</h3>
+                    <p class="spoiler__text">
+                      Заливает фон элемента (подложку под контентом). По-умолчанию элемент transparent. Распространяется под padding и border (до
+                      внешней границы border-box) Т.е. занимает всю площадь border-box. Не наследуется! Если у родителя белый фон, у ребенка будет
+                      прозрачный фон (сквозь который будет виден белый фон родителя), пока не задан явно.
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo -color">
+                        <div class="card__demo-item card__demo-item--background-color">
+                          <div>background-color: transparent</div>
+                        </div>
+                      </div>
+                      <div class="card__caption">Фон задан только родителю</div>
+                    </article>
                   </div>
-                  <div class="caption">Red, Green, Blue — каналы. Каждый канал: 0–255 (или 0%–100%). Смешивание трёх цветов даёт оттенки.</div>
-                </article>
-              </div>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo--white">
-                    <div class="card__demo-item card__demo-item--rgbra">rgb(255 0 0 / 0.2)</div>
-                    <div class="card__demo-item card__demo-item--rgbga">rgb(0 255 0 / 0.4)</div>
-                    <div class="card__demo-item card__demo-item--rgbba">rgb(0 0 255 / 0.7)</div>
+                </details>
+                <!-- BACKGROUND-IMAGE  -->
+                <details class="spoiler spoiler--nested" id="background-image">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background-image</h3>
+                    <p class="spoiler__text">
+                      Задает один или несколько визуальных слоев (картинки, градиенты). Значения: url(), linear-gradient(), radial-gradient(),
+                      conic-gradient(), none. Можно перечислить несколько значений через запятую
+                      <i>(манипулировать отдельными фонами нельзя)</i>. Первое указанное изображение лежит выше (ближе к пользователю). Последнее —
+                      ниже (ближе к цвету).
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-pingvin">background-image: url("#{$image-bg}pingvin.webp");</div>
+                      </div>
+                      <div class="card__caption">Путь к файлу указан через переменную $image-bg</div>
+                    </article>
                   </div>
-                  <div class="caption">
-                    То же, что RGB + Alpha (прозрачность). Alpha: 0–1 (0 = невидимый, 1 = непрозрачный). Если нужна прозрачность текста, теней, фона и
-                    т.д. Современный синтаксис — если проект свежий и не надо поддерживать древние браузеры.
+                </details>
+                <!-- BACKGROUND-REPEAT  -->
+                <details class="spoiler spoiler--nested" id="background-repeat">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background-repeat</h3>
+                    <p class="spoiler__text">Управляет тем, как фоновое изображение повторяется.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-repeat">background-repeat: repeat. (по-умолчанию)</div>
+                        <div class="card__demo-item card__demo-item--background-norepeat">background-repeat: no-repeat;</div>
+                      </div>
+                      <div class="card__caption"></div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-repeat-x">background-repeat: repeat-x;</div>
+                        <div class="card__demo-item card__demo-item--background-repeat-y">background-repeat: repeat-y;</div>
+                      </div>
+                      <div class="card__caption"></div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-repeat-space">background-repeat: space;</div>
+                        <div class="card__demo-item card__demo-item--background-repeat-round">background-repeat: round;</div>
+                      </div>
+                      <div class="card__caption"></div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-repeat-xy">
+                          background-repeat: repeat no-repeat (по X повтор, по Y нет)
+                        </div>
+                      </div>
+                      <div class="card__caption"></div>
+                    </article>
                   </div>
-                </article>
+                </details>
+                <!-- BACKGROUND-POSITION  -->
+                <details class="spoiler spoiler--nested" id="background-position">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background-position</h3>
+                    <p class="spoiler__text">Задаёт начальное положение фонового изображения.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-position-side">background-position: center;</div>
+                        <div class="card__demo-item card__demo-item--background-position-percent">
+                          background-position: 20px 50px;<br />20px слева, 50px вниз
+                        </div>
+                      </div>
+                      <div class="card__caption"></div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-position-topbottom">
+                          background-position: right 20px bottom 10px;<br />
+                          справа 20px снизу 10px
+                        </div>
+                        <div class="card__demo-item card__demo-item--background-position-2d">
+                          background-position: left 20px top; <br />слева 20px, прижато к верху.
+                        </div>
+                      </div>
+                      <div class="card__caption">
+                        Первое значение — X (горизонталь), второе — Y (вертикаль) По умолчанию: 0% 0% (левый верхний угол)
+                      </div>
+                    </article>
+                  </div>
+                </details>
+                <!-- BACKGROUND-SIZE  -->
+                <details class="spoiler spoiler--nested" id="background-size">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background-size</h3>
+                    <p class="spoiler__text">Управляет размером фонового изображения.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-size-original">
+                          background-size: auto <br />
+                          оригинальный размер(по-умолчанию)
+                        </div>
+                        <div class="card__demo-item card__demo-item--background-size-cover">
+                          background-size: cover; <br />
+                          закрывает весь элемент пропорционально. остальное обрезается.
+                        </div>
+                        <div class="card__demo-item card__demo-item--background-size-contain">
+                          background-size: contain; Помещается целиком сохраняя пропорции.
+                        </div>
+                      </div>
+                      <div class="card__caption"></div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-size-px">background-size: 4rem, 6rem;</div>
+                        <div class="card__demo-item card__demo-item--background-size-percent">background-size: 55%, 40%;</div>
+                        <div class="card__demo-item card__demo-item--background-size-auto">
+                          background-size: 50% auto; ширина на 100%, высота пропорционально
+                        </div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+                <!-- background-attachment  -->
+                <details class="spoiler spoiler--nested" id="attachment">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background-attachment</h3>
+                    <p class="spoiler__text">Определяет, как фон ведёт себя при прокрутке.</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-attachment-scroll">
+                          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
+                          asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum
+                          dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores
+                          quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet
+                          consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores,
+                          voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur
+                          adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum,
+                          placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing
+                          elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero.
+                          Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas
+                          corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus
+                          commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta
+                          repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa
+                          animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat
+                          architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga
+                          totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto
+                          laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam
+                          dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et,
+                          tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem,
+                          ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
+                          asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum
+                          dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores
+                          quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta?
+                        </div>
+                      </div>
+                      <div class="card__caption">background-attachment: scroll. Фон прокручивается с элементом (по умолчанию)</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-attachment-fixed">
+                          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
+                          asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum
+                          dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores
+                          quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet
+                          consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores,
+                          voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur
+                          adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum,
+                          placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta?
+                        </div>
+                      </div>
+                      <div class="card__caption">background-attachment: fixed. Фон фиксирован относительно окна браузера</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-attachment-local">
+                          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
+                          asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum
+                          dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores
+                          quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet
+                          consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores,
+                          voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur
+                          adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum,
+                          placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing
+                          elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero.
+                          Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas
+                          corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus
+                          commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta
+                          repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa
+                          animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat
+                          architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga
+                          totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto
+                          laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam
+                          dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et,
+                          tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem,
+                          ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
+                          asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum
+                          dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores
+                          quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta?
+                        </div>
+                      </div>
+                      <div class="card__caption">
+                        background-attachment: local. Фон прокручивается с содержимым элемента. Область позиционирования = контентная область.
+                        background-size: cover масштабирует изображение на размер контента.
+                      </div>
+                    </article>
+                  </div>
+                </details>
+                <!-- background-clip  -->
+                <details class="spoiler spoiler--nested" id="background-clip">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background-clip (Область отображения)</h3>
+                    <p class="spoiler__text">
+                      Определяет, до каких границ распространяется фон. В какой области блочной модели элемента будет находится фон.
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-clip-border">
+                          Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum odio id officiis ex modi blanditiis vel exercitationem,
+                          excepturi, numquam molestiae obcaecati veniam dolorem, animi sequi! Deleniti nesciunt ullam voluptatem quidem dolorem?
+                          Repudiandae, cum perspiciatis. Perspiciatis deleniti enim, nesciunt perferendis voluptatem fuga neque saepe est similique
+                          dolore totam repellat laboriosam nulla?
+                        </div>
+                      </div>
+                      <div class="card__caption">background-clip: border-box; до внешней границы border (по умолчанию)</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-clip-padding">
+                          Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum odio id officiis ex modi blanditiis vel exercitationem,
+                          excepturi, numquam molestiae obcaecati veniam dolorem, animi sequi! Deleniti nesciunt ullam voluptatem quidem dolorem?
+                          Repudiandae, cum perspiciatis. Perspiciatis deleniti enim, nesciunt perferendis voluptatem fuga neque saepe est similique
+                          dolore totam repellat laboriosam nulla?
+                        </div>
+                      </div>
+                      <div class="card__caption">background-clip: padding-box; Занимет всю область, но не залезает под рамку.</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-clip-content">
+                          Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum odio id officiis ex modi blanditiis vel exercitationem,
+                          excepturi, numquam molestiae obcaecati veniam dolorem, animi sequi! Deleniti nesciunt ullam voluptatem quidem dolorem?
+                          Repudiandae, cum perspiciatis. Perspiciatis deleniti enim, nesciunt perferendis voluptatem fuga neque saepe est similique
+                          dolore totam repellat laboriosam nulla?
+                        </div>
+                      </div>
+                      <div class="card__caption">background-clip: content-box; Только область контента</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-clip-text">
+                          Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum odio id officiis ex modi blanditiis vel exercitationem,
+                          excepturi, numquam molestiae obcaecati veniam dolorem, animi sequi! Deleniti nesciunt ullam voluptatem quidem dolorem?
+                          Repudiandae, cum perspiciatis. Perspiciatis deleniti enim, nesciunt perferendis voluptatem fuga neque saepe est similique
+                          dolore totam repellat laboriosam nulla?
+                        </div>
+                      </div>
+                      <div class="card__caption">background-clip: text; обрезает фон по форме текста</div>
+                    </article>
+                  </div>
+                </details>
+                <!-- background-origin  -->
+                <details class="spoiler spoiler--nested" id="background-origin">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background-origin (Точка отсчёта позиции)</h3>
+                    <p class="spoiler__text">
+                      Определяет, относительно какой области позиционируется фон. Указывает, от какой границы элемента начинается отсчет координат для
+                      background-position. Важно: background-origin влияет только на позиционирование background-image. Оно не влияет на
+                      background-color. Если нужно ограничить область видимости цвета, используйте background-clip.
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-origin-padding">
+                          Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit alias quam repellat
+                          accusamus rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit
+                          alias quam repellat accusamus rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        </div>
+                      </div>
+                      <div class="card__caption">По умолчанию. Фон позиционируется относительно внутреннего края отступа (padding).</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-origin-border">
+                          Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit alias quam repellat
+                          accusamus rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit
+                          alias quam repellat accusamus rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        </div>
+                      </div>
+                      <div class="card__caption">Фон позиционируется относительно внешнего края границы (border).</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-origin-content">
+                          Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit alias quam repellat
+                          accusamus rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit
+                          alias quam repellat accusamus rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        </div>
+                      </div>
+                      <div class="card__caption">Фон позиционируется относительно края контента.</div>
+                    </article>
+                  </div>
+                </details>
+                <!-- background-blend-mode  -->
+                <details class="spoiler spoiler--nested" id="background-blend-mode">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background-blend-mode</h3>
+                    <p class="spoiler__text">
+                      Свойство, которое заставляет слои фона смешиваться друг с другом, а не просто накладываться. Для работы нужно минимум два слоя
+                      (фона). картинка + цвет, картинка + картинка, градиент + цвет.
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--blendmode-normal">Верхний слой просто перекрывает нижний.</div>
+                        <div class="card__demo-item card__demo-item--blendmode-multiply">background-blend-mode: multiply (темнее оригинала)</div>
+                        <div class="card__demo-item card__demo-item--blendmode-screen">background-blend-mode: screen (светлее оригинала)</div>
+                        <div class="card__demo-item card__demo-item--blendmode-overlay">
+                          background-blend-mode: overlay (Усиливает контраст). Тёмные области становятся темнее. Светлые области становятся светлее.
+                          Серый (50%) не влияет на изображение.
+                        </div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--blendmode-darken">
+                          background-blend-mode: darken (Выбирает более тёмный пиксель из двух слоёв)
+                        </div>
+                        <div class="card__demo-item card__demo-item--blendmode-lighten">
+                          background-blend-mode: lighten (Выбирает более светлый пиксель из двух слоёв)
+                        </div>
+                        <div class="card__demo-item card__demo-item--blendmode-color-dodge">
+                          background-blend-mode: color-dodge (Яркое осветление основы. Похоже на передержку фото)
+                        </div>
+                        <div class="card__demo-item card__demo-item--blendmode-color-burn">
+                          background-blend-mode: color-burn (Глубокое затемнение основы. Похоже на недоэкспонирование)
+                        </div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--blendmode-hard-light">
+                          background-blend-mode: hard-light (Жёсткий контраст. Как яркая лампа на объект)
+                        </div>
+                        <div class="card__demo-item card__demo-item--blendmode-soft-light">
+                          background-blend-mode: soft-light (Мягкий контраст. Как рассеянный свет)
+                        </div>
+                        <div class="card__demo-item card__demo-item--blendmode-difference">
+                          background-blend-mode: difference (Вычитает один цвет из другого. Инвертирует различия)
+                        </div>
+                        <div class="card__demo-item card__demo-item--blendmode-exclusion">
+                          background-blend-mode: exclusion (Похож на difference, но мягче и менее контрастный)
+                        </div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--blendmode-hue">
+                          background-blend-mode: hue (Берёт тон (hue) от верхнего слоя, насыщенность и яркость — от нижнего)
+                        </div>
+                        <div class="card__demo-item card__demo-item--blendmode-saturation">
+                          background-blend-mode: saturation (Берёт насыщенность от верхнего слоя, тон и яркость — от нижнего)
+                        </div>
+                        <div class="card__demo-item card__demo-item--blendmode-color">
+                          background-blend-mode: color (Берёт тон и насыщенность от верхнего слоя, яркость — от нижнего)
+                        </div>
+                        <div class="card__demo-item card__demo-item--blendmode-luminosity">
+                          background-blend-mode: luminosity (Берёт яркость от верхнего слоя, тон и насыщенность — от нижнего)
+                        </div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+                <!-- background-SHORTCUT  -->
+                <details class="spoiler spoiler--nested" id="background-shortcut">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">background shortcut</h3>
+                    <p class="spoiler__text">
+                      Сокращенное свойство. Позволяет записать все отдельные свойства фона в одну строку. background: [image] [position] / [size]
+                      [repeat] [attachment] [origin] / [clip] [color]. background-size обязательно должен идти после background-position через слэш /
+                      (center / cover). Слэш для origin и clip (origin/clip). При использовании сокращения все не указанные свойства сбрасываются к
+                      значениям по умолчанию.
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item card__demo-item--background-shortcut">
+                          Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt quod eligendi aspernatur suscipit repellat incidunt vel nulla
+                          nam earum quos doloremque error totam rem, aliquid, numquam eius at mollitia impedit? Lorem ipsum dolor sit amet consectetur
+                          adipisicing elit. Sunt quod eligendi aspernatur suscipit repellat incidunt vel nulla nam earum quos doloremque error totam
+                          rem, aliquid, numquam eius at mollitia impedit? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt quod eligendi
+                          aspernatur suscipit repellat incidunt vel nulla nam earum quos doloremque error totam rem, aliquid, numquam eius at mollitia
+                          impedit? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt quod eligendi aspernatur suscipit repellat incidunt
+                          vel nulla nam earum quos doloremque error totam rem, aliquid, numquam eius at mollitia impedit?
+                        </div>
+                      </div>
+                      <div class="card__caption">
+                        background: url("#{$image-bg}pingvin.webp") center / 30rem repeat fixed; Можно использовать Sass-переменные для значений:
+                        background: $bg-color $bg-image center / $bg-size no-repeat. Самый частый вариант в практике: background: #color
+                        url('image.jpg') center / cover no-repeat.
+                      </div>
+                    </article>
+                  </div>
+                </details>
               </div>
             </details>
 
-            <!-- HEX  -->
-            <details class="spoiler spoiler--inner" id="HEX">
+            <!-- visual  -->
+            <details class="spoiler" id="visibility">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title">HEX</h3>
-                <p class="spoiler__text">Hexadecimal color code. Цвет, заданный в шестнадцатеричной системе.</p>
+                <h2 class="spoiler__title">visibility</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo--white">
-                    <div class="card__demo-item card__demo-item--hexr">#ff0000</div>
-                    <div class="card__demo-item card__demo-item--hexrshort">#f00</div>
-                    <div class="card__demo-item card__demo-item--hexg">#00ff00</div>
-                    <div class="card__demo-item card__demo-item--hexgshort">#0f0</div>
-                    <div class="card__demo-item card__demo-item--hexb">#0000ff</div>
-                    <div class="card__demo-item card__demo-item--hexbshort">#00f</div>
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested" id="visibility">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__subtitle">visibility</h3>
+                    <p class="spoiler__text">делает элемент невидимым. оастется в потоке!</p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card card__with-caption">
+                      <div class="card__demo card__demo--with-caption">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
                   </div>
-                  <div class="caption">
-                    #RRGGBB — Red, Green, Blue в шестнадцатеричной системе. Каждый канал: 00–ff (0–255 в десятичной). #ff0000 = красный, #00ff00 =
-                    зелёный, #0000ff = синий. HEX — просто короткая запись RGB в шестнадцатеричной системе. То же самое, другой синтаксис.
-                  </div>
-                </article>
-                <article class="card">
-                  <div class="card__demo card__demo--white">
-                    <div class="card__demo-item card__demo-item--hexrcc">#ff000099 60%</div>
-                    <div class="card__demo-item card__demo-item--hexrg80">#00ff0080 50%</div>
-                    <div class="card__demo-item card__demo-item--hexb4d">#0000ff4d 30%</div>
-                  </div>
-                  <div class="caption">
-                    HEX с прозрачностью. #RRGGBBAA — AA = альфа-канал. CC = 204 из 255 ≈ 80% непрозрачности (или 20% прозрачности). Сокращённо: #f00c
-                    (если #ff0000cc). Работает, только если каждая пара цифр идентична (например, AA, FF, 00).
-                  </div>
-                </article>
+                </details>
               </div>
             </details>
+          </section>
+        </main>
+      </div>
 
-            <!-- HSL  -->
-            <details class="spoiler spoiler--inner" id="hsl">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">HSL</h3>
-                <p class="spoiler__text">Hue (тон), Saturation (насыщенность), Lightness (светлота)</p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo--white">
-                    <div class="caption">
-                      <ul>
-                        <li type="disc">Hue (тон) — 0–360° (цветовой круг)</li>
-                        <li type="disc">Saturation (насыщенность) — 0–100%. 0% = серый (цвет исчезает) . 100% = максимально яркий цвет.</li>
-                        <li type="disc">
-                          Lightness (светлота) — 0–100%. 0% = чёрный (неважно какой тон). 50% = "чистый" цвет" 100% = белый (цвет не виден).
-                        </li>
-                        <li type="disc">
-                          0% = ⚫ чёрный 25% = 🟤 тёмно-красный 50% = 🔴 чистый красный 75% = 🟥 светло-красный (розоватый) 100% = ⚪ белый
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                </article>
+      <footer class="site-footer">
+        <!-- NAVIGATION -->
+        <nav class="site-footer__nav">
+          <a href="index.html" class="site-footer__brand">HTML/CSS/JS Handbook</a>
+          <!-- GROUP: BASICS -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Основы</h3>
 
-                <article class="card">
-                  <div class="card__demo card__demo--hsl-interactive" id="hslWidget">
-                    <!-- Визуальный блок -->
-                    <div class="hsl-box" id="hslBox">
-                      <span>HSL Demo</span>
-                    </div>
-
-                    <!-- Ползунки -->
-                    <div class="hsl-controls">
-                      <label class="hsl-label">
-                        Hue:
-                        <input type="range" min="0" max="360" value="200" data-type="h" />
-                        <span class="val-display" data-val="h">200</span>°
-                      </label>
-
-                      <label class="hsl-label">
-                        Saturation:
-                        <input type="range" min="0" max="100" value="100" data-type="s" />
-                        <span class="val-display" data-val="s">100</span>%
-                      </label>
-
-                      <label class="hsl-label">
-                        Lightness:
-                        <input type="range" min="0" max="100" value="50" data-type="l" />
-                        <span class="val-display" data-val="l">50</span>%
-                      </label>
-                    </div>
-
-                    <div class="hsl-code-output">hsl(<span id="out-h">200</span>, <span id="out-s">100</span>%, <span id="out-l">50</span>%)</div>
-                  </div>
-                </article>
-              </div>
-            </details>
-
-            <!-- OKLCH  -->
-            <details class="spoiler spoiler--inner" id="oklch">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">OKLCH</h3>
-                <p class="spoiler__text">
-                  Oklab — цветовое пространство. OKLCH = Oklab + Lightness (Светлота) + Chroma (Насыщенность) + Hue (Оттенок).
-                </p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo--white">
-                    <div class="card__demo-item card__demo-item--oklch-yellow">background-color: oklch(70% 0.18 90)</div>
-                    <div class="card__demo-item card__demo-item--oklch-green">background-color: oklch(70% 0.18 160)</div>
-                    <div class="card__demo-item card__demo-item--oklch-blue">background-color: oklch(70% 0.18 260)</div>
-                    <div class="card__demo-item card__demo-item--oklch-red">background-color: oklch(70% 0.18 30)</div>
-                    <div class="card__demo-item card__demo-item--oklch-red-opacity">background-color: oklch(70% 0.18 30 / 60%)</div>
-                  </div>
-                  <div class="caption">
-                    Синтаксис: background-color: oklch(65% 0.25 260). Можно использовать пробелы или запятые (современный стандарт рекомендует
-                    пробелы). Все цвета в этом демо имеют одинаковую светлоту L=70%. В формате HSL синий был бы намного темнее желтого. В OKLCH они
-                    воспринимаются глазом как одинаково яркие. Идеально для создания сбалансированных палитр
-                  </div>
-                </article>
-              </div>
-            </details>
-          </details>
-        </section>
-
-        <!-- BACKGROUND  -->
-        <section class="content-section">
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title">Фон</h2>
-              <p class="spoiler__text"></p>
-            </summary>
-
-            <!-- BACKGROUND-COLOR  -->
-            <details class="spoiler spoiler--inner" id="background-color">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background-color</h3>
-                <p class="spoiler__text">
-                  Заливает фон элемента (подложку под контентом). По-умолчанию элемент transparent. Распространяется под padding и border (до внешней
-                  границы border-box) Т.е. занимает всю площадь border-box. Не наследуется! Если у родителя белый фон, у ребенка будет прозрачный фон
-                  (сквозь который будет виден белый фон родителя), пока не задан явно.
-                </p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo -color">
-                    <div class="card__demo-item card__demo-item--background-color">
-                      <div>background-color: transparent</div>
-                    </div>
-                  </div>
-                  <div class="caption">Фон задан только родителю</div>
-                </article>
-              </div>
-            </details>
-
-            <!-- BACKGROUND-IMAGE  -->
-            <details class="spoiler spoiler--inner" id="background-image">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background-image</h3>
-                <p class="spoiler__text">
-                  Задает один или несколько визуальных слоев (картинки, градиенты). Значения: url(), linear-gradient(), radial-gradient(),
-                  conic-gradient(), none. Можно перечислить несколько значений через запятую
-                  <i>(манипулировать отдельными фонами нельзя)</i>. Первое указанное изображение лежит выше (ближе к пользователю). Последнее — ниже
-                  (ближе к цвету).
-                </p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-pingvin">background-image: url("#{$image-bg}pingvin.webp");</div>
-                  </div>
-                  <div class="caption">Путь к файлу указан через переменную $image-bg</div>
-                </article>
-              </div>
-            </details>
-
-            <!-- BACKGROUND-REPEAT  -->
-            <details class="spoiler spoiler--inner" id="background-repeat">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background-repeat</h3>
-                <p class="spoiler__text">Управляет тем, как фоновое изображение повторяется.</p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-repeat">background-repeat: repeat. (по-умолчанию)</div>
-                    <div class="card__demo-item card__demo-item--background-norepeat">background-repeat: no-repeat;</div>
-                  </div>
-                  <div class="caption"></div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-repeat-x">background-repeat: repeat-x;</div>
-                    <div class="card__demo-item card__demo-item--background-repeat-y">background-repeat: repeat-y;</div>
-                  </div>
-                  <div class="caption"></div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-repeat-space">background-repeat: space;</div>
-                    <div class="card__demo-item card__demo-item--background-repeat-round">background-repeat: round;</div>
-                  </div>
-                  <div class="caption"></div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-repeat-xy">
-                      background-repeat: repeat no-repeat (по X повтор, по Y нет)
-                    </div>
-                  </div>
-                  <div class="caption"></div>
-                </article>
-              </div>
-            </details>
-
-            <!-- BACKGROUND-POSITION  -->
-            <details class="spoiler spoiler--inner" id="background-position">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background-position</h3>
-                <p class="spoiler__text">Задаёт начальное положение фонового изображения.</p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-position-side">background-position: center;</div>
-                    <div class="card__demo-item card__demo-item--background-position-percent">
-                      background-position: 20px 50px;<br />20px слева, 50px вниз
-                    </div>
-                  </div>
-                  <div class="caption"></div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-position-topbottom">
-                      background-position: right 20px bottom 10px;<br />
-                      справа 20px снизу 10px
-                    </div>
-                    <div class="card__demo-item card__demo-item--background-position-2d">
-                      background-position: left 20px top; <br />слева 20px, прижато к верху.
-                    </div>
-                  </div>
-                  <div class="caption">Первое значение — X (горизонталь), второе — Y (вертикаль) По умолчанию: 0% 0% (левый верхний угол)</div>
-                </article>
-              </div>
-            </details>
-
-            <!-- BACKGROUND-SIZE  -->
-            <details class="spoiler spoiler--inner" id="background-size">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background-size</h3>
-                <p class="spoiler__text">Управляет размером фонового изображения.</p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-size-original">
-                      background-size: auto <br />
-                      оригинальный размер(по-умолчанию)
-                    </div>
-                    <div class="card__demo-item card__demo-item--background-size-cover">
-                      background-size: cover; <br />
-                      закрывает весь элемент пропорционально. остальное обрезается.
-                    </div>
-                    <div class="card__demo-item card__demo-item--background-size-contain">
-                      background-size: contain; Помещается целиком сохраняя пропорции.
-                    </div>
-                  </div>
-                  <div class="caption"></div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-size-px">background-size: 4rem, 6rem;</div>
-                    <div class="card__demo-item card__demo-item--background-size-percent">background-size: 55%, 40%;</div>
-                    <div class="card__demo-item card__demo-item--background-size-auto">
-                      background-size: 50% auto; ширина на 100%, высота пропорционально
-                    </div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <!-- background-attachment  -->
-            <details class="spoiler spoiler--inner" id="attachment">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background-attachment</h3>
-                <p class="spoiler__text">Определяет, как фон ведёт себя при прокрутке.</p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-attachment-scroll">
-                      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
-                      asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor
-                      sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat
-                      dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur
-                      adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum,
-                      placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                      Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus
-                      commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta
-                      repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi
-                      fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto
-                      laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam
-                      dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
-                      asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor
-                      sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat
-                      dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur
-                      adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum,
-                      placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                      Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus
-                      commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta
-                      repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi
-                      fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto
-                      laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam
-                      dicta?
-                    </div>
-                  </div>
-                  <div class="caption">background-attachment: scroll. Фон прокручивается с элементом (по умолчанию)</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-attachment-fixed">
-                      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
-                      asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor
-                      sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat
-                      dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur
-                      adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum,
-                      placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                      Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus
-                      commodi, ipsa animi fuga totam magnam dicta?
-                    </div>
-                  </div>
-                  <div class="caption">background-attachment: fixed. Фон фиксирован относительно окна браузера</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-attachment-local">
-                      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
-                      asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor
-                      sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat
-                      dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur
-                      adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum,
-                      placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                      Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus
-                      commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta
-                      repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi
-                      fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto
-                      laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam
-                      dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur
-                      asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor
-                      sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat
-                      dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur
-                      adipisicing elit. Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum,
-                      placeat vero. Delectus commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-                      Quas corporis soluta repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus
-                      commodi, ipsa animi fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta
-                      repellat architecto laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi
-                      fuga totam magnam dicta? Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas corporis soluta repellat architecto
-                      laudantium et, tenetur asperiores quaerat dolores, voluptatum, placeat vero. Delectus commodi, ipsa animi fuga totam magnam
-                      dicta?
-                    </div>
-                  </div>
-                  <div class="caption">
-                    background-attachment: local. Фон прокручивается с содержимым элемента. Область позиционирования = контентная область.
-                    background-size: cover масштабирует изображение на размер контента.
-                  </div>
-                </article>
-              </div>
-            </details>
-
-            <!-- background-clip  -->
-            <details class="spoiler spoiler--inner" id="background-clip">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background-clip (Область отображения)</h3>
-                <p class="spoiler__text">
-                  Определяет, до каких границ распространяется фон. В какой области блочной модели элемента будет находится фон.
-                </p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-clip-border">
-                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum odio id officiis ex modi blanditiis vel exercitationem,
-                      excepturi, numquam molestiae obcaecati veniam dolorem, animi sequi! Deleniti nesciunt ullam voluptatem quidem dolorem?
-                      Repudiandae, cum perspiciatis. Perspiciatis deleniti enim, nesciunt perferendis voluptatem fuga neque saepe est similique dolore
-                      totam repellat laboriosam nulla?
-                    </div>
-                  </div>
-                  <div class="caption">background-clip: border-box; до внешней границы border (по умолчанию)</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-clip-padding">
-                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum odio id officiis ex modi blanditiis vel exercitationem,
-                      excepturi, numquam molestiae obcaecati veniam dolorem, animi sequi! Deleniti nesciunt ullam voluptatem quidem dolorem?
-                      Repudiandae, cum perspiciatis. Perspiciatis deleniti enim, nesciunt perferendis voluptatem fuga neque saepe est similique dolore
-                      totam repellat laboriosam nulla?
-                    </div>
-                  </div>
-                  <div class="caption">background-clip: padding-box; Занимет всю область, но не залезает под рамку.</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-clip-content">
-                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum odio id officiis ex modi blanditiis vel exercitationem,
-                      excepturi, numquam molestiae obcaecati veniam dolorem, animi sequi! Deleniti nesciunt ullam voluptatem quidem dolorem?
-                      Repudiandae, cum perspiciatis. Perspiciatis deleniti enim, nesciunt perferendis voluptatem fuga neque saepe est similique dolore
-                      totam repellat laboriosam nulla?
-                    </div>
-                  </div>
-                  <div class="caption">background-clip: content-box; Только область контента</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-clip-text">
-                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum odio id officiis ex modi blanditiis vel exercitationem,
-                      excepturi, numquam molestiae obcaecati veniam dolorem, animi sequi! Deleniti nesciunt ullam voluptatem quidem dolorem?
-                      Repudiandae, cum perspiciatis. Perspiciatis deleniti enim, nesciunt perferendis voluptatem fuga neque saepe est similique dolore
-                      totam repellat laboriosam nulla?
-                    </div>
-                  </div>
-                  <div class="caption">background-clip: text; обрезает фон по форме текста</div>
-                </article>
-              </div>
-            </details>
-
-            <!-- background-origin  -->
-            <details class="spoiler spoiler--inner" id="background-origin">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background-origin (Точка отсчёта позиции)</h3>
-                <p class="spoiler__text">
-                  Определяет, относительно какой области позиционируется фон. Указывает, от какой границы элемента начинается отсчет координат для
-                  background-position. Важно: background-origin влияет только на позиционирование background-image. Оно не влияет на background-color.
-                  Если нужно ограничить область видимости цвета, используйте background-clip.
-                </p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-origin-padding">
-                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit alias quam repellat accusamus
-                      rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit alias quam
-                      repellat accusamus rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    </div>
-                  </div>
-                  <div class="caption">По умолчанию. Фон позиционируется относительно внутреннего края отступа (padding).</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-origin-border">
-                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit alias quam repellat accusamus
-                      rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit alias quam
-                      repellat accusamus rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    </div>
-                  </div>
-                  <div class="caption">Фон позиционируется относительно внешнего края границы (border).</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-origin-content">
-                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit alias quam repellat accusamus
-                      rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis rem provident inventore iure odit alias quam
-                      repellat accusamus rerum impedit. Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    </div>
-                  </div>
-                  <div class="caption">Фон позиционируется относительно края контента.</div>
-                </article>
-              </div>
-            </details>
-
-            <!-- background-blend-mode  -->
-            <details class="spoiler spoiler--inner" id="background-blend-mode">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background-blend-mode</h3>
-                <p class="spoiler__text">
-                  Свойство, которое заставляет слои фона смешиваться друг с другом, а не просто накладываться. Для работы нужно минимум два слоя
-                  (фона). картинка + цвет, картинка + картинка, градиент + цвет.
-                </p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--blendmode-normal">Верхний слой просто перекрывает нижний.</div>
-                    <div class="card__demo-item card__demo-item--blendmode-multiply">background-blend-mode: multiply (темнее оригинала)</div>
-                    <div class="card__demo-item card__demo-item--blendmode-screen">background-blend-mode: screen (светлее оригинала)</div>
-                    <div class="card__demo-item card__demo-item--blendmode-overlay">
-                      background-blend-mode: overlay (Усиливает контраст). Тёмные области становятся темнее. Светлые области становятся светлее. Серый
-                      (50%) не влияет на изображение.
-                    </div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--blendmode-darken">
-                      background-blend-mode: darken (Выбирает более тёмный пиксель из двух слоёв)
-                    </div>
-                    <div class="card__demo-item card__demo-item--blendmode-lighten">
-                      background-blend-mode: lighten (Выбирает более светлый пиксель из двух слоёв)
-                    </div>
-                    <div class="card__demo-item card__demo-item--blendmode-color-dodge">
-                      background-blend-mode: color-dodge (Яркое осветление основы. Похоже на передержку фото)
-                    </div>
-                    <div class="card__demo-item card__demo-item--blendmode-color-burn">
-                      background-blend-mode: color-burn (Глубокое затемнение основы. Похоже на недоэкспонирование)
-                    </div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--blendmode-hard-light">
-                      background-blend-mode: hard-light (Жёсткий контраст. Как яркая лампа на объект)
-                    </div>
-                    <div class="card__demo-item card__demo-item--blendmode-soft-light">
-                      background-blend-mode: soft-light (Мягкий контраст. Как рассеянный свет)
-                    </div>
-                    <div class="card__demo-item card__demo-item--blendmode-difference">
-                      background-blend-mode: difference (Вычитает один цвет из другого. Инвертирует различия)
-                    </div>
-                    <div class="card__demo-item card__demo-item--blendmode-exclusion">
-                      background-blend-mode: exclusion (Похож на difference, но мягче и менее контрастный)
-                    </div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--blendmode-hue">
-                      background-blend-mode: hue (Берёт тон (hue) от верхнего слоя, насыщенность и яркость — от нижнего)
-                    </div>
-                    <div class="card__demo-item card__demo-item--blendmode-saturation">
-                      background-blend-mode: saturation (Берёт насыщенность от верхнего слоя, тон и яркость — от нижнего)
-                    </div>
-                    <div class="card__demo-item card__demo-item--blendmode-color">
-                      background-blend-mode: color (Берёт тон и насыщенность от верхнего слоя, яркость — от нижнего)
-                    </div>
-                    <div class="card__demo-item card__demo-item--blendmode-luminosity">
-                      background-blend-mode: luminosity (Берёт яркость от верхнего слоя, тон и насыщенность — от нижнего)
-                    </div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <!-- background-SHORTCUT  -->
-            <details class="spoiler spoiler--inner" id="background-shortcut">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">background shortcut</h3>
-                <p class="spoiler__text">
-                  Сокращенное свойство. Позволяет записать все отдельные свойства фона в одну строку. background: [image] [position] / [size] [repeat]
-                  [attachment] [origin] / [clip] [color]. background-size обязательно должен идти после background-position через слэш / (center /
-                  cover). Слэш для origin и clip (origin/clip). При использовании сокращения все не указанные свойства сбрасываются к значениям по
-                  умолчанию.
-                </p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item card__demo-item--background-shortcut">
-                      Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt quod eligendi aspernatur suscipit repellat incidunt vel nulla nam
-                      earum quos doloremque error totam rem, aliquid, numquam eius at mollitia impedit? Lorem ipsum dolor sit amet consectetur
-                      adipisicing elit. Sunt quod eligendi aspernatur suscipit repellat incidunt vel nulla nam earum quos doloremque error totam rem,
-                      aliquid, numquam eius at mollitia impedit? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt quod eligendi
-                      aspernatur suscipit repellat incidunt vel nulla nam earum quos doloremque error totam rem, aliquid, numquam eius at mollitia
-                      impedit? Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt quod eligendi aspernatur suscipit repellat incidunt vel
-                      nulla nam earum quos doloremque error totam rem, aliquid, numquam eius at mollitia impedit?
-                    </div>
-                  </div>
-                  <div class="caption">
-                    background: url("#{$image-bg}pingvin.webp") center / 30rem repeat fixed; Можно использовать Sass-переменные для значений:
-                    background: $bg-color $bg-image center / $bg-size no-repeat. Самый частый вариант в практике: background: #color url('image.jpg')
-                    center / cover no-repeat.
-                  </div>
-                </article>
-              </div>
-            </details>
-          </details>
-        </section>
-
-        <!-- visual  -->
-        <section class="content-section">
-          <details class="spoiler" id="visibility">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title"></h2>
-            </summary>
-            <details class="spoiler spoiler--inner" id="visibility">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">visibility</h3>
-                <p class="spoiler__text">делает элемент невидимым. оастется в потоке!</p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card card__with-caption">
-                  <div class="card__demo card__demo--with-caption">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-          </details>
-        </section>
-      </main>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="selectors.html">Селекторы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Каскад и специфичность</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Единицы измерения</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Переменные</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Семантика</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: LAYOUT -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Макет</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="display.html">Display и поток</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="flexbox.html">Flexbox</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="grid.html">Grid</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="position.html">Position</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="float.html">Float обтекание</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: VISUAL -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Визуал</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="colors.html">Цвета и фон</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Шрифт и текст</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="bordershadow.html">Границы и тени</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="images.html">Изображение и Медиа</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="transfrom.html">Трансформация</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: COMPONENTS -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Компоненты</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Кнопки</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Формы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Карточки</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Таблицы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Списки</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: SERVICE -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Сервис</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="adaptability.html">Адаптивность</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Медиа-запросы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Сброс стилей</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Доступность</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: JavaScript -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">JavaScript</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Переменные</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">DOM</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">События</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Классы</a></li>
+            </ul>
+          </div>
+          <!-- INFO / CONTACTS -->
+          <div class="site-footer__info">
+            <address class="site-footer__address">
+              <a class="site-footer__address-link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+            </address>
+            <a class="site-footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram</a>
+          </div>
+        </nav>
+      </footer>
     </div>
 
-    <footer class="footer">
-      <a href="/" class="footer__logo">HTML/CSS/JS Handbook</a>
-
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="cssanatomy.html">cssanatomy</a></li>
-          <li class="nav__item"><a class="nav__link" href="colors.html">colors</a></li>
-          <li class="nav__item"><a class="nav__link" href="display.html">display</a></li>
-          <li class="nav__item"><a class="nav__link" href="fonts.html">fonts</a></li>
-          <li class="nav__item"><a class="nav__link" href="form.html">form</a></li>
-          <li class="nav__item"><a class="nav__link" href="list.html">list</a></li>
-          <li class="nav__item"><a class="nav__link" href="table.html">table</a></li>
-          <li class="nav__item"><a class="nav__link" href="inheritance.html">inheritance</a></li>
-        </ul>
-      </nav>
-
-      <div class="footer__info">
-        <address class="address">
-          <a class="address__link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
-        </address>
-        <a class="footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram-канал</a>
-      </div>
-    </footer>
     <script src="./script/hsl.js"></script>
     <script src="./script/theme.js"></script>
+    <script src="./script/header.js" defer></script>
   </body>
 </html>

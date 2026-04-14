@@ -6,6 +6,11 @@
 :root {
   /* Подсказка браузеру: база темная */
   color-scheme: dark;
+  --color-deep-blue-neon: #00214a;
+  --color-blue-neon: #0d3f7c;
+  --color-blue: #04bbec;
+  --color-pink-neon: #ff82f4;
+  --color-deep-pink-neon: #ea25b5;
   /* === ФОН (BODY) === */
   --color-bg-start: #1a1f2e;
   --color-bg-end: #2d3748;
@@ -29,8 +34,8 @@
   --color-white: hsl(0, 0%, 100%);
   --color-spoiler: hsl(175, 60%, 92%);
   --color-spoiler-hover: hsl(175, 55%, 75%);
-  --color-bg-block: orange;
-  --color-square: rgb(11, 145, 168);
+  --color-bg-block: hsl(20, 4%, 14%);
+  --color-square: hsl(270, 100%, 50%);
   --color-nav-list: rgb(7, 75, 87);
   --color-nav: rgb(217, 240, 232);
   /* === ССЫЛКИ === */
@@ -62,7 +67,7 @@
   --grid-gap-sm: var(--spacing-sm);
   --grid-gap-lg: var(--spacing-lg);
   --layout-sidebar-width: 14rem;
-  --layout-header-height: 2.2rem;
+  --layout-header-height: 4rem;
   --layout-footer-height: auto;
   /* Отступы между зонами */
   --layout-gap: var(--spacing-lg);
@@ -377,10 +382,22 @@ ol {
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto 1fr auto;
   min-height: 100svh;
-  background: linear-gradient(135deg, var(--color-bg-start), var(--color-bg-end));
-  background-attachment: fixed;
-  background-size: cover;
-  color: var(--color-text-light);
+  background: var(--color-deep-blue-neon);
+}
+
+body {
+  position: relative;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 30%, rgba(4, 187, 236, 0.2), transparent 40%), radial-gradient(circle at 80% 70%, rgba(255, 130, 244, 0.15), transparent 50%), radial-gradient(circle at 40% 80%, rgba(0, 33, 74, 0.3), transparent 60%);
+  pointer-events: none;
+  z-index: 1;
 }
 
 .site-header {
@@ -401,6 +418,7 @@ ol {
   height: 100%;
   min-height: 0;
   overflow: visible;
+  padding-inline: var(--spacing-md);
 }
 
 /* === ГЛОБАЛЬНАЯ ЗАЩИТА КОНТЕНТА === */
@@ -446,10 +464,18 @@ h6 {
 }
 
 /* Контейнеры */
-.main,
-.layout,
-.content-section {
+.main {
   min-width: 0;
+}
+
+.spoiler-list {
+  padding-inline: var(--spacing-xl);
+  list-style: disc;
+}
+.spoiler-list__item {
+  margin: 0.3rem 0;
+  font-weight: normal;
+  line-height: 1.4;
 }
 
 /* Заголовок пункта (можно сделать жирным, с отступом) */
@@ -491,13 +517,36 @@ h6 {
   top: 0;
   z-index: 100;
   display: flex;
-  background-color: var(--color-nav);
+  align-items: center;
+  background: rgba(13, 63, 124, 0.3);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(4, 187, 236, 0.3);
 }
 .site-header__menu-btn {
   visibility: hidden;
 }
+.site-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #04bbec, #04bbec, transparent);
+  box-shadow: 0 0 8px rgba(4, 187, 236, 0.6);
+}
+.site-header::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(90deg, transparent, rgba(4, 187, 236, 0.5), transparent);
+  filter: blur(4px);
+}
 
-.site-header,
+.site-header .site-header,
 .nav__trigger:hover {
   box-shadow: var(--shadow-nav);
 }
@@ -585,8 +634,14 @@ h6 {
   font-weight: 600;
 }
 
-.site-footer {
+.site-footer__nav {
   width: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+  gap: var(--spacing-lg);
+  background: #0a2a4a;
+  border-top: 1px solid var(--color-blue);
 }
 
 .site-main {
@@ -595,6 +650,15 @@ h6 {
   min-width: 0; /* ← Чтобы контент не ломал грид */
 }
 
+.site-aside {
+  background: rgba(13, 63, 124, 0.2);
+  backdrop-filter: blur(4px);
+  border-right: 1px solid var(--color-blue);
+}
+.site-aside:hover {
+  color: var(--color-pink-neon);
+  text-shadow: 0 0 4px var(--color-pink-neon);
+}
 .site-aside {
   grid-area: sidebar;
   position: sticky;
@@ -617,6 +681,10 @@ h6 {
 }
 
 .card__demo {
+  isolation: isolate;
+  transform: translateZ(0);
+  position: relative;
+  z-index: 100;
   contain: layout style paint;
   padding: var(--spacing-xs);
   margin-inline: var(--spacing-xs);
@@ -652,11 +720,12 @@ h6 {
 }
 .site-header__nav {
   width: 100%;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+  display: flex;
+  justify-content: space-around;
+  flex: 1;
 }
 .site-header__group {
-  position: relative; /* ← КЛЮЧЕВОЕ! Каждая группа — точка отсчёта */
+  position: relative;
 }
 .site-header__dropdown {
   display: none;
@@ -664,7 +733,10 @@ h6 {
   top: 100%;
   left: 0;
   min-width: 200px;
-  background-color: var(--color-nav-list);
+  background: rgba(0, 33, 74, 0.85); /* #00214A с высокой плотностью */
+  backdrop-filter: blur(16px); /* стеклянный эффект */
+  border-right: 1px solid rgba(4, 187, 236, 0.3);
+  border-left: 1px solid rgba(4, 187, 236, 0.3);
   border: var(--border);
   border-radius: var(--border-radius-small);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
@@ -675,19 +747,6 @@ h6 {
 .site-header__dropdown-item {
   margin: 0;
 }
-.site-header__trigger {
-  background: none;
-  border: none;
-  color: var(--color-text-light);
-  font: inherit;
-  cursor: pointer;
-  padding: var(--spacing-xs);
-  text-align: left;
-  width: 100%;
-}
-.site-header__trigger:hover {
-  opacity: 0.8;
-}
 .site-header__link {
   display: block;
   padding: var(--spacing-xs) var(--spacing-sm);
@@ -695,13 +754,9 @@ h6 {
   text-decoration: none;
 }
 .site-header__link:hover {
-  background: var(--color-bg-block);
-}
-.site-header__label {
-  display: block;
-  padding: var(--spacing-xs) var(--spacing-sm);
-  font-weight: 600;
-  color: var(--color-text-muted);
+  background: rgba(4, 187, 236, 0.15);
+  color: #ffffff;
+  text-shadow: 0 0 6px #ff82f4, 0 0 14px #ff82f4, 0 0 24px #ea25b5, 0 0 32px #ea25b5;
 }
 .site-header__theme-btn {
   margin-left: auto;
@@ -747,10 +802,11 @@ h6 {
   padding-inline: var(--spacing-sm);
   margin-bottom: var(--spacing-xs);
   background-color: var(--color-link-nav);
-  color: var(--color-text-a);
+  color: var(--color-blue);
   box-shadow: 0 0 1px var(--color-black), inset 0 0 4px var(--color-black);
 }
 .page-nav__link:hover {
+  color: var(--color-white);
   background-color: var(--color-accent);
   box-shadow: inset 0 0 10px var(--color-black);
 }
@@ -758,18 +814,15 @@ h6 {
   transform: translateY(0) scale(0.98);
 }
 
-.site-footer__nav {
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
-  gap: var(--spacing-lg);
-  background-color: var(--color-black);
-}
 .site-footer__link {
-  color: red;
+  padding-inline: var(--spacing-xs);
 }
 .site-footer__link:hover {
-  text-decoration: underline;
+  background: var(--color-deep-pink-neon);
+  box-shadow: 0 0 10px var(--color-pink-neon);
+}
+.site-footer__link {
+  color: #7bb3e0;
 }
 
 .spoiler {
@@ -777,9 +830,18 @@ h6 {
   margin-bottom: var(--spacing-xs);
   padding-block: var(--spacing-xs);
   padding-inline: var(--spacing-xs);
-  background-color: var(--color-card-bg);
-  color: var(--color-text-primary);
+  background: rgba(13, 63, 124, 0.4);
+  color: var(--color-text-light);
+  border: 1px solid rgba(4, 187, 236, 0.3);
   border: 1px solid var(--color-border);
+  background: rgba(13, 63, 124, 0.2);
+  backdrop-filter: blur(18px);
+  border-radius: 12px;
+  transition: all 0.2s;
+}
+.spoiler:hover {
+  border-color: rgba(4, 187, 236, 0.6);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 .spoiler__content {
   display: flex;
@@ -791,11 +853,11 @@ h6 {
   gap: var(--spacing-xs);
 }
 .spoiler--nested {
-  background-color: var(--color-spoiler);
+  background: var(--color-blue-neon);
+  color: white;
 }
 .spoiler--nested:hover {
-  background-color: var(--color-card-hover);
-  box-shadow: var(--spoiler-hover-shadow);
+  box-shadow: inset 0 0 10px 2px rgba(0, 0, 0, 0.5);
 }
 .spoiler__subtitle {
   text-decoration: underline;
@@ -838,15 +900,17 @@ h6 {
 }
 
 .site-header__trigger {
-  text-align: center;
-  color: black;
-  background-color: var(--color-nav);
+  background: none;
   border: none;
-  padding: 5px;
-  border-radius: var(--border-radius-small);
+  color: var(--color-text-light);
+  font: inherit;
+  cursor: pointer;
+  padding: var(--spacing-sm);
+  width: 100%;
 }
 .site-header__trigger:hover {
-  color: var(--color-white);
+  background: var(--color-deep-pink-neon);
+  box-shadow: 0 0 10px var(--color-pink-neon);
 }
 
 .theme-btn {

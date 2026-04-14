@@ -41,12 +41,18 @@ h6 {
 }
 
 /* Контейнеры */
-.main,
-.layout,
-.content-section {
+.main {
   min-width: 0;
 }
-
+.spoiler-list {
+  padding-inline: var(--spacing-xl);
+  list-style: disc;
+  &__item {
+    margin: 0.3rem 0;
+    font-weight: normal;
+    line-height: 1.4;
+  }
+}
 /* Заголовок пункта (можно сделать жирным, с отступом) */
 .spoiler-list__item-title {
   display: block;

@@ -8,580 +8,710 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./images/icons8-internet-32.png" />
   </head>
   <body>
-    <header class="header">
-      <a href="/" class="header__logo">HTML/CSS/JS Handbook</a>
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">ОСНОВЫ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="selectors.html"> Селекторы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Каскад и специфичность</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Единицы измерения</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Переменные</a></li>
+    <div class="global-grid-wrapper">
+      <!-- HEADER -->
+      <header class="site-header">
+        <a href="index.html" class="site-header__logo"></a>
+        <nav class="site-header__nav">
+          <!-- GROUP: BASICS -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">ОСНОВЫ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="selectors.html">Селекторы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Каскад и специфичность</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Единицы измерения</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Переменные</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Семантика</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">МАКЕТ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="display.html#topic-box-sizing"> Блочная модель</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="display.html"> Display и Поток</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="flexbox.html"> Flexbox</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="grid.html"> Grid</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="position.html"> Позиционирование</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="float.html">Float и обтекание</a></li>
+          </div>
+          <!-- GROUP : LAYOUT -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">МАКЕТ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="display.html#topic-box-sizing">Блочная модель</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="display.html">Display и Поток</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="flexbox.html">Flexbox</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="grid.html">Grid</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="position.html">Позиционирование</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="float.html">Float и обтекание</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">ВИЗУАЛ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="colors.html"> Цвета и фон</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#"> Шрифт и текст</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="bordershadow.html"> Границы и тени</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="images.html"> Изображения и медиа</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="transfrom.html"> Трансформация</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="dropcap.html">Буквица</a></li>
+          </div>
+          <!-- GROUP: VISUAL -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">ВИЗУАЛ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="colors.html">Цвета и фон</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Шрифт и текст</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="bordershadow.html">Границы и тени</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="images.html">Изображения и медиа</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="transfrom.html">Трансформация</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="dropcap.html">Буквица</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">КОМПОНЕНТЫ</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Кнопки</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Формы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Карточки</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Таблицы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Списки</a></li>
+          </div>
+          <!-- GROUP: COMPONENTS -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">КОМПОНЕНТЫ</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Кнопки</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Формы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Карточки</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Таблицы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Списки</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">СЕРВИС</button>
-            <ul class="nav__dropdown">
-              <li class="nav__dropdown-item"><a class="nav__link" href="adaptability.html">Адаптивность</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Медиа-запросы</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Сброс стилей</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Доступность</a></li>
+          </div>
+          <!-- GROUP: SERVICE -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">СЕРВИС</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="adaptability.html">Адаптивность</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Медиа-запросы</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Сброс стилей</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="adaptability.html">Доступность</a></li>
             </ul>
-          </li>
-
-          <li class="nav__item">
-            <button class="nav__trigger" type="button">Java script</button>
-            <ul class="nav__dropdown">
-              <span class="content-section__nav-label">Старт:</span>
-
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Где писать JS</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Консоль и логирование</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Переменные</a></li>
-              <span class="content-section__nav-label">DOM:</span>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Поиск элементов</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">События</a></li>
-              <li class="nav__dropdown-item"><a class="nav__link" href="#">Классы</a></li>
-
-              <!-- 
-<div class="content-section__nav-group">
-  <span class="content-section__nav-label">Практика:</span>
-  <a class="content-section__link" href="#js-task-theme">Задача: Тема</a>
-  <a class="content-section__link" href="#js-task-spoiler">Задача: Спойлер</a>
-</div> -->
+          </div>
+          <!-- GROUP: JavaScript -->
+          <div class="site-header__group">
+            <button class="site-header__trigger" type="button">JavaScript</button>
+            <ul class="site-header__dropdown">
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Где писать JS</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Консоль и логирование</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Переменные</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Поиск элементов</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">События</a></li>
+              <li class="site-header__dropdown-item"><a class="site-header__link" href="#">Классы</a></li>
             </ul>
-          </li>
-        </ul>
-      </nav>
-      <button class="theme-btn" id="theme-btn">🌓 Тема</button>
-    </header>
-
-    <div class="layout">
-      <aside class="sidebar">
-        <h3 class="sidebar__title">ASIDE</h3>
-        <p class="sidebar__content">Lorem ipsum dolor sit.</p>
-      </aside>
-
-      <main class="main" id="main-content">
-        <!-- СЕКЦИЯ-БЫСТРАЯ НАВИГАЦИЯ -->
-        <section class="content-section">
-          <h2 class="content-section__title">Адаптивная вёрстка</h2>
-
-          <nav class="content-section__nav">
-            <p class="content-section__text">
-              Адаптивная вёрстка — это подход к созданию сайтов, при котором страница автоматически подстраивается под размер экрана устройства.
-              <strong>Отзывчивый дизайн</strong> (Responsive) обеспечивает удобное чтение и навигацию на любом устройстве: от телефона до 4K-монитора.
-            </p>
-            <p class="content-section__text">Современный адаптив строится на резиновой основе с точечной настройкой.</p>
-
-            <div class="content-section__nav-group">
-              <span class="content-section__nav-label">Основы:</span>
-              <a class="content-section__link" href="#topic-fluid-layout">Резиновая вёрстка</a>
-              <a class="content-section__link" href="#topic-Adaptive">Adaptive</a>
-              <a class="content-section__link" href="#topic-responsive">Responsive</a>
-              <a class="content-section__link" href="#topic-viewport">Viewport и мета-теги</a>
+          </div>
+        </nav>
+        <!-- MODAL WINDOW MENU  -->
+        <div class="site-menu-modal__wrapper">
+          <div class="site-menu-modal">
+            <button class="site-menu-modal__close" aria-label="Закрыть"></button>
+            <div class="site-menu-modal__content">
+              <h2 class="site-menu-modal__title">HTML/CSS/JS Handbook</h2>
+              <button class="theme-btn theme-btn--modal" aria-label="Переключить тему"></button>
+              <nav class="site-menu-modal__nav">
+                <!-- GROUP: BASICS -->
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <summary class="site-menu-modal__spoiler-summary">BASICS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="selectors.html">Селекторы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Каскад и специфичность</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Единицы измерения</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Переменные</a></li>
+                  </ul>
+                </details>
+                <!-- GROUP: LAYOUT -->
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <summary class="site-menu-modal__spoiler-summary">LAYOUT</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item">
+                      <a class="site-menu-modal__link" href="display.html#topic-box-sizing">Блочная модель</a>
+                    </li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="display.html">Display и Поток</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="flexbox.html">Flexbox</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="grid.html">Grid</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="position.html">Позиционирование</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="float.html">Float и обтекание</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: VISUAL -->
+                  <summary class="site-menu-modal__spoiler-summary">COLORS & BACKGROUND</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="colors.html">Цвета и фон</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Шрифт и текст</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="bordershadow.html">Границы и тени</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="images.html">Изображения и медиа</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="transfrom.html">Трансформация</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="dropcap.html">Буквица</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: COMPONENTS -->
+                  <summary class="site-menu-modal__spoiler-summary">COMPONENTS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Кнопки</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Формы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Карточки</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Таблицы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Списки</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: SERVICE -->
+                  <summary class="site-menu-modal__spoiler-summary">SERVICE</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="adaptability.html">Адаптивность</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Медиа-запросы</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Сброс стилей</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Доступность</a></li>
+                  </ul>
+                </details>
+                <details name="mobile-menu" class="site-menu-modal__spoiler">
+                  <!-- GROUP: JAVA SCRIPT -->
+                  <summary class="site-menu-modal__spoiler-summary">JS</summary>
+                  <ul class="site-menu-modal__dropdown">
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Где писать JS</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Консоль и логирование</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Переменные</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Поиск элементов</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">События</a></li>
+                    <li class="site-menu-modal__dropdown-item"><a class="site-menu-modal__link" href="#">Классы</a></li>
+                  </ul>
+                </details>
+              </nav>
             </div>
+          </div>
+        </div>
+        <button class="site-header__menu-btn" aria-label="Меню"></button>
+        <button class="theme-btn theme-btn--header" aria-label="Переключить тему"></button>
+      </header>
 
-            <div class="content-section__nav-group">
-              <span class="content-section__nav-label">Медиа-запросы:</span>
-              <a class="content-section__link" href="#topic-mq-syntax">Синтаксис и условия</a>
-              <a class="content-section__link" href="#topic-mq-operators">Логические операторы</a>
-              <a class="content-section__link" href="#topic-breakpoints">Брейкпоинты</a>
-              <a class="content-section__link" href="#topic-mobile-first">Mobile-First подход</a>
-            </div>
+      <div class="local-grid-wrapper">
+        <aside class="site-aside">
+          <h3 class="site-aside__title">ASIDE</h3>
+          <p class="site-aside__content">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam odio, delectus ipsa ipsum nisi impedit eius, est cum eaque nemo
+            exercitationem accusamus atque accusantium? Sit vero, adipisci earum cumque natus suscipit deserunt asperiores dolor assumenda laudantium
+            a sunt, corporis soluta amet modi nostrum, quidem consequuntur molestias dignissimos quis vitae eos recusandae! Itaque consequuntur, enim
+            esse rem expedita molestias! Modi, repudiandae a quia explicabo eum, nesciunt quo consectetur est corporis asperiores, minima sit
+            obcaecati nostrum voluptatem ex omnis animi quam doloremque sed! Odio iure, ad natus veritatis ipsum nemo, animi autem excepturi dicta ex
+            quis unde architecto quidem tenetur. Doloremque natus magnam molestias fugiat maiores dolorum? Asperiores sit enim modi hic, cumque nemo
+            nihil minus, reprehenderit quis quisquam, ut numquam est error sunt? Eum quos eligendi laborum. Explicabo harum eaque modi maxime magni
+            quae quos similique porro laudantium, accusamus corporis sint quo ea sed esse libero nesciunt reiciendis deleniti! Dolores dicta, hic
+            earum saepe consequuntur laboriosam repellat! Error deserunt magnam veniam accusantium fugit nostrum minima quo delectus ipsam facere
+            repellat similique laboriosam debitis tempora impedit quaerat, optio eos omnis. Sequi labore repellat aut molestias, amet vero vitae
+            consequatur eligendi, praesentium dicta, ea sint. Voluptas pariatur dolore veniam soluta quia at aspernatur?
+          </p>
+        </aside>
 
-            <div class="content-section__nav-group">
-              <span class="content-section__nav-label">Современные инструменты:</span>
-              <a class="content-section__link" href="#topic-clamp">Функция clamp()</a>
-              <a class="content-section__link" href="#topic-grid-auto-fit">Grid auto-fit + minmax()</a>
-              <a class="content-section__link" href="#topic-flex-wrap">Flex-wrap</a>
-              <a class="content-section__link" href="#topic-container-queries">Container Queries</a>
-            </div>
+        <main class="site-main" id="main-content">
+          <!-- СЕКЦИЯ-БЫСТРАЯ НАВИГАЦИЯ -->
+          <section class="page-nav">
+            <h2 class="page-nav__title">Адаптивная вёрстка</h2>
 
-            <div class="content-section__nav-group">
-              <span class="content-section__nav-label">Компоненты:</span>
-              <a class="content-section__link" href="#topic-responsive-images">Изображения и медиа</a>
-              <a class="content-section__link" href="#topic-responsive-tables">Таблицы</a>
-              <a class="content-section__link" href="#topic-responsive-nav">Навигация</a>
-              <a class="content-section__link" href="#topic-responsive-code">Блоки кода</a>
-            </div>
+            <nav class="page-nav__nav">
+              <p class="page-nav__text">
+                Адаптивная вёрстка — это подход к созданию сайтов, при котором страница автоматически подстраивается под размер экрана устройства.
+                <strong>Отзывчивый дизайн</strong> (Responsive) обеспечивает удобное чтение и навигацию на любом устройстве: от телефона до
+                4K-монитора.
+              </p>
+              <p class="page-nav__text">Современный адаптив строится на резиновой основе с точечной настройкой.</p>
 
-            <div class="content-section__nav-group">
-              <span class="content-section__nav-label">Единицы измерения:</span>
-              <a class="content-section__link" href="#topic-relative-units">%, em, rem</a>
-              <a class="content-section__link" href="#topic-viewport-units">vw, vh, vmin, vmax</a>
-            </div>
+              <div class="page-nav__group">
+                <span class="page-nav__label">Основы:</span>
+                <a class="page-nav__link" href="#topic-fluid-layout">Резиновая вёрстка</a>
+                <a class="page-nav__link" href="#topic-Adaptive">Adaptive</a>
+                <a class="page-nav__link" href="#topic-responsive">Responsive</a>
+                <a class="page-nav__link" href="#topic-viewport">Viewport и мета-теги</a>
+              </div>
 
-            <div class="content-section__nav-group">
-              <span class="content-section__nav-label">Тестирование и доступность:</span>
-              <a class="content-section__link" href="#topic-testing">Инструменты тестирования</a>
-              <a class="content-section__link" href="#topic-a11y">Доступность на мобильных</a>
-            </div>
-          </nav>
-        </section>
+              <div class="page-nav__group">
+                <span class="page-nav__label">Медиа-запросы:</span>
+                <a class="page-nav__link" href="#topic-mq-syntax">Синтаксис и условия</a>
+                <a class="page-nav__link" href="#topic-mq-operators">Логические операторы</a>
+                <a class="page-nav__link" href="#topic-breakpoints">Брейкпоинты</a>
+                <a class="page-nav__link" href="#topic-mobile-first">Mobile-First подход</a>
+              </div>
 
-        <!-- СЕКЦИЯ-КОНТЕНТ -->
-        <section class="content-section">
-          <!-- === ОСНОВЫ === -->
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title">Основы</h2>
-            </summary>
+              <div class="page-nav__group">
+                <span class="page-nav__label">Современные инструменты:</span>
+                <a class="page-nav__link" href="#topic-clamp">Функция clamp()</a>
+                <a class="page-nav__link" href="#topic-grid-auto-fit">Grid auto-fit + minmax()</a>
+                <a class="page-nav__link" href="#topic-flex-wrap">Flex-wrap</a>
+                <a class="page-nav__link" href="#topic-container-queries">Container Queries</a>
+              </div>
 
-            <!-- fluid-layout -->
-            <details class="spoiler spoiler--inner" id="topic-fluid-layout">
+              <div class="page-nav__group">
+                <span class="page-nav__label">Компоненты:</span>
+                <a class="page-nav__link" href="#topic-responsive-images">Изображения и медиа</a>
+                <a class="page-nav__link" href="#topic-responsive-tables">Таблицы</a>
+                <a class="page-nav__link" href="#topic-responsive-nav">Навигация</a>
+                <a class="page-nav__link" href="#topic-responsive-code">Блоки кода</a>
+              </div>
+
+              <div class="page-nav__group">
+                <span class="page-nav__label">Единицы измерения:</span>
+                <a class="page-nav__link" href="#topic-relative-units">%, em, rem</a>
+                <a class="page-nav__link" href="#topic-viewport-units">vw, vh, vmin, vmax</a>
+              </div>
+
+              <div class="page-nav__group">
+                <span class="page-nav__label">Тестирование и доступность:</span>
+                <a class="page-nav__link" href="#topic-testing">Инструменты тестирования</a>
+                <a class="page-nav__link" href="#topic-a11y">Доступность на мобильных</a>
+              </div>
+            </nav>
+          </section>
+
+          <!-- СЕКЦИЯ-КОНТЕНТ -->
+          <section class="content-block">
+            <!-- === ОСНОВЫ === -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Резиновая вёрстка</h3>
-                <p class="spoiler__text">
-                  Когда размеры элементов заданы не в пикселях, а в процентах (vw, flex-grow, других относительных единицах).
-                </p>
+                <h2 class="spoiler__title">Основы</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo--fluid-layout">
-                    <div class="card__demo-item card__demo-item--fluid-layout">
-                      <div class="card__demo-item--subitem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque, harum.</div>
-                      <div><code> width:50%; </code></div>
-                    </div>
-                  </div>
-                  <div class="caption">
-                    <ul class="spoiler-list">
-                      <li class="spoiler-list__item">
-                        <span class="spoiler-list__item-title">Единицы измерения:</span>
-                        <ul class="spoiler-list__sublist">
-                          <li class="spoiler-list__sublist-item">% (проценты)</li>
-                          <li class="spoiler-list__sublist-item">vw / vh</li>
-                          <li class="spoiler-list__sublist-item">vmin / vmax</li>
-                          <li class="spoiler-list__sublist-item">fr (в Grid)</li>
-                          <li class="spoiler-list__sublist-item">flex-grow / flex-shrink / flex-basis</li>
+
+              <div class="spoiler__group">
+                <!-- fluid-layout -->
+                <details class="spoiler spoiler--nested" id="topic-fluid-layout">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Резиновая вёрстка</h3>
+                    <p class="spoiler__text">
+                      Когда размеры элементов заданы не в пикселях, а в процентах (vw, flex-grow, других относительных единицах).
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo card__demo--fluid-layout">
+                        <div class="card__demo-item card__demo-item--fluid-layout">
+                          <div class="card__demo-item--subitem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque, harum.</div>
+                          <div><code> width:50%; </code></div>
+                        </div>
+                      </div>
+                      <div class="card__caption">
+                        <ul class="spoiler-list">
+                          <li class="spoiler-list__item">
+                            <span class="spoiler-list__item-title">Единицы измерения:</span>
+                            <ul class="spoiler-list__sublist">
+                              <li class="spoiler-list__sublist-item">% (проценты)</li>
+                              <li class="spoiler-list__sublist-item">vw / vh</li>
+                              <li class="spoiler-list__sublist-item">vmin / vmax</li>
+                              <li class="spoiler-list__sublist-item">fr (в Grid)</li>
+                              <li class="spoiler-list__sublist-item">flex-grow / flex-shrink / flex-basis</li>
+                            </ul>
+                          </li>
+                          <li class="spoiler-list__item">
+                            <span class="spoiler-list__item-title"> Свойства для блоков:</span>
+                            <ul class="spoiler-list__sublist">
+                              <li class="spoiler-list__sublist-item"><code>width: auto</code></li>
+                              <li class="spoiler-list__sublist-item"><code>max-width</code></li>
+                              <li class="spoiler-list__sublist-item"><code>min-width</code></li>
+                              <li class="spoiler-list__sublist-item"><code>height: auto</code></li>
+                            </ul>
+                          </li>
+                          <li class="spoiler-list__item">
+                            <span class="spoiler-list__item-title"> Flexbox: </span>
+                            <ul class="spoiler-list__sublist">
+                              <li class="spoiler-list__sublist-item"><code>flex-wrap: wrap </code></li>
+                              <li class="spoiler-list__sublist-item"><code>flex: 1 (или flex-grow: 1)</code></li>
+                              <li class="spoiler-list__sublist-item"><code>flex-basis </code></li>
+                            </ul>
+                          </li>
+                          <li class="spoiler-list__item">
+                            <span class="spoiler-list__item-title"> Grid: </span>
+                            <ul class="spoiler-list__sublist">
+                              <li class="spoiler-list__sublist-item"><code>grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))</code></li>
+                              <li class="spoiler-list__sublist-item"><code>minmax()</code></li>
+                            </ul>
+                          </li>
+                          <li class="spoiler-list__item">
+                            <span class="spoiler-list__item-title"> Для медиа (картинки/видео): </span>
+                            <ul class="spoiler-list__sublist">
+                              <li class="spoiler-list__sublist-item"><code>max-width: 100%</code></li>
+                              <li class="spoiler-list__sublist-item"><code>height: auto</code></li>
+                              <li class="spoiler-list__sublist-item"><code>object-fit: cover</code></li>
+                              <li class="spoiler-list__sublist-item"><code>object-fit:contain</code></li>
+                            </ul>
+                          </li>
+                          <li class="spoiler-list__item">
+                            <span class="spoiler-list__item-title"> Отступы: </span>
+                            <ul class="spoiler-list__sublist">
+                              <li class="spoiler-list__sublist-item">gap (flex/grid)</li>
+                              <li class="spoiler-list__sublist-item"><code>margin-inline: auto</code></li>
+                              <li class="spoiler-list__sublist-item">Отступы в % или vw</li>
+                            </ul>
+                          </li>
                         </ul>
-                      </li>
-                      <li class="spoiler-list__item">
-                        <span class="spoiler-list__item-title"> Свойства для блоков:</span>
-                        <ul class="spoiler-list__sublist">
-                          <li class="spoiler-list__sublist-item"><code>width: auto</code></li>
-                          <li class="spoiler-list__sublist-item"><code>max-width</code></li>
-                          <li class="spoiler-list__sublist-item"><code>min-width</code></li>
-                          <li class="spoiler-list__sublist-item"><code>height: auto</code></li>
-                        </ul>
-                      </li>
-                      <li class="spoiler-list__item">
-                        <span class="spoiler-list__item-title"> Flexbox: </span>
-                        <ul class="spoiler-list__sublist">
-                          <li class="spoiler-list__sublist-item"><code>flex-wrap: wrap </code></li>
-                          <li class="spoiler-list__sublist-item"><code>flex: 1 (или flex-grow: 1)</code></li>
-                          <li class="spoiler-list__sublist-item"><code>flex-basis </code></li>
-                        </ul>
-                      </li>
-                      <li class="spoiler-list__item">
-                        <span class="spoiler-list__item-title"> Grid: </span>
-                        <ul class="spoiler-list__sublist">
-                          <li class="spoiler-list__sublist-item"><code>grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))</code></li>
-                          <li class="spoiler-list__sublist-item"><code>minmax()</code></li>
-                        </ul>
-                      </li>
-                      <li class="spoiler-list__item">
-                        <span class="spoiler-list__item-title"> Для медиа (картинки/видео): </span>
-                        <ul class="spoiler-list__sublist">
-                          <li class="spoiler-list__sublist-item"><code>max-width: 100%</code></li>
-                          <li class="spoiler-list__sublist-item"><code>height: auto</code></li>
-                          <li class="spoiler-list__sublist-item"><code>object-fit: cover</code></li>
-                          <li class="spoiler-list__sublist-item"><code>object-fit:contain</code></li>
-                        </ul>
-                      </li>
-                      <li class="spoiler-list__item">
-                        <span class="spoiler-list__item-title"> Отступы: </span>
-                        <ul class="spoiler-list__sublist">
-                          <li class="spoiler-list__sublist-item">gap (flex/grid)</li>
-                          <li class="spoiler-list__sublist-item"><code>margin-inline: auto</code></li>
-                          <li class="spoiler-list__sublist-item">Отступы в % или vw</li>
-                        </ul>
-                      </li>
-                    </ul>
+                      </div>
+                    </article>
                   </div>
-                </article>
+                </details>
+                <!-- Adaptive  -->
+                <details class="spoiler spoiler--nested" id="topic-Adaptive">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Adaptive</h3>
+                    <p class="spoiler__text">
+                      <strong>Адаптивный дизайн:</strong> Несколько фиксированных макетов под конкретные разрешения экрана. Основа: Фиксированные
+                      ширины (320px, 768px, 1200px). При достижении брейкпоинта — резкая перестройка. Медиа-запросы - основной инстурмент, много
+                      правил.
+                    </p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo card__demo--adaptive">
+                        <div class="card__demo-item card__demo-item--adaptive">
+                          В воскресенье вечером я отправляюсь в группу «Останемся мужчинами», но подвал епископальной церкви Святой Троицы почти пуст.
+                          Только Большой Боб и я. Каждая мышца моего тела саднит, но сердце бьётся, и мысли вихрем кружатся у меня в голове. Это всё
+                          бессонница. Всю ночь думаешь, не переставая.
+                        </div>
+                      </div>
+                      <div class="card__caption">adaptive</div>
+                    </article>
+                  </div>
+                </details>
               </div>
             </details>
 
-            <!-- Adaptive  -->
-            <details class="spoiler spoiler--inner" id="topic-Adaptive">
+            <!-- === МЕДИА-ЗАПРОСЫ === -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Adaptive</h3>
-                <p class="spoiler__text">
-                  <strong>Адаптивный дизайн:</strong> Несколько фиксированных макетов под конкретные разрешения экрана. Основа: Фиксированные ширины
-                  (320px, 768px, 1200px). При достижении брейкпоинта — резкая перестройка. Медиа-запросы - основной инстурмент, много правил.
-                </p>
+                <h2 class="content-section__title">Медиа-запросы</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo card__demo--adaptive">
-                    <div class="card__demo-item card__demo-item--adaptive">
-                      В воскресенье вечером я отправляюсь в группу «Останемся мужчинами», но подвал епископальной церкви Святой Троицы почти пуст.
-                      Только Большой Боб и я. Каждая мышца моего тела саднит, но сердце бьётся, и мысли вихрем кружатся у меня в голове. Это всё
-                      бессонница. Всю ночь думаешь, не переставая.
-                    </div>
+
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested" id="topic-mq-syntax">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Синтаксис и условия</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
                   </div>
-                  <div class="caption">adaptive</div>
-                </article>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-mq-operators">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Логические операторы</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-breakpoints">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Брейкпоинты</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-mobile-first">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Mobile-First подход</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
               </div>
             </details>
 
-            <!-- Adaptive  -->
-            <details class="spoiler spoiler--inner" id="topic-viewport">
+            <!-- === СОВРЕМЕННЫЕ ИНСТРУМЕНТЫ === -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Viewport и мета-теги</h3>
-                <p class="spoiler__text"></p>
+                <h2 class="content-section__title">Современные инструменты</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
+
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested" id="topic-clamp">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Функция clamp()</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
                   </div>
-                  <div class="caption">caption</div>
-                </article>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-grid-auto-fit">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Grid auto-fit + minmax()</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-flex-wrap">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Flex-wrap</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-container-queries">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Container Queries</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
               </div>
             </details>
-          </details>
 
-          <!-- === МЕДИА-ЗАПРОСЫ === -->
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title">Медиа-запросы</h2>
-            </summary>
-
-            <details class="spoiler spoiler--inner" id="topic-mq-syntax">
+            <!-- === КОМПОНЕНТЫ === -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Синтаксис и условия</h3>
-                <p class="spoiler__text"></p>
+                <h2 class="content-section__title">Компоненты</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
+
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested" id="topic-responsive-images">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Изображения и медиа</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
                   </div>
-                  <div class="caption">caption</div>
-                </article>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-responsive-tables">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Адаптивные таблицы</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-responsive-nav">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Адаптивная навигация</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-responsive-code">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Блоки кода</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
               </div>
             </details>
 
-            <details class="spoiler spoiler--inner" id="topic-mq-operators">
+            <!-- === ЕДИНИЦЫ ИЗМЕРЕНИЯ === -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Логические операторы</h3>
-                <p class="spoiler__text"></p>
+                <h2 class="content-section__title">Единицы измерения</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
+
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested" id="topic-relative-units">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">%, em, rem</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
                   </div>
-                  <div class="caption">caption</div>
-                </article>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-viewport-units">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">vw, vh, vmin, vmax</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
               </div>
             </details>
 
-            <details class="spoiler spoiler--inner" id="topic-breakpoints">
+            <!-- === ТЕСТИРОВАНИЕ И ДОСТУПНОСТЬ === -->
+            <details class="spoiler">
               <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Брейкпоинты</h3>
-                <p class="spoiler__text"></p>
+                <h2 class="content-section__title">Тестирование и доступность</h2>
               </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
+
+              <div class="spoiler__group">
+                <details class="spoiler spoiler--nested" id="topic-testing">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Инструменты тестирования</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
                   </div>
-                  <div class="caption">caption</div>
-                </article>
+                </details>
+                <details class="spoiler spoiler--nested" id="topic-a11y">
+                  <summary class="spoiler__summary">
+                    <h3 class="spoiler__title">Доступность на мобильных</h3>
+                    <p class="spoiler__text"></p>
+                  </summary>
+                  <div class="spoiler__content">
+                    <article class="card">
+                      <div class="card__demo">
+                        <div class="card__demo-item">content</div>
+                      </div>
+                      <div class="card__caption">caption</div>
+                    </article>
+                  </div>
+                </details>
               </div>
             </details>
-
-            <details class="spoiler spoiler--inner" id="topic-mobile-first">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Mobile-First подход</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-          </details>
-
-          <!-- === СОВРЕМЕННЫЕ ИНСТРУМЕНТЫ === -->
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title">Современные инструменты</h2>
-            </summary>
-
-            <details class="spoiler spoiler--inner" id="topic-clamp">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Функция clamp()</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner" id="topic-grid-auto-fit">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Grid auto-fit + minmax()</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner" id="topic-flex-wrap">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Flex-wrap</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner" id="topic-container-queries">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Container Queries</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-          </details>
-
-          <!-- === КОМПОНЕНТЫ === -->
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title">Компоненты</h2>
-            </summary>
-
-            <details class="spoiler spoiler--inner" id="topic-responsive-images">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Изображения и медиа</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner" id="topic-responsive-tables">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Адаптивные таблицы</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner" id="topic-responsive-nav">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Адаптивная навигация</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner" id="topic-responsive-code">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Блоки кода</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-          </details>
-
-          <!-- === ЕДИНИЦЫ ИЗМЕРЕНИЯ === -->
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title">Единицы измерения</h2>
-            </summary>
-
-            <details class="spoiler spoiler--inner" id="topic-relative-units">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">%, em, rem</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner" id="topic-viewport-units">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">vw, vh, vmin, vmax</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-          </details>
-
-          <!-- === ТЕСТИРОВАНИЕ И ДОСТУПНОСТЬ === -->
-          <details class="spoiler">
-            <summary class="spoiler__summary">
-              <h2 class="content-section__title">Тестирование и доступность</h2>
-            </summary>
-
-            <details class="spoiler spoiler--inner" id="topic-testing">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Инструменты тестирования</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-
-            <details class="spoiler spoiler--inner" id="topic-a11y">
-              <summary class="spoiler__summary">
-                <h3 class="spoiler__title">Доступность на мобильных</h3>
-                <p class="spoiler__text"></p>
-              </summary>
-              <div class="spoiler__content">
-                <article class="card">
-                  <div class="card__demo">
-                    <div class="card__demo-item">content</div>
-                  </div>
-                  <div class="caption">caption</div>
-                </article>
-              </div>
-            </details>
-          </details>
-        </section>
-      </main>
-    </div>
-
-    <!-- ФУТЕР  -->
-    <footer class="footer">
-      <a href="/" class="footer__logo">HTML/CSS/JS Handbook</a>
-
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="cssanatomy.html">cssanatomy</a></li>
-          <li class="nav__item"><a class="nav__link" href="colors.html">colors</a></li>
-          <li class="nav__item"><a class="nav__link" href="display.html">display</a></li>
-          <li class="nav__item"><a class="nav__link" href="fonts.html">fonts</a></li>
-          <li class="nav__item"><a class="nav__link" href="form.html">form</a></li>
-          <li class="nav__item"><a class="nav__link" href="list.html">list</a></li>
-          <li class="nav__item"><a class="nav__link" href="table.html">table</a></li>
-          <li class="nav__item"><a class="nav__link" href="inheritance.html">inheritance</a></li>
-        </ul>
-      </nav>
-
-      <div class="footer__info">
-        <address class="address">
-          <a class="address__link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
-        </address>
-        <a class="footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram-канал</a>
+          </section>
+        </main>
       </div>
-    </footer>
+
+      <!-- ФУТЕР  -->
+      <footer class="site-footer">
+        <!-- NAVIGATION -->
+        <nav class="site-footer__nav">
+          <a href="index.html" class="site-footer__brand">HTML/CSS/JS Handbook</a>
+          <!-- GROUP: BASICS -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Основы</h3>
+
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="selectors.html">Селекторы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Каскад и специфичность</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Единицы измерения</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Переменные</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Семантика</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: LAYOUT -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Макет</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="display.html">Display и поток</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="flexbox.html">Flexbox</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="grid.html">Grid</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="position.html">Position</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="float.html">Float обтекание</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: VISUAL -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Визуал</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="colors.html">Цвета и фон</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Шрифт и текст</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="bordershadow.html">Границы и тени</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="images.html">Изображение и Медиа</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="transfrom.html">Трансформация</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: COMPONENTS -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Компоненты</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Кнопки</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Формы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Карточки</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Таблицы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Списки</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: SERVICE -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">Сервис</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="adaptability.html">Адаптивность</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Медиа-запросы</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Сброс стилей</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Доступность</a></li>
+            </ul>
+          </div>
+          <!-- GROUP: JavaScript -->
+          <div class="site-footer__group">
+            <h3 class="site-footer__heading">JavaScript</h3>
+            <ul class="site-footer__list">
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Переменные</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">DOM</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">События</a></li>
+              <li class="site-footer__item"><a class="site-footer__link" href="#">Классы</a></li>
+            </ul>
+          </div>
+          <!-- INFO / CONTACTS -->
+          <div class="site-footer__info">
+            <address class="site-footer__address">
+              <a class="site-footer__address-link" href="https://maps.app.goo.gl/C79NNQQ95oKrPe6d9" target="_blank">Как проехать</a>
+            </address>
+            <a class="site-footer__contact" href="https://t.me/Iwantmorrre" target="_blank">Telegram</a>
+          </div>
+        </nav>
+      </footer>
+    </div>
+    <script src="./script/hsl.js"></script>
     <script src="./script/theme.js"></script>
+    <script src="./script/header.js" defer></script>
   </body>
 </html>
